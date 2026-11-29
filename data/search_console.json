@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-11-28 11:38 JST",
+ "updated_at": "2026-11-29 10:11 JST",
  "range": {
-  "start": "2026-10-30",
-  "end": "2026-11-26"
+  "start": "2026-10-31",
+  "end": "2026-11-27"
  },
  "sites": [
   {
@@ -162,6 +162,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-11-26",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -177,18 +184,14 @@
     }
    ],
    "index": {
-    "total": 61,
+    "total": 62,
     "checked": 14,
-    "indexed": 0,
+    "indexed": 1,
     "states": {
-     "クロール済み - インデックス未登録": 1,
+     "送信して登録されました": 1,
      "URL が Google に認識されていません": 13
     },
     "not_indexed_sample": [
-     {
-      "url": "https://takahiroukai.github.io/stock-memo2/",
-      "state": "クロール済み - インデックス未登録"
-     },
      {
       "url": "https://takahiroukai.github.io/stock-memo2/about.html",
       "state": "URL が Google に認識されていません"
@@ -203,6 +206,10 @@
      },
      {
       "url": "https://takahiroukai.github.io/stock-memo2/posts/20261027-2.html",
+      "state": "URL が Google に認識されていません"
+     },
+     {
+      "url": "https://takahiroukai.github.io/stock-memo2/posts/20261027.html",
       "state": "URL が Google に認識されていません"
      }
     ],
@@ -366,6 +373,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-11-26",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -381,7 +395,7 @@
     }
    ],
    "index": {
-    "total": 134,
+    "total": 137,
     "checked": 14,
     "indexed": 1,
     "states": {
@@ -570,6 +584,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-11-26",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [
@@ -602,11 +623,11 @@
    ],
    "index": {
     "total": 36,
-    "checked": 14,
+    "checked": 15,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 13
+     "URL が Google に認識されていません": 14
     },
     "not_indexed_sample": [
      {
@@ -790,6 +811,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-11-26",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [
@@ -821,7 +849,7 @@
     }
    ],
    "index": {
-    "total": 182,
+    "total": 183,
     "checked": 14,
     "indexed": 1,
     "states": {
