@@ -1,0 +1,128 @@
+{
+ "code": "6676",
+ "ticker": "6676.T",
+ "fetched_at_jst": "2026-11-29T20:07:09+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Buffalo Inc.",
+  "shortName": "BUFFALO INC",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 3285.0,
+  "regularMarketPrice": 3285.0,
+  "previousClose": 3240.0,
+  "trailingPE": 10.721279,
+  "forwardPE": 30.473097,
+  "priceToBook": 1.6874937,
+  "trailingEps": 306.4,
+  "forwardEps": 107.8,
+  "bookValue": 1946.674,
+  "dividendRate": 60.0,
+  "dividendYield": 1.83,
+  "trailingAnnualDividendRate": 30.0,
+  "payoutRatio": 0.1958,
+  "marketCap": 77953933312,
+  "sharesOutstanding": 23730267,
+  "fiftyTwoWeekHigh": 3765.0,
+  "fiftyTwoWeekLow": 2200.0,
+  "returnOnEquity": 0.17736,
+  "longBusinessSummary": "Buffalo Inc., through its subsidiaries, develops, manufactures, and sells digital home appliances and computer peripherals in Japan, North America/Central America, Europe, and Asia. The company offers Wi-Fi, Wired LAN, Hard Disk/ NAS, SSD, Blu-ray/DVD/CD drive, memory, USB memory, memory cards reader/writer, video/audio equipment, cable, mouse, keyboard and input devices, web camera and headset, smartphone accessories, tablet accessories, power supply related products, accessories and storage, tv accessories, and other peripherals. It is also involved in construction, installation, and maintenance of network infrastructure; data recovery/conversion services; development and sales of network storage software; direct marketing; provides PC parts; storage-related products; network-related equipment and PC peripherals; manufacture and sale of data erasing products; planning, development, and sale of audio equipment and related products; and procurement and management of components. The company was formerly known as Melco Holdings Inc. and changed its name to Buffalo Inc. in April 2025. Buffalo Inc. was founded in 1975 and is headquartered in Chiyoda, Japan."
+ },
+ "price_date": "2026-11-27",
+ "close": 3285.0,
+ "volume": 43400.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-20",
+   "close": 3095.0
+  },
+  {
+   "date": "2026-11-24",
+   "close": 3185.0
+  },
+  {
+   "date": "2026-11-25",
+   "close": 3115.0
+  },
+  {
+   "date": "2026-11-26",
+   "close": 3240.0
+  },
+  {
+   "date": "2026-11-27",
+   "close": 3285.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 117312000000.0,
+   "Operating Income": 9230000000.0,
+   "Pretax Income": 10377000000.0,
+   "Net Income": 8071000000.0,
+   "Basic EPS": 319.92
+  },
+  "2025-03-31": {
+   "Total Revenue": 143110000000.0,
+   "Operating Income": 8840000000.0,
+   "Pretax Income": 9259000000.0,
+   "Net Income": 6006000000.0,
+   "Basic EPS": 191.995
+  },
+  "2024-03-31": {
+   "Total Revenue": 145773000000.0,
+   "Operating Income": 2598000000.0,
+   "Pretax Income": 4609000000.0,
+   "Net Income": 3012000000.0,
+   "Basic EPS": 89.83
+  },
+  "2023-03-31": {
+   "Total Revenue": 142576000000.0,
+   "Operating Income": 4519000000.0,
+   "Pretax Income": 4088000000.0,
+   "Net Income": 3057000000.0,
+   "Basic EPS": 90.615
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null,
+   "Basic EPS": null
+  }
+ },
+ "dividends_by_year": {
+  "2004": 8.0,
+  "2005": 10.0,
+  "2006": 15.0,
+  "2007": 15.0,
+  "2008": 17.0,
+  "2009": 17.0,
+  "2010": 28.5,
+  "2011": 30.0,
+  "2012": 20.0,
+  "2013": 20.0,
+  "2014": 20.0,
+  "2015": 30.0,
+  "2016": 20.0,
+  "2017": 25.0,
+  "2018": 40.0,
+  "2019": 30.0,
+  "2020": 30.0,
+  "2021": 45.0,
+  "2022": 60.0,
+  "2023": 60.0,
+  "2024": 60.0,
+  "2025": 60.0,
+  "2026": 60.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 328500,
+  "dividend_yield_pct_from_rate": 1.83
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

@@ -1,0 +1,120 @@
+{
+ "code": "1787",
+ "ticker": "1787.T",
+ "fetched_at_jst": "2026-11-29T20:07:09+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Nakabohtec Corrosion Protecting Co.,Ltd.",
+  "shortName": "NAKABOHTEC CORROSION PROTECTING",
+  "sector": "Industrials",
+  "industry": "Metal Fabrication",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 5400.0,
+  "regularMarketPrice": 5400.0,
+  "previousClose": 5390.0,
+  "trailingPE": 13.258041,
+  "forwardPE": null,
+  "priceToBook": 1.8949025,
+  "trailingEps": 407.3,
+  "forwardEps": null,
+  "bookValue": 2849.751,
+  "dividendRate": 260.0,
+  "dividendYield": 4.81,
+  "trailingAnnualDividendRate": 0.0,
+  "payoutRatio": 0.8224,
+  "marketCap": 11692533760,
+  "sharesOutstanding": 2165284,
+  "fiftyTwoWeekHigh": 6750.0,
+  "fiftyTwoWeekLow": 5130.0,
+  "returnOnEquity": 0.1396,
+  "longBusinessSummary": "Nakabohtec Corrosion Protecting Co.,Ltd. provides survey, analysis, design, engineering, work supervision, and material supply services for protecting metallic structures against corrosion in Japan. The company offers comprehensive corrosion prevention services, including cathodic protection work, painting work, and corrosion environment surveys, as well as other related work. It is also involved in civil engineering, electrical construction, painting contractors, scaffolding and civil engineering work, steel structure construction, paving construction, dredging construction, and water supply facility construction business. The company was formerly known as Nakagawa corrosion Industrial Co., Ltd. and changed its name to Nakabohtec Corrosion Protecting Co.,Ltd. in 1991. Nakabohtec Corrosion Protecting Co.,Ltd. was incorporated in 1951 and is headquartered in Chuo, Japan."
+ },
+ "price_date": "2026-11-27",
+ "close": 5400.0,
+ "volume": 100.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-20",
+   "close": 5480.0
+  },
+  {
+   "date": "2026-11-24",
+   "close": 5490.0
+  },
+  {
+   "date": "2026-11-25",
+   "close": 5330.0
+  },
+  {
+   "date": "2026-11-26",
+   "close": 5390.0
+  },
+  {
+   "date": "2026-11-27",
+   "close": 5400.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 14903189000.0,
+   "Operating Income": 1311673000.0,
+   "Pretax Income": 1594000000.0,
+   "Net Income": 1186206000.0,
+   "Basic EPS": 483.768235
+  },
+  "2025-03-31": {
+   "Total Revenue": 14725604000.0,
+   "Operating Income": 1457467000.0,
+   "Pretax Income": 1497848000.0,
+   "Net Income": 1047212000.0,
+   "Basic EPS": 425.63555
+  },
+  "2024-03-31": {
+   "Total Revenue": 13780360000.0,
+   "Operating Income": 1176513000.0,
+   "Pretax Income": 1204380000.0,
+   "Net Income": 834899000.0,
+   "Basic EPS": 339.09
+  },
+  "2023-03-31": {
+   "Total Revenue": 14158351000.0,
+   "Operating Income": 1246823000.0,
+   "Pretax Income": 1283408000.0,
+   "Net Income": 899246000.0,
+   "Basic EPS": 365.0
+  }
+ },
+ "dividends_by_year": {
+  "2001": 26.0,
+  "2002": 30.0,
+  "2003": 30.0,
+  "2004": 30.0,
+  "2007": 34.0,
+  "2010": 48.0,
+  "2011": 60.0,
+  "2012": 50.0,
+  "2013": 60.0,
+  "2014": 110.0,
+  "2015": 90.0,
+  "2016": 90.0,
+  "2017": 110.0,
+  "2018": 110.0,
+  "2019": 125.0,
+  "2020": 130.0,
+  "2021": 200.0,
+  "2022": 220.0,
+  "2023": 255.0,
+  "2024": 240.0,
+  "2025": 300.0,
+  "2026": 335.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 540000,
+  "dividend_yield_pct_from_rate": 4.81
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
