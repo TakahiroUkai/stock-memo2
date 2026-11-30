@@ -1,7 +1,7 @@
 {
  "code": "6706",
  "ticker": "6706.T",
- "fetched_at_jst": "2026-11-23T20:07:37+09:00",
+ "fetched_at_jst": "2026-11-30T20:07:53+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,49 +11,49 @@
   "industry": "Communication Equipment",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 3100.0,
-  "regularMarketPrice": 3100.0,
-  "previousClose": 2960.0,
-  "trailingPE": 8.098859,
-  "forwardPE": 26.182432,
-  "priceToBook": 0.7241475,
-  "trailingEps": 382.77,
+  "currentPrice": 3190.0,
+  "regularMarketPrice": 3190.0,
+  "previousClose": 3175.0,
+  "trailingPE": 8.334204,
+  "forwardPE": 26.942568,
+  "priceToBook": 0.7451711,
+  "trailingEps": 382.76,
   "forwardEps": 118.4,
   "bookValue": 4280.896,
   "dividendRate": 60.0,
-  "dividendYield": 1.94,
+  "dividendYield": 1.89,
   "trailingAnnualDividendRate": 100.0,
   "payoutRatio": 0.2616,
-  "marketCap": 27030255616,
+  "marketCap": 27815004160,
   "sharesOutstanding": 8719437,
   "fiftyTwoWeekHigh": 3625.0,
-  "fiftyTwoWeekLow": 2560.0,
+  "fiftyTwoWeekLow": 2562.0,
   "returnOnEquity": 0.094399996,
   "longBusinessSummary": "DKK Co., Ltd. engages in the manufacture and sale of telecommunication and radio frequency equipment in Japan and internationally. The company's telecommunication equipment include mobile communication systems comprising cellular base station antennas, wireless equipment, small antennas, peripheral devices, and mobile communication towers, as well as provides cellular base station construction and maintenance services; and broadcasting products, such as broadcasting and microwave antennas, medium and short wave antennas, steel towers, shelters, power supply apparatus, and FPU rotators, as well as provides broadcasting construction and maintenance services. It also offers digital disaster prevention administrative radio/fire and emergency digital radio, multi-channel access, micro line antenna, and satellite communication products; high-altitude monitoring cameras, tsunami evacuation towers, disaster prevention information network systems, and telescopic columns, as well as maintenance services; CATV construction and telescopic masts; LED aviation obstacle lights, wind power towers, marine beacon, and fuel cells; and engages in volcano, fire detection, tsunami, river, and high-altitude monitoring systems; and defense related business, as well as thermal camera and software lineups, and AI automatic detection system. In addition, the company provides induction heating; high frequency oscillators; IoT technology and waveform monitor equipment; heating coils; RF applied equipment; and vacuum furnace. The company was founded in 1925 and is headquartered in Tokyo, Japan."
  },
- "price_date": "2026-11-20",
- "close": 3100.0,
- "volume": 87000.0,
+ "price_date": "2026-11-30",
+ "close": 3190.0,
+ "volume": 29200.0,
  "recent_closes": [
   {
-   "date": "2026-11-16",
-   "close": 3155.0
+   "date": "2026-11-24",
+   "close": 3195.0
   },
   {
-   "date": "2026-11-17",
-   "close": 3010.0
+   "date": "2026-11-25",
+   "close": 3175.0
   },
   {
-   "date": "2026-11-18",
-   "close": 2995.0
+   "date": "2026-11-26",
+   "close": 3150.0
   },
   {
-   "date": "2026-11-19",
-   "close": 2960.0
+   "date": "2026-11-27",
+   "close": 3175.0
   },
   {
-   "date": "2026-11-20",
-   "close": 3100.0
+   "date": "2026-11-30",
+   "close": 3190.0
   }
  ],
  "annual": {
@@ -115,10 +115,10 @@
   "2026": 60.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 310000,
-  "dividend_yield_pct_from_rate": 1.94
+  "min_purchase_yen_100sh": 319000,
+  "dividend_yield_pct_from_rate": 1.88
  },
- "business_days_old": 1,
+ "business_days_old": 0,
  "stale": false,
  "ok": true
 }

@@ -1,0 +1,130 @@
+{
+ "code": "6644",
+ "ticker": "6644.T",
+ "fetched_at_jst": "2026-11-30T20:07:53+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Osaki Electric Co., Ltd.",
+  "shortName": "OSAKI ELECTRIC CO",
+  "sector": "Technology",
+  "industry": "Scientific & Technical Instruments",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1112.0,
+  "regularMarketPrice": 1112.0,
+  "previousClose": 1108.0,
+  "trailingPE": 7.830435,
+  "forwardPE": 14.767595,
+  "priceToBook": 0.8455007,
+  "trailingEps": 142.01,
+  "forwardEps": 75.3,
+  "bookValue": 1315.197,
+  "dividendRate": 40.0,
+  "dividendYield": 3.61,
+  "trailingAnnualDividendRate": 22.0,
+  "payoutRatio": 0.2887,
+  "marketCap": 48239202304,
+  "sharesOutstanding": 43380577,
+  "fiftyTwoWeekHigh": 2213.0,
+  "fiftyTwoWeekLow": 970.0,
+  "returnOnEquity": 0.1141,
+  "longBusinessSummary": "Osaki Electric Co., Ltd. develops, manufactures, sells, and installs meters in Japan, rest of Asia, Oceania, Europe, and internationally. It operates through Smart Meters & Solutions in Japan, Smart Meters & Solutions Overseas, and Real Estate segments. The company offers residential and commercial metering devices, such as smart meters and gas meters; and a range of low voltage switchgear systems, including distribution boards, sub-boards, floor stand boards, motor control sensors, and power distribution units. It also provides information and communication related products consisting of optical couplers and switches, optical distributing frames, and electric power distribution panels and shelters. In addition, the company offers software, and related products and services, such as demand control equipment, head end systems, meter data management systems, and data visualization products. Further, it engages in the real estate leasing business. The company was formerly known as Kogyo Seisakujo and changed its name to Osaki Electric Co., Ltd. in April 1941. The company was founded in 1916 and is headquartered in Tokyo, Japan."
+ },
+ "price_date": "2026-11-30",
+ "close": 1112.0,
+ "volume": 316900.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-24",
+   "close": 1050.0
+  },
+  {
+   "date": "2026-11-25",
+   "close": 1029.0
+  },
+  {
+   "date": "2026-11-26",
+   "close": 1041.0
+  },
+  {
+   "date": "2026-11-27",
+   "close": 1108.0
+  },
+  {
+   "date": "2026-11-30",
+   "close": 1112.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 100900000000.0,
+   "Operating Income": 6527000000.0,
+   "Pretax Income": 10789000000.0,
+   "Net Income": 5777000000.0,
+   "Basic EPS": 129.22
+  },
+  "2025-03-31": {
+   "Total Revenue": 97102000000.0,
+   "Operating Income": 5702000000.0,
+   "Pretax Income": 6389000000.0,
+   "Net Income": 3504000000.0,
+   "Basic EPS": 75.47
+  },
+  "2024-03-31": {
+   "Total Revenue": 95147000000.0,
+   "Operating Income": 5875000000.0,
+   "Pretax Income": 5041000000.0,
+   "Net Income": 2407000000.0,
+   "Basic EPS": 51.36
+  },
+  "2023-03-31": {
+   "Total Revenue": 89253000000.0,
+   "Operating Income": 2227000000.0,
+   "Pretax Income": 3574000000.0,
+   "Net Income": 1319000000.0,
+   "Basic EPS": 27.86
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null,
+   "Basic EPS": null
+  }
+ },
+ "dividends_by_year": {
+  "2001": 10.5,
+  "2002": 7.0,
+  "2003": 7.0,
+  "2004": 10.0,
+  "2005": 11.5,
+  "2006": 14.5,
+  "2007": 17.0,
+  "2008": 7.5,
+  "2010": 12.0,
+  "2011": 12.0,
+  "2012": 12.0,
+  "2013": 12.0,
+  "2014": 12.0,
+  "2015": 15.0,
+  "2016": 14.0,
+  "2017": 22.0,
+  "2018": 20.0,
+  "2019": 20.0,
+  "2020": 20.0,
+  "2021": 20.0,
+  "2022": 20.0,
+  "2023": 20.0,
+  "2024": 20.0,
+  "2025": 29.0,
+  "2026": 61.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 111200,
+  "dividend_yield_pct_from_rate": 3.6
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
