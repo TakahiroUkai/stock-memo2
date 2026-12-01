@@ -1,0 +1,127 @@
+{
+ "code": "6042",
+ "ticker": "6042.T",
+ "fetched_at_jst": "2026-12-01T20:07:17+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Nikki Co., Ltd.",
+  "shortName": "NIKKI CO LTD",
+  "sector": "Consumer Cyclical",
+  "industry": "Auto Parts",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 3480.0,
+  "regularMarketPrice": 3480.0,
+  "previousClose": 3470.0,
+  "trailingPE": 6.2346597,
+  "forwardPE": null,
+  "priceToBook": 0.44406828,
+  "trailingEps": 558.17,
+  "forwardEps": null,
+  "bookValue": 7836.633,
+  "dividendRate": 120.0,
+  "dividendYield": 3.46,
+  "trailingAnnualDividendRate": 120.0,
+  "payoutRatio": 0.2182,
+  "marketCap": 6520698880,
+  "sharesOutstanding": 1873764,
+  "fiftyTwoWeekHigh": 5340.0,
+  "fiftyTwoWeekLow": 3115.0,
+  "returnOnEquity": 0.07475,
+  "longBusinessSummary": "Nikki Co., Ltd. researches, designs, develops, and sells carburetors and fuel equipment in Japan and internationally. It offers electric motors; fuel cell stack related products, including regulators for hydrogen, gaseous injectors, valves of fuel cell bypass, and safety valves for hydrogen; clean energy products, such as regulators for hydrogen, gaseous injectors, regulators for ammonia, and electric throttle body products; fuel supply system for engine and parts that comprise CNG systems, engine electronic control units, sensors, and motor driving devices; and gaseous fuel engine equipment, that includes CNG/LPG-MPI fuel rail assembly, LPG-MPI fuel rail assembly, CNG/LPG-SPI fuel rail assembly, CNG/LNG regulators, gas regulator large output type, LPG-vaporizers, EGR valves and CNG/LPG fuel filters. The company also provides industrial engine components and gaseous fueled general purpose engine components comprising throttle body for general purpose engines, general purpose carburetors, general purpose carburetors, GHP-zero governors, GHP -mixers, and general purpose FI engine fuel pump modules; and electronic control equipment that comprise electronic control unit for CNG engines. It serves automotive, industrial, and real estate sectors. The company was formerly known as Nippon Carburetor Co., Ltd. and changed its name to Nikki Co., Ltd. in 2001. Nikki Co., Ltd. was incorporated in 1932 and is headquartered in Atsugi, Japan."
+ },
+ "price_date": "2026-12-01",
+ "close": 3480.0,
+ "volume": 1300.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-25",
+   "close": 3470.0
+  },
+  {
+   "date": "2026-11-26",
+   "close": 3470.0
+  },
+  {
+   "date": "2026-11-27",
+   "close": 3510.0
+  },
+  {
+   "date": "2026-11-30",
+   "close": 3470.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 3480.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 9269079000.0,
+   "Operating Income": 1105545000.0,
+   "Pretax Income": 1267105000.0,
+   "Net Income": 955180000.0,
+   "Basic EPS": 511.320811
+  },
+  "2025-03-31": {
+   "Total Revenue": 8360204000.0,
+   "Operating Income": 885305000.0,
+   "Pretax Income": 888712000.0,
+   "Net Income": 630548000.0,
+   "Basic EPS": 338.883323
+  },
+  "2024-03-31": {
+   "Total Revenue": 9355388000.0,
+   "Operating Income": 904065000.0,
+   "Pretax Income": 3066747000.0,
+   "Net Income": 2192001000.0,
+   "Basic EPS": 1184.68
+  },
+  "2023-03-31": {
+   "Total Revenue": 8802961000.0,
+   "Operating Income": 1169028000.0,
+   "Pretax Income": 1187233000.0,
+   "Net Income": 878232000.0,
+   "Basic EPS": 459.69
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null,
+   "Basic EPS": null
+  }
+ },
+ "dividends_by_year": {
+  "2001": 25.0,
+  "2002": 25.0,
+  "2003": 25.0,
+  "2004": 30.0,
+  "2006": 25.0,
+  "2007": 25.0,
+  "2011": 15.0,
+  "2012": 30.0,
+  "2013": 35.0,
+  "2014": 40.0,
+  "2015": 50.0,
+  "2016": 65.0,
+  "2017": 70.0,
+  "2018": 80.0,
+  "2019": 85.0,
+  "2020": 85.0,
+  "2021": 50.0,
+  "2022": 70.0,
+  "2023": 80.0,
+  "2024": 110.0,
+  "2025": 110.0,
+  "2026": 120.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 348000,
+  "dividend_yield_pct_from_rate": 3.45
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

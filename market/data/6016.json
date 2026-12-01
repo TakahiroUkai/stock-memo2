@@ -1,0 +1,119 @@
+{
+ "code": "6016",
+ "ticker": "6016.T",
+ "fetched_at_jst": "2026-12-01T20:07:17+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Japan Engine Corporation",
+  "shortName": "JAPAN ENGINE CORPORATION",
+  "sector": "Industrials",
+  "industry": "Specialty Industrial Machinery",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 10030.0,
+  "regularMarketPrice": 10030.0,
+  "previousClose": 9800.0,
+  "trailingPE": 16.27956,
+  "forwardPE": null,
+  "priceToBook": 12.618304,
+  "trailingEps": 616.11,
+  "forwardEps": null,
+  "bookValue": 794.877,
+  "dividendRate": 98.0,
+  "dividendYield": 1.0,
+  "trailingAnnualDividendRate": 7.333,
+  "payoutRatio": 0.1591,
+  "marketCap": 84086939648,
+  "sharesOutstanding": 8383543,
+  "fiftyTwoWeekHigh": 17090.0,
+  "fiftyTwoWeekLow": 6910.0,
+  "returnOnEquity": 0.08513,
+  "longBusinessSummary": "Japan Engine Corporation designs, develops, manufactures, maintains, repairs, sells, and licenses marine internal combustion engines and related components in Japan, China, rest of Asia, and internationally. It offers UE engines used in bulk carriers, tankers, car carrier ships, container ships, and other vessels. The company also engages in the manufacture and sale of shield machine components for subway construction and tunnel boring; and machining and assembly of large sized products, including injection molding machines and testing devices. In addition, it provides pressure-relief control valve blocks, cylinder covers, piston crowns, piston heads and metallic sliding bearings, bedplates and shield machines, and resin granulators. The company was formerly known as Kobe Diesel Co., Ltd. and changed its name to Japan Engine Corporation in April 2017. Japan Engine Corporation was founded in 1910 and is headquartered in Akashi, Japan."
+ },
+ "price_date": "2026-12-01",
+ "close": 10030.0,
+ "volume": 47400.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-25",
+   "close": 8710.0
+  },
+  {
+   "date": "2026-11-26",
+   "close": 9000.0
+  },
+  {
+   "date": "2026-11-27",
+   "close": 9700.0
+  },
+  {
+   "date": "2026-11-30",
+   "close": 9800.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 10030.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 29707108000.0,
+   "Operating Income": 5458304000.0,
+   "Pretax Income": 6419720000.0,
+   "Net Income": 4758460000.0,
+   "Basic EPS": 567.58
+  },
+  "2025-03-31": {
+   "Total Revenue": 28862663000.0,
+   "Operating Income": 5090935000.0,
+   "Pretax Income": 5458370000.0,
+   "Net Income": 4326113000.0,
+   "Basic EPS": 516.01
+  },
+  "2024-03-31": {
+   "Total Revenue": 20969501000.0,
+   "Operating Income": 2188942000.0,
+   "Pretax Income": 3366865000.0,
+   "Net Income": 2548187000.0,
+   "Basic EPS": 303.92
+  },
+  "2023-03-31": {
+   "Total Revenue": 15248603000.0,
+   "Operating Income": 442080000.0,
+   "Pretax Income": 704464000.0,
+   "Net Income": 808849000.0,
+   "Basic EPS": 96.466667
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null,
+   "Basic EPS": null
+  }
+ },
+ "dividends_by_year": {
+  "2010": 6.67,
+  "2011": 10.0,
+  "2012": 6.67,
+  "2016": 3.33,
+  "2017": 6.67,
+  "2018": 10.0,
+  "2019": 5.0,
+  "2020": 7.67,
+  "2021": 6.67,
+  "2022": 8.0,
+  "2023": 19.33,
+  "2024": 53.33,
+  "2025": 76.0,
+  "2026": 98.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 1003000,
+  "dividend_yield_pct_from_rate": 0.98
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

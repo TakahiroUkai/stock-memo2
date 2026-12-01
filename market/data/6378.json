@@ -1,0 +1,124 @@
+{
+ "code": "6378",
+ "ticker": "6378.T",
+ "fetched_at_jst": "2026-12-01T20:07:17+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Kimura Chemical Plants Co., Ltd.",
+  "shortName": "KIMURA CHEMICAL PLANTS CO",
+  "sector": "Industrials",
+  "industry": "Specialty Industrial Machinery",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1117.0,
+  "regularMarketPrice": 1117.0,
+  "previousClose": 1086.0,
+  "trailingPE": 8.769726,
+  "forwardPE": null,
+  "priceToBook": 1.0294125,
+  "trailingEps": 127.37,
+  "forwardEps": null,
+  "bookValue": 1085.085,
+  "dividendRate": 41.0,
+  "dividendYield": 3.78,
+  "trailingAnnualDividendRate": 41.0,
+  "payoutRatio": 0.32209998,
+  "marketCap": 21518999552,
+  "sharesOutstanding": 19264997,
+  "fiftyTwoWeekHigh": 1950.0,
+  "fiftyTwoWeekLow": 983.0,
+  "returnOnEquity": 0.12377,
+  "longBusinessSummary": "Kimura Chemical Plants Co., Ltd. operates as an engineering company. The company offers chemical equipment, including evaporation and concentration plants engineering and concentration, material works, skid mounted units, and solvent recovery systems. It also provides nuclear equipment, such as transport packaging, hot cells, evaporator packages for recovering boric acid, equipment for radioactive treatment, equipment for radiation shielding, electric boilers, globe boxes, fuel handling equipment, irradiation equipment, cleaners for medical treatments, and dust samplers, as well as installations for MOX fuel manufacturing. Kimura Chemical Plants Co., Ltd. was founded in 1924 and is headquartered in Amagasaki, Japan."
+ },
+ "price_date": "2026-12-01",
+ "close": 1117.0,
+ "volume": 85800.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-25",
+   "close": 1044.0
+  },
+  {
+   "date": "2026-11-26",
+   "close": 1039.0
+  },
+  {
+   "date": "2026-11-27",
+   "close": 1073.0
+  },
+  {
+   "date": "2026-11-30",
+   "close": 1086.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 1117.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 27972000000.0,
+   "Operating Income": 3030000000.0,
+   "Pretax Income": 3161000000.0,
+   "Net Income": 2259000000.0,
+   "Basic EPS": 115.1
+  },
+  "2025-03-31": {
+   "Total Revenue": 26431000000.0,
+   "Operating Income": 3018000000.0,
+   "Pretax Income": 3186000000.0,
+   "Net Income": 2309000000.0,
+   "Basic EPS": 116.61
+  },
+  "2024-03-31": {
+   "Total Revenue": 24670000000.0,
+   "Operating Income": 2097000000.0,
+   "Pretax Income": 2248000000.0,
+   "Net Income": 1552000000.0,
+   "Basic EPS": 78.47
+  },
+  "2023-03-31": {
+   "Total Revenue": 21553000000.0,
+   "Operating Income": 1742000000.0,
+   "Pretax Income": 1469000000.0,
+   "Net Income": 999000000.0,
+   "Basic EPS": 50.75
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null,
+   "Basic EPS": null
+  }
+ },
+ "dividends_by_year": {
+  "2001": 2.5,
+  "2008": 4.0,
+  "2010": 5.0,
+  "2011": 5.0,
+  "2012": 5.0,
+  "2013": 5.0,
+  "2014": 7.0,
+  "2015": 7.0,
+  "2016": 7.0,
+  "2017": 7.0,
+  "2018": 8.0,
+  "2019": 12.0,
+  "2020": 12.0,
+  "2021": 15.0,
+  "2022": 20.0,
+  "2023": 15.0,
+  "2024": 20.0,
+  "2025": 41.0,
+  "2026": 41.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 111700,
+  "dividend_yield_pct_from_rate": 3.67
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
