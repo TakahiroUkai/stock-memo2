@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30 10:50 JST",
+ "updated_at": "2026-12-01 18:18 JST",
  "sites": [
   {
    "key": "stock",
@@ -218,9 +218,9 @@
    "name": "Claudeあれこれ(あんなことこんなことClaude)",
    "path": "/anna-konna-claude/",
    "last30": {
-    "views": 96,
-    "users": 4,
-    "sessions": 10
+    "views": 95,
+    "users": 3,
+    "sessions": 9
    },
    "daily": [
     {
@@ -282,8 +282,8 @@
     {
      "path": "/anna-konna-claude/",
      "title": "あんなことこんなことClaude",
-     "views": 13,
-     "users": 2
+     "views": 12,
+     "users": 1
     },
     {
      "path": "/anna-konna-claude/",
@@ -588,9 +588,9 @@
    "name": "机タイム素材集",
    "path": "/tsukue-time/",
    "last30": {
-    "views": 119,
-    "users": 16,
-    "sessions": 26
+    "views": 121,
+    "users": 17,
+    "sessions": 27
    },
    "daily": [
     {
@@ -664,6 +664,12 @@
      "views": 25,
      "users": 1,
      "sessions": 1
+    },
+    {
+     "date": "2026-11-30",
+     "views": 2,
+     "users": 1,
+     "sessions": 1
     }
    ],
    "top_pages": [
@@ -676,8 +682,8 @@
     {
      "path": "/tsukue-time/",
      "title": "机タイム素材集|幼児向けの無料ぬりえ・なぞり書きプリント",
-     "views": 12,
-     "users": 4
+     "views": 13,
+     "users": 5
     },
     {
      "path": "/tsukue-time/research/",
@@ -818,6 +824,12 @@
      "users": 1
     },
     {
+     "path": "/tsukue-time/art/s-xmas-bear.html",
+     "title": "ぬりえ クリスマスのくま|幼児向けの無料・印刷用 | 机タイム素材集",
+     "views": 1,
+     "users": 1
+    },
+    {
      "path": "/tsukue-time/art/xmas-tree-maker.html",
      "title": "クリスマスツリーメーカー(ぬりえ・シール台紙) | 机タイム素材集",
      "views": 1,
@@ -838,12 +850,6 @@
     {
      "path": "/tsukue-time/daily/big-castle-1.html",
      "title": "おおきなぬりえ おしろ 1/4 | 机タイム素材集",
-     "views": 1,
-     "users": 1
-    },
-    {
-     "path": "/tsukue-time/daily/cal-01.html",
-     "title": "カレンダー 1月(ふたりぶん) | 机タイム素材集",
      "views": 1,
      "users": 1
     }
