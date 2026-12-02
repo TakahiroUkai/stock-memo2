@@ -1,0 +1,116 @@
+{
+ "code": "9233",
+ "ticker": "9233.T",
+ "fetched_at_jst": "2026-12-02T20:07:02+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Asia Air Survey Co., Ltd.",
+  "shortName": "ASIA AIR SURVEY CO",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1025.0,
+  "regularMarketPrice": 1025.0,
+  "previousClose": 1018.0,
+  "trailingPE": 11.052404,
+  "forwardPE": null,
+  "priceToBook": 0.8059399,
+  "trailingEps": 92.74,
+  "forwardEps": null,
+  "bookValue": 1271.807,
+  "dividendRate": 44.0,
+  "dividendYield": 4.32,
+  "trailingAnnualDividendRate": 0.0,
+  "payoutRatio": 0.5457,
+  "marketCap": 18653497344,
+  "sharesOutstanding": 18198534,
+  "fiftyTwoWeekHigh": 1333.0,
+  "fiftyTwoWeekLow": 1010.0,
+  "returnOnEquity": 0.075440004,
+  "longBusinessSummary": "Asia Air Survey Co., Ltd. provides aerial surveying services and products in Japan and internationally. It offers geospatial survey services, including space-borne remote sensing, aerial photography, airborne and mobile LiDAR surveying, UAV aerial surveying services, etc. The company also engages in the map-making, GIS data preparation, 3D models creation and visualization, LiDAR data analysis and visualization, administration-support GIS, and mapping system and 3DViewer system development activities, as well as the provision of red relief image maps. In addition, it provides disaster management services, including erosion control, volcanic disaster prevention, and river disaster prevention consulting, as well as regional planning for disaster prevention; and environmental management services, such as biodiversity conservation, environmental assessment, forest resources management, soil contamination investigation, support for environmental rehabilitation, and renewable energy development. Further, the company offers infrastructure asset management services, including urban and regional planning; planning and designing of public facilities, such as roads, ports, bridges, rivers, and lifeline facilities; maintenance engineering services comprising investigation, diagnosis, analysis, monitoring, and reinforcement; and system and database for facility management. Asia Air Survey Co., Ltd. was formerly known as Asia Airlines Measurement Ltd and changed its name to Asia Air Survey Co., Ltd. in 1963. The company was incorporated in 1949 and is headquartered in Tokyo, Japan."
+ },
+ "price_date": "2026-12-02",
+ "close": 1025.0,
+ "volume": 18900.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-26",
+   "close": 1024.0
+  },
+  {
+   "date": "2026-11-27",
+   "close": 1021.0
+  },
+  {
+   "date": "2026-11-30",
+   "close": 1020.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 1018.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 1025.0
+  }
+ ],
+ "annual": {
+  "2025-09-30": {
+   "Total Revenue": 41591491000.0,
+   "Operating Income": 2856471000.0,
+   "Pretax Income": 2911215000.0,
+   "Net Income": 1803117000.0
+  },
+  "2024-09-30": {
+   "Total Revenue": 40270804000.0,
+   "Operating Income": 2850108000.0,
+   "Pretax Income": 2991982000.0,
+   "Net Income": 1902159000.0
+  },
+  "2023-09-30": {
+   "Total Revenue": 37304148000.0,
+   "Operating Income": 2746137000.0,
+   "Pretax Income": 2775872000.0,
+   "Net Income": 1848432000.0
+  },
+  "2022-09-30": {
+   "Total Revenue": 33674202000.0,
+   "Operating Income": 2465572000.0,
+   "Pretax Income": 2650023000.0,
+   "Net Income": 1727839000.0
+  }
+ },
+ "dividends_by_year": {
+  "2001": 8.0,
+  "2002": 8.0,
+  "2003": 8.0,
+  "2004": 5.0,
+  "2007": 5.0,
+  "2010": 5.0,
+  "2011": 3.0,
+  "2012": 5.0,
+  "2013": 5.0,
+  "2014": 7.0,
+  "2015": 7.0,
+  "2016": 7.0,
+  "2017": 10.0,
+  "2018": 10.0,
+  "2019": 12.0,
+  "2020": 24.0,
+  "2021": 14.0,
+  "2022": 28.0,
+  "2023": 31.0,
+  "2024": 44.0,
+  "2025": 44.0,
+  "2026": 44.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 102500,
+  "dividend_yield_pct_from_rate": 4.29
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

@@ -1,0 +1,124 @@
+{
+ "code": "5282",
+ "ticker": "5282.T",
+ "fetched_at_jst": "2026-12-02T20:07:02+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "GEOSTR Corporation",
+  "shortName": "GEOSTR CORP",
+  "sector": "Basic Materials",
+  "industry": "Building Materials",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 362.0,
+  "regularMarketPrice": 362.0,
+  "previousClose": 361.0,
+  "trailingPE": 4.7277,
+  "forwardPE": 10.77381,
+  "priceToBook": 0.4455719,
+  "trailingEps": 76.57,
+  "forwardEps": 33.6,
+  "bookValue": 812.439,
+  "dividendRate": 14.0,
+  "dividendYield": 3.88,
+  "trailingAnnualDividendRate": 14.0,
+  "payoutRatio": 0.1833,
+  "marketCap": 11089833984,
+  "sharesOutstanding": 30634899,
+  "fiftyTwoWeekHigh": 508.0,
+  "fiftyTwoWeekLow": 336.0,
+  "returnOnEquity": 0.09674,
+  "longBusinessSummary": "GEOSTR Corporation engages in the manufacture and sale of precast concrete products for civil engineering in Japan. The company provides shield tunnels, precast box and arch culverts, earthquake-resistant precast culverts, mountain tunnels, bridges, earth retaining walls and structures, simple bridge and precast piers, concrete slabs, precast seawalls and guard fences, tunnel linings, precast RC pavements, precast concrete panels, and precast tunnels. Its products are used in construction of roads, railroads, water and sewage systems, retention ponds and flood control measures, river and waterways, electricity/gas/utility tunnels, reservoirs, dams, ports, airports, and defense projects. The company was formerly known as Nippon Concrete Industries Co., Ltd. and changed its name to GEOSTR Corporation in July 1994. GEOSTR Corporation was founded in 1958 and is based in Tokyo, Japan."
+ },
+ "price_date": "2026-12-02",
+ "close": 362.0,
+ "volume": 35100.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-26",
+   "close": 355.0
+  },
+  {
+   "date": "2026-11-27",
+   "close": 357.0
+  },
+  {
+   "date": "2026-11-30",
+   "close": 360.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 361.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 362.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 28858829000.0,
+   "Operating Income": 2050900000.0,
+   "Pretax Income": 2856810000.0,
+   "Net Income": 1852049000.0
+  },
+  "2025-03-31": {
+   "Total Revenue": 28527972000.0,
+   "Operating Income": 1551198000.0,
+   "Pretax Income": 1286479000.0,
+   "Net Income": 835467000.0
+  },
+  "2024-03-31": {
+   "Total Revenue": 26910057000.0,
+   "Operating Income": 1831134000.0,
+   "Pretax Income": 1686424000.0,
+   "Net Income": 1102972000.0
+  },
+  "2023-03-31": {
+   "Total Revenue": 25236269000.0,
+   "Operating Income": 1522106000.0,
+   "Pretax Income": 1277074000.0,
+   "Net Income": 645952000.0
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2001": 7.0,
+  "2002": 6.0,
+  "2003": 5.5,
+  "2004": 2.5,
+  "2005": 5.0,
+  "2006": 5.0,
+  "2007": 2.0,
+  "2008": 3.0,
+  "2011": 3.0,
+  "2012": 3.5,
+  "2013": 4.5,
+  "2014": 2.0,
+  "2015": 1.0,
+  "2016": 15.0,
+  "2017": 18.5,
+  "2018": 21.0,
+  "2019": 14.5,
+  "2020": 5.0,
+  "2021": 8.5,
+  "2022": 14.0,
+  "2023": 6.0,
+  "2024": 14.0,
+  "2025": 12.0,
+  "2026": 14.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 36200,
+  "dividend_yield_pct_from_rate": 3.87
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
