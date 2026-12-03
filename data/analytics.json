@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 00:58 JST",
+ "updated_at": "2026-12-04 05:27 JST",
  "sites": [
   {
    "key": "stock",
@@ -218,9 +218,9 @@
    "name": "Claudeあれこれ(あんなことこんなことClaude)",
    "path": "/anna-konna-claude/",
    "last30": {
-    "views": 89,
-    "users": 3,
-    "sessions": 8
+    "views": 91,
+    "users": 5,
+    "sessions": 10
    },
    "daily": [
     {
@@ -276,6 +276,12 @@
      "views": 5,
      "users": 1,
      "sessions": 2
+    },
+    {
+     "date": "2026-12-03",
+     "views": 2,
+     "users": 2,
+     "sessions": 2
     }
    ],
    "top_pages": [
@@ -288,8 +294,8 @@
     {
      "path": "/anna-konna-claude/",
      "title": "あんなことこんなことClaude|Claudeの使い方を、コピーして試せるプロンプトつきで紹介",
-     "views": 4,
-     "users": 3
+     "views": 6,
+     "users": 5
     },
     {
      "path": "/anna-konna-claude/tips/image-generation-with-actions.html",
@@ -588,9 +594,9 @@
    "name": "机タイム素材集",
    "path": "/tsukue-time/",
    "last30": {
-    "views": 105,
-    "users": 6,
-    "sessions": 16
+    "views": 104,
+    "users": 5,
+    "sessions": 15
    },
    "daily": [
     {
@@ -682,8 +688,8 @@
     {
      "path": "/tsukue-time/",
      "title": "机タイム素材集",
-     "views": 15,
-     "users": 2
+     "views": 14,
+     "users": 1
     },
     {
      "path": "/tsukue-time/",

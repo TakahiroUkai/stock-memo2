@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-03 01:05 JST",
+ "updated_at": "2026-12-04 05:34 JST",
  "range": {
-  "start": "2026-11-04",
-  "end": "2026-12-01"
+  "start": "2026-11-05",
+  "end": "2026-12-02"
  },
  "sites": [
   {
@@ -197,6 +197,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-01",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -212,7 +219,7 @@
     }
    ],
    "index": {
-    "total": 66,
+    "total": 67,
     "checked": 14,
     "indexed": 1,
     "states": {
@@ -436,6 +443,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-01",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -451,12 +465,12 @@
     }
    ],
    "index": {
-    "total": 148,
-    "checked": 14,
+    "total": 150,
+    "checked": 15,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 13
+     "URL が Google に認識されていません": 14
     },
     "not_indexed_sample": [
      {
@@ -675,6 +689,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-01",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [
@@ -706,12 +727,12 @@
     }
    ],
    "index": {
-    "total": 39,
-    "checked": 13,
+    "total": 40,
+    "checked": 14,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 12
+     "URL が Google に認識されていません": 13
     },
     "not_indexed_sample": [
      {
@@ -930,6 +951,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-01",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [
@@ -961,12 +989,12 @@
     }
    ],
    "index": {
-    "total": 187,
-    "checked": 14,
+    "total": 188,
+    "checked": 15,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 13
+     "URL が Google に認識されていません": 14
     },
     "not_indexed_sample": [
      {
