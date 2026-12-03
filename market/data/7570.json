@@ -1,0 +1,124 @@
+{
+ "code": "7570",
+ "ticker": "7570.T",
+ "fetched_at_jst": "2026-12-03T20:26:22+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Hashimoto Sogyo Holdings Co.,Ltd.",
+  "shortName": "HASHIMOTO SOGYO HOLDINGS CO LTD",
+  "sector": "Industrials",
+  "industry": "Building Products & Equipment",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1303.0,
+  "regularMarketPrice": 1303.0,
+  "previousClose": 1285.0,
+  "trailingPE": 8.552114,
+  "forwardPE": null,
+  "priceToBook": 0.6671907,
+  "trailingEps": 152.36,
+  "forwardEps": null,
+  "bookValue": 1952.965,
+  "dividendRate": 52.0,
+  "dividendYield": 4.05,
+  "trailingAnnualDividendRate": 51.0,
+  "payoutRatio": 0.33470002,
+  "marketCap": 25398607872,
+  "sharesOutstanding": 19492408,
+  "fiftyTwoWeekHigh": 1549.0,
+  "fiftyTwoWeekLow": 1214.0,
+  "returnOnEquity": 0.08164,
+  "longBusinessSummary": "Hashimoto Sogyo Holdings Co.,Ltd. engages in the processing, manufacture, and sale of plumbing and housing equipment in Japan. The company is involved in the sale, development, management, and maintenance of office computer products and software; worker dispatch business; consulting business for business operations; planning and instruction for obtaining various qualifications; and leasing and management of real estate. It also engages in the travel, medical care, and sports related businesses. It also offers pipe materials such as refrigerant pipe insulation, sewage and rainwater trout, water supply, hot water, gas and drain pipes; sanitary ware/metal fittings includes toilet, warm water toilet seat, paper holder, faucet fittings, electric water heater, handrail, and welfare equipment. In addition, the company provides housing equipment such as window frame, wash basin bus, water heater, dishwasher, system kitchen, stove, flooring, door, and floor heating; and air conditioning equipment, includes bathroom dryer, air cleaner and conditioner, ventilation fan, IH heater, solar system, and storage battery. Hashimoto Sogyo Holdings Co.,Ltd. was formerly known as Hashimoto Sogyo Co., Ltd. and changed its name to Hashimoto Sogyo Holdings Co.,Ltd. in April 2016. The company was founded in 1890 and is headquartered in Chuo, Japan."
+ },
+ "price_date": "2026-12-03",
+ "close": 1303.0,
+ "volume": 22800.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-27",
+   "close": 1253.0
+  },
+  {
+   "date": "2026-11-30",
+   "close": 1261.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 1282.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 1285.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 1303.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 172462000000.0,
+   "Operating Income": 2529000000.0,
+   "Pretax Income": 4200000000.0,
+   "Net Income": 2818000000.0
+  },
+  "2025-03-31": {
+   "Total Revenue": 165339000000.0,
+   "Operating Income": 2446000000.0,
+   "Pretax Income": 4073000000.0,
+   "Net Income": 2890000000.0
+  },
+  "2024-03-31": {
+   "Total Revenue": 155633000000.0,
+   "Operating Income": 2313000000.0,
+   "Pretax Income": 4459000000.0,
+   "Net Income": 2609000000.0
+  },
+  "2023-03-31": {
+   "Total Revenue": 148189000000.0,
+   "Operating Income": 2808000000.0,
+   "Pretax Income": 3869000000.0,
+   "Net Income": 2569000000.0
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2000": 2.75,
+  "2001": 4.13,
+  "2002": 4.13,
+  "2003": 4.96,
+  "2004": 6.61,
+  "2007": 12.4,
+  "2008": 6.2,
+  "2010": 9.3,
+  "2011": 11.16,
+  "2012": 11.36,
+  "2013": 11.36,
+  "2014": 15.0,
+  "2015": 13.64,
+  "2016": 14.55,
+  "2017": 14.55,
+  "2018": 16.36,
+  "2019": 23.5,
+  "2020": 26.5,
+  "2021": 33.0,
+  "2022": 37.5,
+  "2023": 41.0,
+  "2024": 45.0,
+  "2025": 49.0,
+  "2026": 51.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 130300,
+  "dividend_yield_pct_from_rate": 3.99
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

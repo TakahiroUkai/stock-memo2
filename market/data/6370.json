@@ -1,0 +1,120 @@
+{
+ "code": "6370",
+ "ticker": "6370.T",
+ "fetched_at_jst": "2026-12-03T20:26:22+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Kurita Water Industries Ltd.",
+  "shortName": "KURITA WATER INDUSTRIES",
+  "sector": "Industrials",
+  "industry": "Pollution & Treatment Controls",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 5775.0,
+  "regularMarketPrice": 5775.0,
+  "previousClose": 5493.0,
+  "trailingPE": 24.077547,
+  "forwardPE": 17.205423,
+  "priceToBook": 2.0321884,
+  "trailingEps": 239.85,
+  "forwardEps": 335.65,
+  "bookValue": 2841.764,
+  "dividendRate": 134.0,
+  "dividendYield": 2.44,
+  "trailingAnnualDividendRate": 56.0,
+  "payoutRatio": 0.524,
+  "marketCap": 608218447872,
+  "sharesOutstanding": 105319205,
+  "fiftyTwoWeekHigh": 9919.0,
+  "fiftyTwoWeekLow": 4647.0,
+  "returnOnEquity": 0.08279,
+  "longBusinessSummary": "Kurita Water Industries Ltd., together with its subsidiaries, provides water treatment chemicals and equipment in Japan, rest of Asia, North and South America, Europe, the Middle East, and Africa. The company operates through Electronics Market and General Water Treatment Market segments. The company offers boiler water, cooling water, and wastewater treatment chemicals; water and wastewater treatment systems; maintenance services; ultrapure water supply; engineering, chemical, and physical cleaning; precision tool cleaning and recycling; operation and maintenance of water treatment facilities; soil and groundwater remediation and survey; and analysis and consigned testing services. It also manufactures and sells water purifiers, softeners, filtration systems, water purifying faucets, faucets, pure water production equipment, and other products and services for commercial and household use. The company serves the electronics, pulp and paper, oil refining and petrochemical, iron and steel, automotive, food and beverage, office and commercial facilities, and power industries. Kurita Water Industries Ltd. was incorporated in 1949 and is headquartered in Nakano, Japan."
+ },
+ "price_date": "2026-12-03",
+ "close": 5775.0,
+ "volume": 619400.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-27",
+   "close": 5232.0
+  },
+  {
+   "date": "2026-11-30",
+   "close": 5316.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 5377.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 5493.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 5775.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 402889000000.0,
+   "Operating Income": 58289000000.0,
+   "Pretax Income": 58160000000.0,
+   "Net Income": 15957000000.0
+  },
+  "2025-03-31": {
+   "Total Revenue": 388814000000.0,
+   "Operating Income": 49919000000.0,
+   "Pretax Income": 50709000000.0,
+   "Net Income": 20305000000.0
+  },
+  "2024-03-31": {
+   "Total Revenue": 384825000000.0,
+   "Operating Income": 41232000000.0,
+   "Pretax Income": 41686000000.0,
+   "Net Income": 29189000000.0
+  },
+  "2023-03-31": {
+   "Total Revenue": 344608000000.0,
+   "Operating Income": 29059000000.0,
+   "Pretax Income": 30151000000.0,
+   "Net Income": 20134000000.0
+  }
+ },
+ "dividends_by_year": {
+  "2001": 16.0,
+  "2002": 16.0,
+  "2003": 16.0,
+  "2004": 17.0,
+  "2005": 20.0,
+  "2006": 24.0,
+  "2007": 30.0,
+  "2008": 34.0,
+  "2009": 34.0,
+  "2010": 38.0,
+  "2011": 39.0,
+  "2012": 41.0,
+  "2013": 43.0,
+  "2014": 45.0,
+  "2015": 47.0,
+  "2016": 49.0,
+  "2017": 51.0,
+  "2018": 53.0,
+  "2019": 58.0,
+  "2020": 63.0,
+  "2021": 68.0,
+  "2022": 75.0,
+  "2023": 81.0,
+  "2024": 88.0,
+  "2025": 102.0,
+  "2026": 123.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 577500,
+  "dividend_yield_pct_from_rate": 2.32
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
