@@ -1,6 +1,14 @@
 {
- "generated_at_jst": "2026-12-03T20:22:23+09:00",
+ "generated_at_jst": "2026-12-03T20:24:13+09:00",
  "items": [
+  {
+   "code": "4245",
+   "ok": true,
+   "price_date": "2026-12-03",
+   "close": 723.0,
+   "stale": false,
+   "errors": []
+  },
   {
    "code": "7925",
    "ok": false,
@@ -13,16 +21,6 @@
   },
   {
    "code": "6403",
-   "ok": false,
-   "price_date": null,
-   "close": null,
-   "stale": true,
-   "errors": [
-    "株価の基準日が取れませんでした"
-   ]
-  },
-  {
-   "code": "5343",
    "ok": false,
    "price_date": null,
    "close": null,

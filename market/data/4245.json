@@ -1,7 +1,7 @@
 {
  "code": "4245",
  "ticker": "4245.T",
- "fetched_at_jst": "2026-12-03T20:07:43+09:00",
+ "fetched_at_jst": "2026-12-03T20:24:13+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
