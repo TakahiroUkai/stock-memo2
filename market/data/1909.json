@@ -1,0 +1,80 @@
+{
+ "code": "1909",
+ "ticker": "1909.T",
+ "fetched_at_jst": "2026-12-03T20:07:43+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [
+  "株価の基準日が取れませんでした"
+ ],
+ "info": {
+  "longName": "Nippon Dry-Chemical Co Ltd",
+  "shortName": "NIPPON DRY-CHEMICAL CO LTD",
+  "sector": "Industrials",
+  "industry": "Security & Protection Services",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 3700.0,
+  "regularMarketPrice": null,
+  "previousClose": 3700.0,
+  "trailingPE": 4.3706295e-06,
+  "forwardPE": 7.5126905,
+  "priceToBook": 3.073271,
+  "trailingEps": 846560000.0,
+  "forwardEps": 492.5,
+  "bookValue": 1203.929,
+  "dividendRate": 98988120.0,
+  "dividendYield": 0.0061000003,
+  "trailingAnnualDividendRate": 22.5,
+  "payoutRatio": 0.1168,
+  "marketCap": 22200,
+  "sharesOutstanding": 6,
+  "fiftyTwoWeekHigh": 16937967600.0,
+  "fiftyTwoWeekLow": 3700.0,
+  "returnOnEquity": 0.16937,
+  "longBusinessSummary": "Nippon Dry-Chemical Co., Ltd. engages in the design, manufacture, and sale of disaster prevention equipment in Japan and internationally. The company provides disaster prevention equipment, including sprinkler systems, fire suppression systems, tunnel disaster prevention systems; foam, carbon dioxide, Halon 1301, and powder fire extinguishing equipment; water sprays and curtains, indoor/outdoor fire hydrants, and monitoring equipment; centralized control systems and equipment; and a range of ship fire extinguishing equipment for buildings, plants, and ships. It also offers automatic fire alarm systems, such as P-type and R-type systems, differential distributed sensor thermocouple type, residential fire alarms, and the VESDA smoke detention system. In addition, the company provides maintenance and inspection services for firefighting equipment, as well as hazardous materials facility inspection services. Further, it offers protective equipment, emergency escape equipment, evacuation kits, emergency bags, preserved food and drinking water, and portable toilets. Nippon Dry-Chemical Co., Ltd. was founded in 1955 and is based in Tokyo, Japan."
+ },
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 60518763000.0,
+   "Operating Income": 7985632000.0,
+   "Pretax Income": 7741361000.0,
+   "Net Income": 5083544000.0,
+   "Basic EPS": 189.61
+  },
+  "2025-03-31": {
+   "Total Revenue": 55727078000.0,
+   "Operating Income": 6128252000.0,
+   "Pretax Income": 5745685000.0,
+   "Net Income": 3958283000.0,
+   "Basic EPS": 147.67
+  },
+  "2024-03-31": {
+   "Total Revenue": 55878150000.0,
+   "Operating Income": 4775096000.0,
+   "Pretax Income": 5115488000.0,
+   "Net Income": 3287384000.0,
+   "Basic EPS": 120.385
+  },
+  "2023-03-31": {
+   "Total Revenue": 50224931000.0,
+   "Operating Income": 3858287000.0,
+   "Pretax Income": 4052279000.0,
+   "Net Income": 2539042000.0,
+   "Basic EPS": 91.6275
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null,
+   "Basic EPS": null
+  }
+ },
+ "dividends_by_year": {},
+ "derived": {
+  "min_purchase_yen_100sh": null,
+  "dividend_yield_pct_from_rate": null
+ },
+ "stale": true,
+ "ok": false
+}

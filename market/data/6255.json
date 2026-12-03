@@ -1,0 +1,107 @@
+{
+ "code": "6255",
+ "ticker": "6255.T",
+ "fetched_at_jst": "2026-12-03T20:07:43+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "NPC Incorporated",
+  "shortName": "NPC INCORPORATED",
+  "sector": "Industrials",
+  "industry": "Specialty Industrial Machinery",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 651.0,
+  "regularMarketPrice": 651.0,
+  "previousClose": 638.0,
+  "trailingPE": 29.166668,
+  "forwardPE": 7.5874124,
+  "priceToBook": 1.2785238,
+  "trailingEps": 22.32,
+  "forwardEps": 85.8,
+  "bookValue": 509.181,
+  "dividendRate": 11.0,
+  "dividendYield": 1.72,
+  "trailingAnnualDividendRate": 10.0,
+  "payoutRatio": 0.44599998,
+  "marketCap": 13637783552,
+  "sharesOutstanding": 20948976,
+  "fiftyTwoWeekHigh": 890.0,
+  "fiftyTwoWeekLow": 550.0,
+  "returnOnEquity": 0.04478,
+  "longBusinessSummary": "NPC Incorporated engages in the machinery and environmental businesses. The company researches and develops, and sells various equipment, including automated machines for automobile, electric, precision machine, film, medicine, electronic parts, and logistics industries. It also offers photovoltaic (PV) module manufacturing equipment, including cell testers, tabbing and stringing machines, layup machines, tape applicator, bussing machine, glass/sheet feeding machine, vacuum laminator, trimming machine, framing machine, j-box attachment/soldering/potting, inspection device, repair station, and buffer; vacuum bonding machines; and vacuum insulation panels sealing machines, etc. In addition, the company provides products and services related to PV panel inspection service, PV panel inspection device, PV panel reuse/recycling, PV panel disassembly equipment, etc. Further, the company sells vegetables cultivated in plant factory using artificial light. NPC Incorporated was incorporated in 1992 and is headquartered in Tokyo, Japan."
+ },
+ "price_date": "2026-12-03",
+ "close": 651.0,
+ "volume": 112000.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-27",
+   "close": 637.0
+  },
+  {
+   "date": "2026-11-30",
+   "close": 641.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 630.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 638.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 651.0
+  }
+ ],
+ "annual": {
+  "2025-08-31": {
+   "Total Revenue": 9272037000.0,
+   "Operating Income": 1920457000.0,
+   "Pretax Income": 1922181000.0,
+   "Net Income": 1325483000.0
+  },
+  "2024-08-31": {
+   "Total Revenue": 10797611000.0,
+   "Operating Income": 2436275000.0,
+   "Pretax Income": 2426511000.0,
+   "Net Income": 1676448000.0
+  },
+  "2023-08-31": {
+   "Total Revenue": 9320608000.0,
+   "Operating Income": 976975000.0,
+   "Pretax Income": 963305000.0,
+   "Net Income": 993176000.0
+  },
+  "2022-08-31": {
+   "Total Revenue": 4379235000.0,
+   "Operating Income": 620391000.0,
+   "Pretax Income": 535249000.0,
+   "Net Income": 379263000.0
+  }
+ },
+ "dividends_by_year": {
+  "2007": 0.75,
+  "2009": 8.0,
+  "2010": 4.0,
+  "2011": 4.0,
+  "2018": 2.0,
+  "2019": 3.5,
+  "2020": 3.5,
+  "2021": 2.0,
+  "2022": 2.0,
+  "2023": 6.0,
+  "2024": 10.0,
+  "2025": 10.0,
+  "2026": 10.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 65100,
+  "dividend_yield_pct_from_rate": 1.69
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

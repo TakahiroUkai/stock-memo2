@@ -1,7 +1,7 @@
 {
  "code": "4245",
  "ticker": "4245.T",
- "fetched_at_jst": "2026-11-26T20:07:42+09:00",
+ "fetched_at_jst": "2026-12-03T20:07:43+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,49 +11,49 @@
   "industry": "Waste Management",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 724.0,
-  "regularMarketPrice": 724.0,
-  "previousClose": 721.0,
-  "trailingPE": 11.414157,
+  "currentPrice": 723.0,
+  "regularMarketPrice": 723.0,
+  "previousClose": 724.0,
+  "trailingPE": 9.1035,
   "forwardPE": null,
-  "priceToBook": 0.9329272,
-  "trailingEps": 63.43,
+  "priceToBook": 0.9316386,
+  "trailingEps": 79.42,
   "forwardEps": null,
   "bookValue": 776.052,
   "dividendRate": 28.0,
-  "dividendYield": 3.88,
+  "dividendYield": 3.87,
   "trailingAnnualDividendRate": 24.0,
   "payoutRatio": 0.3022,
-  "marketCap": 9625943040,
+  "marketCap": 9612648448,
   "sharesOutstanding": 13295502,
   "fiftyTwoWeekHigh": 774.0,
   "fiftyTwoWeekLow": 645.0,
   "returnOnEquity": 0.107650004,
   "longBusinessSummary": "Daiki Axis Co., Ltd. manufactures, constructs, maintains, and sells various wastewater treatment equipment in Japan. The company is involved in the manufacturing, distribution, designing, and construction of products using synthetic resin and other materials; distribution and installation of construction materials and household equipment; and production and distribution of drinking water. It operates in China, Indonesia, India, Singapore, Sri Lanka, Vietnam, Myanmar, Bangladesh, and internationally. Daiki Axis Co., Ltd. was incorporated in 2005 and is headquartered in Matsuyama, Japan."
  },
- "price_date": "2026-11-26",
- "close": 724.0,
- "volume": 7500.0,
+ "price_date": "2026-12-03",
+ "close": 723.0,
+ "volume": 17900.0,
  "recent_closes": [
   {
-   "date": "2026-11-19",
-   "close": 728.0
+   "date": "2026-11-27",
+   "close": 723.0
   },
   {
-   "date": "2026-11-20",
-   "close": 716.0
-  },
-  {
-   "date": "2026-11-24",
-   "close": 721.0
-  },
-  {
-   "date": "2026-11-25",
-   "close": 721.0
-  },
-  {
-   "date": "2026-11-26",
+   "date": "2026-11-30",
    "close": 724.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 727.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 724.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 723.0
   }
  ],
  "annual": {
@@ -61,29 +61,25 @@
    "Total Revenue": 48321000000.0,
    "Operating Income": 1272000000.0,
    "Pretax Income": 1195000000.0,
-   "Net Income": 461000000.0,
-   "Basic EPS": 34.81
+   "Net Income": 461000000.0
   },
   "2024-12-31": {
    "Total Revenue": 46818000000.0,
    "Operating Income": 1049000000.0,
    "Pretax Income": 1091000000.0,
-   "Net Income": 352000000.0,
-   "Basic EPS": 26.48
+   "Net Income": 352000000.0
   },
   "2023-12-31": {
    "Total Revenue": 42681000000.0,
    "Operating Income": 660000000.0,
    "Pretax Income": 652000000.0,
-   "Net Income": 205000000.0,
-   "Basic EPS": 15.43
+   "Net Income": 205000000.0
   },
   "2022-12-31": {
    "Total Revenue": 39478000000.0,
    "Operating Income": 827000000.0,
    "Pretax Income": 1007000000.0,
-   "Net Income": 574000000.0,
-   "Basic EPS": 43.25
+   "Net Income": 574000000.0
   }
  },
  "dividends_by_year": {
@@ -103,7 +99,7 @@
   "2026": 12.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 72400,
+  "min_purchase_yen_100sh": 72300,
   "dividend_yield_pct_from_rate": 3.87
  },
  "business_days_old": 0,
