@@ -25,6 +25,7 @@ article h4{font-size:1rem;margin:18px 0 4px;color:var(--gr2)}
 table{border-collapse:collapse;width:100%;font-size:.88rem}
 th,td{border-bottom:1px solid var(--ln);padding:6px 8px;text-align:left;vertical-align:top}
 th{color:var(--gr2);white-space:nowrap;background:#f7fbf9}
+td.long{min-width:9em}
 .note,.src,.disc{font-size:.82rem;color:var(--mu)}
 .src a,footer a{color:var(--ac);overflow-wrap:anywhere}
 .disc{border-top:1px solid var(--ln);padding-top:12px;margin-top:18px}

@@ -52,6 +52,7 @@ article h4{font-size:1rem;margin:18px 0 4px;color:var(--gr2)}
 table{border-collapse:collapse;width:100%;font-size:.88rem}
 th,td{border-bottom:1px solid var(--ln);padding:6px 8px;text-align:left;vertical-align:top}
 th{color:var(--gr2);white-space:nowrap;background:#f7fbf9}
+td.long{min-width:9em}
 .note,.src,.disc{font-size:.82rem;color:var(--mu)}
 .src a,footer a{color:var(--ac);overflow-wrap:anywhere}
 .disc{border-top:1px solid var(--ln);padding-top:12px;margin-top:18px}
@@ -205,6 +206,22 @@ def hbar(c):
     return f'<div class="chart"><h5>{esc(c["title"])}{unit}</h5><div class="hbar">{rows}</div></div>'
 
 
+def widen_text_cells(h):
+    """列が4つ以上の表で、長い文のセルに幅を確保する(スマホで1〜2文字ずつ折り返さないように。表は横に動かして読む)。"""
+    def table(m):
+        t = m.group(0)
+        first = re.search(r"<tr.*?</tr>", t, re.S)
+        if not first or len(re.findall(r"<t[hd][ >]", first.group(0))) < 4:
+            return t
+        def cell(c):
+            text = html.unescape(re.sub(r"<[^>]+>", "", c.group(2))).strip()
+            if len(text) < 15 or "class=" in (c.group(1) or ""):
+                return c.group(0)
+            return f'<td class="long"{c.group(1) or ""}>{c.group(2)}</td>'
+        return re.sub(r"<td(\s[^>]*)?>(.*?)</td>", cell, t, flags=re.S)
+    return re.sub(r"<table[ >].*?</table>", table, h, flags=re.S)
+
+
 def apply_extras(p):
     secs = []
     for s in p["sections"]:
@@ -227,7 +244,7 @@ def apply_extras(p):
             assert t < len(pos), f"{p['id']}: {s['title']} に表{t}がありません"
             cs = "".join(hbar(c) if c["type"] == "hbar" else vbar(c) for c in by_table[t])
             h = h[:pos[t]] + f'<div class="charts">{cs}</div>' + h[pos[t]:]
-        secs.append((s["title"], h))
+        secs.append((s["title"], widen_text_cells(h)))
     return secs
 
 
@@ -407,8 +424,15 @@ def learn_page():
 BASE_URL = "https://takahiroukai.github.io/stock-memo2/"
 
 
-def write_sitemap():
+def write_sitemap(picks):
     """docs/ にある公開ページから sitemap.xml と robots.txt を作る(毎回のビルドで更新される)。"""
+    # 更新日は、記事なら記事の日付、一覧ページなら載っているいちばん新しい記事の日付。分からないページには付けない。
+    dates = {f"posts/{p['id']}.html": p["date"] for p in picks}
+    dates[""] = max(p["date"] for p in picks)
+    for k, _, _ in TAGS:
+        sub = [p["date"] for p in picks if k in tags_of(p)]
+        if sub:
+            dates[f"theme/{k}.html"] = max(sub)
     urls = []
     for dirpath, _, files in os.walk(OUT):
         for f in files:
@@ -420,7 +444,11 @@ def write_sitemap():
             elif rel.endswith("/index.html"):
                 rel = rel[: -len("index.html")]
             urls.append(BASE_URL + rel)
-    body = "".join(f"<url><loc>{html.escape(u)}</loc></url>" for u in sorted(set(urls)))
+    def entry(u):
+        d = dates.get(u[len(BASE_URL):])
+        mod = f"<lastmod>{d}</lastmod>" if d else ""
+        return f"<url><loc>{html.escape(u)}</loc>{mod}</url>"
+    body = "".join(entry(u) for u in sorted(set(urls)))
     open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf8").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n')
@@ -513,7 +541,7 @@ def main():
     open(os.path.join(OUT, "style.css"), "w", encoding="utf8").write(CSS + CSS_LEARN + CSS_LIST)
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     add_canonical()
-    n_urls = write_sitemap()
+    n_urls = write_sitemap(picks)
     print("built", len(picks), "posts,", len(quizzes), "quizzes, sitemap", n_urls, "urls")
 
 
