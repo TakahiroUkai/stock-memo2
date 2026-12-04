@@ -1,7 +1,7 @@
 {
  "code": "6255",
  "ticker": "6255.T",
- "fetched_at_jst": "2026-12-03T20:07:43+09:00",
+ "fetched_at_jst": "2026-12-04T20:06:52+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,34 +11,30 @@
   "industry": "Specialty Industrial Machinery",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 651.0,
-  "regularMarketPrice": 651.0,
-  "previousClose": 638.0,
-  "trailingPE": 29.166668,
-  "forwardPE": 7.5874124,
-  "priceToBook": 1.2785238,
-  "trailingEps": 22.32,
+  "currentPrice": 624.0,
+  "regularMarketPrice": 624.0,
+  "previousClose": 651.0,
+  "trailingPE": 27.272728,
+  "forwardPE": 7.272727,
+  "priceToBook": 1.2255913,
+  "trailingEps": 22.88,
   "forwardEps": 85.8,
-  "bookValue": 509.181,
+  "bookValue": 509.142,
   "dividendRate": 11.0,
-  "dividendYield": 1.72,
+  "dividendYield": 1.69,
   "trailingAnnualDividendRate": 10.0,
   "payoutRatio": 0.44599998,
-  "marketCap": 13637783552,
+  "marketCap": 13072160768,
   "sharesOutstanding": 20948976,
   "fiftyTwoWeekHigh": 890.0,
   "fiftyTwoWeekLow": 550.0,
-  "returnOnEquity": 0.04478,
+  "returnOnEquity": 0.04474,
   "longBusinessSummary": "NPC Incorporated engages in the machinery and environmental businesses. The company researches and develops, and sells various equipment, including automated machines for automobile, electric, precision machine, film, medicine, electronic parts, and logistics industries. It also offers photovoltaic (PV) module manufacturing equipment, including cell testers, tabbing and stringing machines, layup machines, tape applicator, bussing machine, glass/sheet feeding machine, vacuum laminator, trimming machine, framing machine, j-box attachment/soldering/potting, inspection device, repair station, and buffer; vacuum bonding machines; and vacuum insulation panels sealing machines, etc. In addition, the company provides products and services related to PV panel inspection service, PV panel inspection device, PV panel reuse/recycling, PV panel disassembly equipment, etc. Further, the company sells vegetables cultivated in plant factory using artificial light. NPC Incorporated was incorporated in 1992 and is headquartered in Tokyo, Japan."
  },
- "price_date": "2026-12-03",
- "close": 651.0,
- "volume": 112000.0,
+ "price_date": "2026-12-04",
+ "close": 624.0,
+ "volume": 163800.0,
  "recent_closes": [
-  {
-   "date": "2026-11-27",
-   "close": 637.0
-  },
   {
    "date": "2026-11-30",
    "close": 641.0
@@ -54,6 +50,10 @@
   {
    "date": "2026-12-03",
    "close": 651.0
+  },
+  {
+   "date": "2026-12-04",
+   "close": 624.0
   }
  ],
  "annual": {
@@ -98,8 +98,8 @@
   "2026": 10.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 65100,
-  "dividend_yield_pct_from_rate": 1.69
+  "min_purchase_yen_100sh": 62400,
+  "dividend_yield_pct_from_rate": 1.76
  },
  "business_days_old": 0,
  "stale": false,

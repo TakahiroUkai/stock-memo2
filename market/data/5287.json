@@ -1,0 +1,121 @@
+{
+ "code": "5287",
+ "ticker": "5287.T",
+ "fetched_at_jst": "2026-12-04T20:06:52+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Ito Yogyo Co., Ltd",
+  "shortName": "ITO YOGYO CO LTD",
+  "sector": "Industrials",
+  "industry": "Building Products & Equipment",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 725.0,
+  "regularMarketPrice": 725.0,
+  "previousClose": 716.0,
+  "trailingPE": 6.420475,
+  "forwardPE": null,
+  "priceToBook": 0.70409125,
+  "trailingEps": 112.92,
+  "forwardEps": null,
+  "bookValue": 1029.696,
+  "dividendRate": 20.0,
+  "dividendYield": 2.79,
+  "trailingAnnualDividendRate": 0.0,
+  "payoutRatio": 0.19479999,
+  "marketCap": 2143987456,
+  "sharesOutstanding": 2957224,
+  "fiftyTwoWeekHigh": 1644.0,
+  "fiftyTwoWeekLow": 650.0,
+  "returnOnEquity": -0.04126,
+  "longBusinessSummary": "Ito Yogyo Co., Ltd engages in the manufacture and sale of semi-dry cast concrete products in Japan. It operates through Concrete-related business; Construction equipment-related business; and Real estate-related business segments. The company offers road-related and Bicon products. It also imports and sells environmentally friendly products for use in sewage, landscaping, and water treatment; sells, installs, and maintains products for building equipment, such as air conditioning and water supply and drainage systems; and involved the leasing of rental apartments and office buildings. Ito Yogyo Co., Ltd was incorporated in 1950 and is headquartered in Osaka, Japan."
+ },
+ "price_date": "2026-12-04",
+ "close": 725.0,
+ "volume": 4000.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-30",
+   "close": 695.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 702.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 703.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 716.0
+  },
+  {
+   "date": "2026-12-04",
+   "close": 725.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 3933880000.0,
+   "Operating Income": 336617000.0,
+   "Pretax Income": 426787000.0,
+   "Net Income": 320717000.0
+  },
+  "2025-03-31": {
+   "Total Revenue": 3402547000.0,
+   "Operating Income": 201648000.0,
+   "Pretax Income": 387302000.0,
+   "Net Income": 349034000.0
+  },
+  "2024-03-31": {
+   "Total Revenue": 3132243000.0,
+   "Operating Income": 108973000.0,
+   "Pretax Income": 81599000.0,
+   "Net Income": 101553000.0
+  },
+  "2023-03-31": {
+   "Total Revenue": 3467346000.0,
+   "Operating Income": 179884000.0,
+   "Pretax Income": 167670000.0,
+   "Net Income": 131195000.0
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2001": 30.0,
+  "2002": 30.0,
+  "2003": 30.0,
+  "2004": 15.0,
+  "2009": 5.0,
+  "2011": 5.0,
+  "2012": 5.0,
+  "2013": 7.0,
+  "2014": 12.0,
+  "2015": 7.0,
+  "2016": 6.0,
+  "2017": 8.0,
+  "2018": 8.0,
+  "2019": 8.0,
+  "2020": 12.0,
+  "2021": 10.0,
+  "2022": 10.0,
+  "2023": 15.0,
+  "2024": 15.0,
+  "2025": 20.0,
+  "2026": 22.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 72500,
+  "dividend_yield_pct_from_rate": 2.76
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

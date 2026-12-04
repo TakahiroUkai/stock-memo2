@@ -1,0 +1,102 @@
+{
+ "code": "7065",
+ "ticker": "7065.T",
+ "fetched_at_jst": "2026-12-04T20:06:52+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "UPR Corporation",
+  "shortName": "UPR CORPORATION",
+  "sector": "Industrials",
+  "industry": "Rental & Leasing Services",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 782.0,
+  "regularMarketPrice": 782.0,
+  "previousClose": 781.0,
+  "trailingPE": 7.8585067,
+  "forwardPE": 5.421144,
+  "priceToBook": 0.61641735,
+  "trailingEps": 99.51,
+  "forwardEps": 144.25,
+  "bookValue": 1268.621,
+  "dividendRate": 38.0,
+  "dividendYield": 4.87,
+  "trailingAnnualDividendRate": 37.0,
+  "payoutRatio": 0.3762,
+  "marketCap": 5989725696,
+  "sharesOutstanding": 7659496,
+  "fiftyTwoWeekHigh": 1186.0,
+  "fiftyTwoWeekLow": 720.0,
+  "returnOnEquity": 0.08151,
+  "longBusinessSummary": "UPR Corporation primarily engages in the rental and sale of pallets and logistics equipment in Japan. The company offers logistics and IoT solutions; assist suits; and car sharing services. It is also involved in vehicle solution, remote monitoring, and overseas business. The company was incorporated in 1979 and is based in Tokyo, Japan."
+ },
+ "price_date": "2026-12-04",
+ "close": 782.0,
+ "volume": 11600.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-30",
+   "close": 764.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 763.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 772.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 781.0
+  },
+  {
+   "date": "2026-12-04",
+   "close": 782.0
+  }
+ ],
+ "annual": {
+  "2025-08-31": {
+   "Total Revenue": 15354233000.0,
+   "Operating Income": 277701000.0,
+   "Pretax Income": 576274000.0,
+   "Net Income": 336209000.0
+  },
+  "2024-08-31": {
+   "Total Revenue": 15463106000.0,
+   "Operating Income": 578254000.0,
+   "Pretax Income": 786251000.0,
+   "Net Income": 597349000.0
+  },
+  "2023-08-31": {
+   "Total Revenue": 14833865000.0,
+   "Operating Income": 830050000.0,
+   "Pretax Income": 1124769000.0,
+   "Net Income": 743782000.0
+  },
+  "2022-08-31": {
+   "Total Revenue": 13329210000.0,
+   "Operating Income": 532090000.0,
+   "Pretax Income": 1084612000.0,
+   "Net Income": 680916000.0
+  }
+ },
+ "dividends_by_year": {
+  "2019": 8.0,
+  "2020": 10.0,
+  "2021": 13.0,
+  "2022": 13.0,
+  "2023": 14.0,
+  "2024": 15.0,
+  "2025": 25.0,
+  "2026": 37.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 78200,
+  "dividend_yield_pct_from_rate": 4.86
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
