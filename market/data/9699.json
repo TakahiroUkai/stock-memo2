@@ -1,0 +1,121 @@
+{
+ "code": "9699",
+ "ticker": "9699.T",
+ "fetched_at_jst": "2026-12-04T20:20:34+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Nishio Holdings Co., Ltd.",
+  "shortName": "NISHIO HOLDINGS CO LTD",
+  "sector": "Industrials",
+  "industry": "Rental & Leasing Services",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 4345.0,
+  "regularMarketPrice": 4345.0,
+  "previousClose": 4375.0,
+  "trailingPE": 10.522365,
+  "forwardPE": 9.069088,
+  "priceToBook": 0.80450594,
+  "trailingEps": 412.93,
+  "forwardEps": 479.1,
+  "bookValue": 5400.83,
+  "dividendRate": 139.0,
+  "dividendYield": 3.18,
+  "trailingAnnualDividendRate": 136.0,
+  "payoutRatio": 0.3154,
+  "marketCap": 118742663168,
+  "sharesOutstanding": 27328575,
+  "fiftyTwoWeekHigh": 4880.0,
+  "fiftyTwoWeekLow": 3650.0,
+  "returnOnEquity": 0.08712,
+  "longBusinessSummary": "Nishio Holdings Co., Ltd. engages in the construction machinery rental business in Japan and internationally. The company offers various construction machinery for special sites, expressways/railways/airports/harbors, industrial complexes and plants, and repair works, as well as equipment for events and exhibitions, such as tents, stages, monitors, temporary stands, etc.; and support from transporting to assembling/disassembling the equipment. It also leases construction equipment, industrial machinery, machines for factory equipment maintenance, lifting equipment, tools, tower cranes, mobile elevated work platforms, power generators, and survey instruments; provides transportation services, construction work support, consulting, community-based services, compulsory vehicle liability insurance, electrical engineering works, temporary electrical installations, parking lot management, and car rental services; and develops and rents wastewater treatment equipment and hardware. In addition, the company rents and sells shoring equipment, laser measurement devices, equipment for managing working environments in factories, devices supporting reduced energy usage, forklift trucks, and elevated work platforms; specialized vehicles, including battery electric and hybrid vehicles; designs and constructs hybrid trusses; and repairs and inspects crane trucks, specialized vehicles, forklift trucks, and other vehicles. The company was formerly known as Nishio Rent All Co., Ltd. and changed its name to Nishio Holdings Co., Ltd. in April 2023. Nishio Holdings Co., Ltd. was incorporated in 1946 and is headquartered in Osaka, Japan."
+ },
+ "price_date": "2026-12-04",
+ "close": 4345.0,
+ "volume": 60100.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-30",
+   "close": 4355.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 4335.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 4335.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 4375.0
+  },
+  {
+   "date": "2026-12-04",
+   "close": 4345.0
+  }
+ ],
+ "annual": {
+  "2025-09-30": {
+   "Total Revenue": 214953000000.0,
+   "Operating Income": 19610000000.0,
+   "Pretax Income": 18056000000.0,
+   "Net Income": 12109000000.0
+  },
+  "2024-09-30": {
+   "Total Revenue": 198995000000.0,
+   "Operating Income": 18050000000.0,
+   "Pretax Income": 17572000000.0,
+   "Net Income": 11599000000.0
+  },
+  "2023-09-30": {
+   "Total Revenue": 185660000000.0,
+   "Operating Income": 16343000000.0,
+   "Pretax Income": 15715000000.0,
+   "Net Income": 10286000000.0
+  },
+  "2022-09-30": {
+   "Total Revenue": 170634000000.0,
+   "Operating Income": 14890000000.0,
+   "Pretax Income": 14271000000.0,
+   "Net Income": 9167000000.0
+  }
+ },
+ "dividends_by_year": {
+  "2000": 20.0,
+  "2001": 20.0,
+  "2002": 20.0,
+  "2003": 20.0,
+  "2004": 20.0,
+  "2005": 23.0,
+  "2006": 26.0,
+  "2007": 26.0,
+  "2008": 20.0,
+  "2009": 20.0,
+  "2010": 20.0,
+  "2011": 10.0,
+  "2012": 15.0,
+  "2013": 30.0,
+  "2014": 50.0,
+  "2015": 50.0,
+  "2016": 57.0,
+  "2017": 57.0,
+  "2018": 70.0,
+  "2019": 70.0,
+  "2020": 77.0,
+  "2021": 80.0,
+  "2022": 100.0,
+  "2023": 112.0,
+  "2024": 126.0,
+  "2025": 131.0,
+  "2026": 136.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 434500,
+  "dividend_yield_pct_from_rate": 3.2
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
