@@ -1,0 +1,116 @@
+{
+ "code": "9678",
+ "ticker": "9678.T",
+ "fetched_at_jst": "2026-12-04T20:18:43+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Kanamoto Co.,Ltd.",
+  "shortName": "KANAMOTO CO LTD",
+  "sector": "Industrials",
+  "industry": "Rental & Leasing Services",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 5520.0,
+  "regularMarketPrice": 5520.0,
+  "previousClose": 5520.0,
+  "trailingPE": 13.969731,
+  "forwardPE": 21.316034,
+  "priceToBook": 1.2196065,
+  "trailingEps": 395.14,
+  "forwardEps": 258.96,
+  "bookValue": 4526.05,
+  "dividendRate": 110.0,
+  "dividendYield": 1.99,
+  "trailingAnnualDividendRate": 105.0,
+  "payoutRatio": 0.26520002,
+  "marketCap": 187067432960,
+  "sharesOutstanding": 33889029,
+  "fiftyTwoWeekHigh": 5900.0,
+  "fiftyTwoWeekLow": 3635.0,
+  "returnOnEquity": null,
+  "longBusinessSummary": "Kanamoto Co.,Ltd. engages in the construction equipment rental business in Japan and internationally. The company's products include various hand tools and construction equipment, including dump trucks, hydraulic excavators, temporary housing materials, and generators; and used equipment. It also supplies general steel products, sheet piles, single tube pipes, and other steel products; builds autoclave lightweight concrete, extruded cement panel, and other exterior walls; installs insulation; and executes various other specialized construction projects, as well as engages in the sale and installation of insulated waterproof KT roof systems and other construction materials. In addition, the company rents and sells road construction equipment; safety products; welfare nursing care devices; shotcrete plants; automatic surveying systems; peripheral equipment related to shielding methods; PC servers, and other computers and peripheral devices; measurement instruments; and nursing care products. Further, it rents IT equipment; develops and rents automated measurement systems; road construction work; designs, manufactures, sells, and rents specialized equipment used for projects, such as ground improvement works; constructs underground structures and road works; designs and sells temporary modular houses; and engages in civil engineering work, and gas pipe laying work activities. Kanamoto Co.,Ltd. was incorporated in 1937 and is headquartered in Sapporo, Japan."
+ },
+ "price_date": "2026-12-04",
+ "close": 5520.0,
+ "volume": 139800.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-30",
+   "close": 5590.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 5510.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 5530.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 5520.0
+  },
+  {
+   "date": "2026-12-04",
+   "close": 5520.0
+  }
+ ],
+ "annual": {
+  "2025-10-31": {
+   "Total Revenue": 213266000000.0,
+   "Operating Income": 17369000000.0,
+   "Pretax Income": 17262000000.0,
+   "Net Income": 10977000000.0
+  },
+  "2024-10-31": {
+   "Total Revenue": 207218000000.0,
+   "Operating Income": 14569000000.0,
+   "Pretax Income": 15000000000.0,
+   "Net Income": 9013000000.0
+  },
+  "2023-10-31": {
+   "Total Revenue": 197481000000.0,
+   "Operating Income": 11958000000.0,
+   "Pretax Income": 12106000000.0,
+   "Net Income": 6721000000.0
+  },
+  "2022-10-31": {
+   "Total Revenue": 188028000000.0,
+   "Operating Income": 13229000000.0,
+   "Pretax Income": 13574000000.0,
+   "Net Income": 8345000000.0
+  }
+ },
+ "dividends_by_year": {
+  "2001": 18.0,
+  "2002": 18.0,
+  "2003": 18.0,
+  "2004": 19.0,
+  "2007": 20.0,
+  "2010": 20.0,
+  "2011": 20.0,
+  "2012": 20.0,
+  "2013": 20.0,
+  "2014": 35.0,
+  "2015": 35.0,
+  "2016": 45.0,
+  "2017": 50.0,
+  "2018": 60.0,
+  "2019": 65.0,
+  "2020": 65.0,
+  "2021": 70.0,
+  "2022": 75.0,
+  "2023": 75.0,
+  "2024": 80.0,
+  "2025": 95.0,
+  "2026": 110.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 552000,
+  "dividend_yield_pct_from_rate": 1.99
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
