@@ -1,0 +1,113 @@
+{
+ "code": "1716",
+ "ticker": "1716.T",
+ "fetched_at_jst": "2026-12-05T20:13:55+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Dai-Ichi Cutter Kogyo k.k.",
+  "shortName": "DAI-ICHI CUTTER KOGYO KK",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1206.0,
+  "regularMarketPrice": 1206.0,
+  "previousClose": 1216.0,
+  "trailingPE": 12.388289,
+  "forwardPE": 5.048137,
+  "priceToBook": 0.67845964,
+  "trailingEps": 97.35,
+  "forwardEps": 238.9,
+  "bookValue": 1777.556,
+  "dividendRate": 90.0,
+  "dividendYield": 7.46,
+  "trailingAnnualDividendRate": 45.0,
+  "payoutRatio": 0.4623,
+  "marketCap": 12731249664,
+  "sharesOutstanding": 10556592,
+  "fiftyTwoWeekHigh": 1626.0,
+  "fiftyTwoWeekLow": 1154.0,
+  "returnOnEquity": 0.05573,
+  "longBusinessSummary": "Dai-Ichi Cutter Kogyo k.k. engages in the construction and civil engineering activities in Japan. The company provides flat sawing, core drilling, wall and wire sawing, grooving, various dry cutting and drilling, and various metal cutting and drilling; concrete chipping, concrete surface treatment, metal cutting, plant equipment cleaning, and decontamination services; shot and vacuum blast and decontamination services; and various cleaning, polishing, mechanical cutting, stripping, and mirror floor polishing services. It also offers building maintenance services comprising drain pipe and cleaning/inspection/construction of water supply and drainage equipment, stormwater pipe and gutter cleaning, spring water tank and mechanical parking lot pit services; and fiberscope surveying. In addition, the company provides anchor work, burster work, industrial waste collection, transport, and intermediate treatment services. Further, it engages in repair of bridge, port construction, and dam-related construction; and renewal work comprising demolition work, seismic isolation work, and other construction services, as well as provides engineering services for railway. Dai-Ichi Cutter Kogyo k.k. was incorporated in 1967 and is headquartered in Chigasaki, Japan."
+ },
+ "price_date": "2026-12-04",
+ "close": 1206.0,
+ "volume": 20100.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-30",
+   "close": 1207.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 1206.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 1205.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 1216.0
+  },
+  {
+   "date": "2026-12-04",
+   "close": 1206.0
+  }
+ ],
+ "annual": {
+  "2026-06-30": {
+   "Total Revenue": 20089845000.0,
+   "Operating Income": 1645658000.0,
+   "Pretax Income": 2214554000.0,
+   "Net Income": 1600042000.0
+  },
+  "2025-06-30": {
+   "Total Revenue": 20228578000.0,
+   "Operating Income": 1647409000.0,
+   "Pretax Income": 1854374000.0,
+   "Net Income": 1327762000.0
+  },
+  "2024-06-30": {
+   "Total Revenue": 20918335000.0,
+   "Operating Income": 2455559000.0,
+   "Pretax Income": 2877978000.0,
+   "Net Income": 1973240000.0
+  },
+  "2023-06-30": {
+   "Total Revenue": 22164393000.0,
+   "Operating Income": 2631018000.0,
+   "Pretax Income": 2996275000.0,
+   "Net Income": 1946864000.0
+  }
+ },
+ "dividends_by_year": {
+  "2004": 2.5,
+  "2007": 2.5,
+  "2010": 2.5,
+  "2011": 2.5,
+  "2012": 2.5,
+  "2013": 2.5,
+  "2014": 5.0,
+  "2015": 4.0,
+  "2016": 6.0,
+  "2017": 7.5,
+  "2018": 12.5,
+  "2019": 10.0,
+  "2020": 12.5,
+  "2021": 14.0,
+  "2022": 28.0,
+  "2023": 35.0,
+  "2024": 38.0,
+  "2025": 40.0,
+  "2026": 45.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 120600,
+  "dividend_yield_pct_from_rate": 7.46
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

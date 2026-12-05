@@ -1,7 +1,7 @@
 {
  "code": "1433",
  "ticker": "1433.T",
- "fetched_at_jst": "2026-12-05T20:06:46+09:00",
+ "fetched_at_jst": "2026-12-05T20:13:55+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
