@@ -1,7 +1,7 @@
 {
  "code": "1712",
  "ticker": "1712.T",
- "fetched_at_jst": "2026-11-26T20:07:42+09:00",
+ "fetched_at_jst": "2026-12-05T20:06:46+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [
   "株価の基準日が取れませんでした"
