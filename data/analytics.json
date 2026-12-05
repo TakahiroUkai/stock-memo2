@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 05:27 JST",
+ "updated_at": "2026-12-05 11:19 JST",
  "sites": [
   {
    "key": "stock",
@@ -218,9 +218,9 @@
    "name": "Claudeあれこれ(あんなことこんなことClaude)",
    "path": "/anna-konna-claude/",
    "last30": {
-    "views": 91,
+    "views": 84,
     "users": 5,
-    "sessions": 10
+    "sessions": 9
    },
    "daily": [
     {
@@ -288,7 +288,7 @@
     {
      "path": "/anna-konna-claude/",
      "title": "あんなことこんなことClaude",
-     "views": 9,
+     "views": 8,
      "users": 1
     },
     {
@@ -310,38 +310,14 @@
      "users": 1
     },
     {
-     "path": "/anna-konna-claude/tips/artifact-mini-tool.html",
-     "title": "Artifactで、割り勘の計算ツールを作る | あんなことこんなことClaude",
-     "views": 2,
-     "users": 2
-    },
-    {
      "path": "/anna-konna-claude/tips/memory-preferences.html",
      "title": "メモリに、答え方の好みを覚えてもらう | あんなことこんなことClaude",
      "views": 2,
      "users": 2
     },
     {
-     "path": "/anna-konna-claude/glossary/",
-     "title": "用語解説 | あんなことこんなことClaude",
-     "views": 1,
-     "users": 1
-    },
-    {
      "path": "/anna-konna-claude/guides/",
      "title": "解説 | あんなことこんなことClaude",
-     "views": 1,
-     "users": 1
-    },
-    {
-     "path": "/anna-konna-claude/guides/claude-code-vs-cowork.html",
-     "title": "Claude CodeとCoworkを徹底比較:使い所・長所と短所・使用例・機能の違い | あんなことこんなことClaude",
-     "views": 1,
-     "users": 1
-    },
-    {
-     "path": "/anna-konna-claude/guides/cloud-environments.html",
-     "title": "Claude Codeのクラウド環境を読み解く:通信・変数・秘密の鍵・セットアップの仕組み | あんなことこんなことClaude",
      "views": 1,
      "users": 1
     },
@@ -406,12 +382,6 @@
      "users": 1
     },
     {
-     "path": "/anna-konna-claude/news/2026-11-02-message-threads.html",
-     "title": "Claude APIに「メッセージスレッド」(ベータ)が追加されました | あんなことこんなことClaude",
-     "views": 1,
-     "users": 1
-    },
-    {
      "path": "/anna-konna-claude/news/2026-11-06-project-tags.html",
      "title": "Claude Enterpriseに、プロジェクトのタグごとに利用額を見られる機能(ベータ) | あんなことこんなことClaude",
      "views": 1,
@@ -464,6 +434,36 @@
      "title": "タグ: ファイルの読み込み | あんなことこんなことClaude",
      "views": 1,
      "users": 1
+    },
+    {
+     "path": "/anna-konna-claude/tags/feature-projects.html",
+     "title": "タグ: Projects | あんなことこんなことClaude",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/anna-konna-claude/tags/feature-scheduled.html",
+     "title": "タグ: 定期タスク | あんなことこんなことClaude",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/anna-konna-claude/tags/feature-search.html",
+     "title": "タグ: Web検索 | あんなことこんなことClaude",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/anna-konna-claude/tags/level-beginner.html",
+     "title": "タグ: 初心者向け | あんなことこんなことClaude",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/anna-konna-claude/tags/level-intermediate.html",
+     "title": "タグ: 中級者向け | あんなことこんなことClaude",
+     "views": 1,
+     "users": 1
     }
    ]
   },
@@ -472,9 +472,9 @@
    "name": "稼ぎ方トリセツ(稼ぎのトリセツ)",
    "path": "/kasegi-torisetsu/",
    "last30": {
-    "views": 17,
+    "views": 15,
     "users": 2,
-    "sessions": 4
+    "sessions": 3
    },
    "daily": [
     {
@@ -518,13 +518,13 @@
     {
      "path": "/kasegi-torisetsu/",
      "title": "稼ぎのトリセツ",
-     "views": 4,
+     "views": 3,
      "users": 1
     },
     {
      "path": "/kasegi-torisetsu/methods/side-job-fraud.html",
      "title": "内職・副業詐欺(先にお金を払わせる型) | 稼ぎのトリセツ",
-     "views": 3,
+     "views": 2,
      "users": 2
     },
     {
@@ -594,9 +594,9 @@
    "name": "机タイム素材集",
    "path": "/tsukue-time/",
    "last30": {
-    "views": 104,
+    "views": 83,
     "users": 5,
-    "sessions": 15
+    "sessions": 14
    },
    "daily": [
     {
@@ -687,56 +687,44 @@
    "top_pages": [
     {
      "path": "/tsukue-time/",
-     "title": "机タイム素材集",
-     "views": 14,
-     "users": 1
-    },
-    {
-     "path": "/tsukue-time/",
      "title": "机タイム素材集|幼児向けの無料ぬりえ・なぞり書きプリント",
      "views": 14,
      "users": 5
     },
     {
+     "path": "/tsukue-time/",
+     "title": "机タイム素材集",
+     "views": 9,
+     "users": 1
+    },
+    {
      "path": "/tsukue-time/daily/",
      "title": "まいにち つづける | 机タイム素材集",
-     "views": 6,
+     "views": 5,
      "users": 1
     },
     {
      "path": "/tsukue-time/research/",
      "title": "子育て研究 | 机タイム素材集",
-     "views": 6,
+     "views": 5,
      "users": 2
     },
     {
      "path": "/tsukue-time/art/",
      "title": "ぬりえ | 机タイム素材集",
-     "views": 5,
+     "views": 3,
      "users": 2
-    },
-    {
-     "path": "/tsukue-time/seal/",
-     "title": "シールアート | 机タイム素材集",
-     "views": 4,
-     "users": 1
     },
     {
      "path": "/tsukue-time/trace/",
      "title": "なぞり・点つなぎ | 机タイム素材集",
-     "views": 4,
+     "views": 3,
      "users": 1
     },
     {
      "path": "/tsukue-time/abc/",
      "title": "アルファベット | 机タイム素材集",
-     "views": 3,
-     "users": 1
-    },
-    {
-     "path": "/tsukue-time/plan/",
-     "title": "週間表・お手紙 | 机タイム素材集",
-     "views": 3,
+     "views": 2,
      "users": 1
     },
     {
@@ -752,10 +740,22 @@
      "users": 1
     },
     {
+     "path": "/tsukue-time/plan/",
+     "title": "週間表・お手紙 | 机タイム素材集",
+     "views": 2,
+     "users": 1
+    },
+    {
      "path": "/tsukue-time/research/2026-11-08-caregiver-talk.html",
      "title": "おうちの人の話しかけと、子どものことばの発達は、どれくらい関係している? | 机タイム素材集",
      "views": 2,
      "users": 2
+    },
+    {
+     "path": "/tsukue-time/seal/",
+     "title": "シールアート | 机タイム素材集",
+     "views": 2,
+     "users": 1
     },
     {
      "path": "/tsukue-time/ti-sensei/",
@@ -784,12 +784,6 @@
     {
      "path": "/tsukue-time/abc/abct2.html",
      "title": "アルファベット なぞりがき J〜R|幼児向けの無料・印刷用 | 机タイム素材集",
-     "views": 1,
-     "users": 1
-    },
-    {
-     "path": "/tsukue-time/about.html",
-     "title": "このサイトについて | 机タイム素材集",
      "views": 1,
      "users": 1
     },
@@ -830,12 +824,6 @@
      "users": 1
     },
     {
-     "path": "/tsukue-time/cards/",
-     "title": "お題カード | 机タイム素材集",
-     "views": 1,
-     "users": 1
-    },
-    {
      "path": "/tsukue-time/daily/",
      "title": "まいにち つづける|カレンダー・チャレンジ表など幼児向けの無料シート | 机タイム素材集",
      "views": 1,
@@ -862,6 +850,18 @@
     {
      "path": "/tsukue-time/daily/cal-05.html",
      "title": "カレンダー 5月(ふたりぶん) | 机タイム素材集",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/tsukue-time/daily/cal-06.html",
+     "title": "カレンダー 6月(ふたりぶん) | 机タイム素材集",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/tsukue-time/daily/cal-07.html",
+     "title": "カレンダー 7月(ふたりぶん) | 机タイム素材集",
      "views": 1,
      "users": 1
     }
