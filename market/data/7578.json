@@ -1,0 +1,118 @@
+{
+ "code": "7578",
+ "ticker": "7578.T",
+ "fetched_at_jst": "2026-12-06T20:07:00+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Nichiryoku Co.,Ltd.",
+  "shortName": "NICHIRYOKU CO LTD",
+  "sector": "Consumer Cyclical",
+  "industry": "Personal Services",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 45.0,
+  "regularMarketPrice": 45.0,
+  "previousClose": 46.0,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": 0.31528062,
+  "trailingEps": -69.21,
+  "forwardEps": null,
+  "bookValue": 142.73,
+  "dividendRate": null,
+  "dividendYield": 0.0,
+  "trailingAnnualDividendRate": 15.0,
+  "payoutRatio": 0.0,
+  "marketCap": 884836800,
+  "sharesOutstanding": 19663040,
+  "fiftyTwoWeekHigh": 135.0,
+  "fiftyTwoWeekLow": 41.0,
+  "returnOnEquity": -0.10455,
+  "longBusinessSummary": "Nichiryoku Co.,Ltd. engages in the funeral and cemetery businesses in Japan. It is involved in the construction, sale, and management of cemeteries and columbariums; mining, design, manufacture, and sale of stone products and materials; quarrying and sales of stone materials; and operation of funeral halls. The company also engages in the sales of Buddhist altars and Buddhist ritual objects; and contracting services related to reburial. Nichiryoku Co.,Ltd. was founded in 1966 and is headquartered in Chuo, Japan."
+ },
+ "price_date": "2026-12-04",
+ "close": 45.0,
+ "volume": 11900.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-30",
+   "close": 46.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 46.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 45.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 46.0
+  },
+  {
+   "date": "2026-12-04",
+   "close": 45.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 1725508000.0,
+   "Operating Income": -420569000.0,
+   "Pretax Income": -35041000.0,
+   "Net Income": -133134000.0
+  },
+  "2025-03-31": {
+   "Total Revenue": 2239421000.0,
+   "Operating Income": -101322000.0,
+   "Pretax Income": -337443000.0,
+   "Net Income": -418516000.0
+  },
+  "2024-03-31": {
+   "Total Revenue": 2852583000.0,
+   "Operating Income": 284619000.0,
+   "Pretax Income": 257483000.0,
+   "Net Income": 279610000.0
+  },
+  "2023-03-31": {
+   "Total Revenue": 3223085000.0,
+   "Operating Income": 221927000.0,
+   "Pretax Income": 143386000.0,
+   "Net Income": 118059000.0
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2000": 35.0,
+  "2001": 40.0,
+  "2002": 30.0,
+  "2003": 30.0,
+  "2004": 30.0,
+  "2006": 5.0,
+  "2007": 15.0,
+  "2008": 15.0,
+  "2011": 15.0,
+  "2012": 15.0,
+  "2013": 15.0,
+  "2014": 15.0,
+  "2015": 15.0,
+  "2016": 15.0,
+  "2017": 15.0,
+  "2018": 12.0,
+  "2020": 6.0,
+  "2021": 6.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 4500,
+  "dividend_yield_pct_from_rate": null
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

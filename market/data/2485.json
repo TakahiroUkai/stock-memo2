@@ -1,0 +1,108 @@
+{
+ "code": "2485",
+ "ticker": "2485.T",
+ "fetched_at_jst": "2026-12-06T20:07:00+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Tear Corporation",
+  "shortName": "TEAR CORPORATION",
+  "sector": "Consumer Cyclical",
+  "industry": "Personal Services",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 401.0,
+  "regularMarketPrice": 401.0,
+  "previousClose": 403.0,
+  "trailingPE": 204.59183,
+  "forwardPE": null,
+  "priceToBook": 1.0738348,
+  "trailingEps": 1.96,
+  "forwardEps": null,
+  "bookValue": 373.428,
+  "dividendRate": 20.0,
+  "dividendYield": 4.99,
+  "trailingAnnualDividendRate": 0.0,
+  "payoutRatio": 3.2615,
+  "marketCap": 9023438848,
+  "sharesOutstanding": 22502342,
+  "fiftyTwoWeekHigh": 547.0,
+  "fiftyTwoWeekLow": 394.0,
+  "returnOnEquity": 0.0051700003,
+  "longBusinessSummary": "Tear Corporation provides funeral services in Japan. The company operates funeral hall. It accepts funerals and legal services at homes, temples, etc., as well as provides funeral-related services. The company also provides post-funeral follow-up and memorial services. It also engages in real estate business. Tear Corporation was incorporated in 1997 and is headquartered in Nagoya, Japan."
+ },
+ "price_date": "2026-12-04",
+ "close": 401.0,
+ "volume": 16500.0,
+ "recent_closes": [
+  {
+   "date": "2026-11-30",
+   "close": 399.0
+  },
+  {
+   "date": "2026-12-01",
+   "close": 399.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 401.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 403.0
+  },
+  {
+   "date": "2026-12-04",
+   "close": 401.0
+  }
+ ],
+ "annual": {
+  "2025-09-30": {
+   "Total Revenue": 21563000000.0,
+   "Operating Income": 1643000000.0,
+   "Pretax Income": 1399000000.0,
+   "Net Income": 891000000.0
+  },
+  "2024-09-30": {
+   "Total Revenue": 18839000000.0,
+   "Operating Income": 1439000000.0,
+   "Pretax Income": 1319000000.0,
+   "Net Income": 752000000.0
+  },
+  "2023-09-30": {
+   "Total Revenue": 14068000000.0,
+   "Operating Income": 1135000000.0,
+   "Pretax Income": 1132000000.0,
+   "Net Income": 789000000.0
+  },
+  "2022-09-30": {
+   "Total Revenue": 13283000000.0,
+   "Operating Income": 1058000000.0,
+   "Pretax Income": 902000000.0,
+   "Net Income": 568000000.0
+  }
+ },
+ "dividends_by_year": {
+  "2013": 3.28,
+  "2014": 5.0,
+  "2015": 6.0,
+  "2016": 6.0,
+  "2017": 8.0,
+  "2018": 10.0,
+  "2019": 11.0,
+  "2020": 20.0,
+  "2021": 20.0,
+  "2022": 20.0,
+  "2023": 20.0,
+  "2024": 20.0,
+  "2025": 20.0,
+  "2026": 23.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 40100,
+  "dividend_yield_pct_from_rate": 4.99
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
