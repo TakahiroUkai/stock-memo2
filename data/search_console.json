@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-06 10:38 JST",
+ "updated_at": "2026-12-07 10:53 JST",
  "range": {
-  "start": "2026-11-07",
-  "end": "2026-12-04"
+  "start": "2026-11-08",
+  "end": "2026-12-05"
  },
  "sites": [
   {
@@ -16,13 +16,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-07",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-08",
      "clicks": 0,
@@ -204,6 +197,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-04",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -219,7 +219,7 @@
     }
    ],
    "index": {
-    "total": 69,
+    "total": 70,
     "checked": 15,
     "indexed": 1,
     "states": {
@@ -263,13 +263,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-07",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
-    {
      "date": "2026-11-08",
      "clicks": 0,
      "impressions": 0,
@@ -446,6 +439,13 @@
     },
     {
      "date": "2026-12-03",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-04",
      "clicks": 0,
      "impressions": 0,
      "ctr": 0,
@@ -465,14 +465,18 @@
     }
    ],
    "index": {
-    "total": 159,
+    "total": 162,
     "checked": 15,
-    "indexed": 1,
+    "indexed": 0,
     "states": {
-     "送信して登録されました": 1,
+     "クロール済み - インデックス未登録": 1,
      "URL が Google に認識されていません": 14
     },
     "not_indexed_sample": [
+     {
+      "url": "https://takahiroukai.github.io/anna-konna-claude/",
+      "state": "クロール済み - インデックス未登録"
+     },
      {
       "url": "https://takahiroukai.github.io/anna-konna-claude/guides/",
       "state": "URL が Google に認識されていません"
@@ -487,10 +491,6 @@
      },
      {
       "url": "https://takahiroukai.github.io/anna-konna-claude/glossary/",
-      "state": "URL が Google に認識されていません"
-     },
-     {
-      "url": "https://takahiroukai.github.io/anna-konna-claude/cheatsheet.html",
       "state": "URL が Google に認識されていません"
      }
     ],
@@ -508,13 +508,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-07",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-08",
      "clicks": 0,
@@ -696,6 +689,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-04",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -711,12 +711,12 @@
     }
    ],
    "index": {
-    "total": 42,
-    "checked": 15,
+    "total": 43,
+    "checked": 12,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 14
+     "URL が Google に認識されていません": 11
     },
     "not_indexed_sample": [
      {
@@ -754,13 +754,6 @@
     "position": 7.4
    },
    "daily": [
-    {
-     "date": "2026-11-07",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-08",
      "clicks": 0,
@@ -942,6 +935,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-04",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [
@@ -965,7 +965,7 @@
     }
    ],
    "index": {
-    "total": 193,
+    "total": 195,
     "checked": 15,
     "indexed": 1,
     "states": {
