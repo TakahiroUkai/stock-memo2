@@ -1,0 +1,106 @@
+{
+ "code": "8715",
+ "ticker": "8715.T",
+ "fetched_at_jst": "2026-12-07T20:06:48+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Anicom Holdings, Inc.",
+  "shortName": "ANICOM HOLDINGS INC",
+  "sector": "Financial Services",
+  "industry": "Insurance - Property & Casualty",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1011.0,
+  "regularMarketPrice": 1011.0,
+  "previousClose": 1009.0,
+  "trailingPE": 20.195765,
+  "forwardPE": 22.34254,
+  "priceToBook": 2.548519,
+  "trailingEps": 50.06,
+  "forwardEps": 45.25,
+  "bookValue": 396.701,
+  "dividendRate": 13.5,
+  "dividendYield": 1.34,
+  "trailingAnnualDividendRate": 9.0,
+  "payoutRatio": 0.17979999,
+  "marketCap": 73669976064,
+  "sharesOutstanding": 72868425,
+  "fiftyTwoWeekHigh": 1710.0,
+  "fiftyTwoWeekLow": 892.0,
+  "returnOnEquity": 0.12916,
+  "longBusinessSummary": "Anicom Holdings, Inc. provides pet insurance products and services in Japan. It offers animal hospital management; and clinical and research services in animal medicine field. In addition, the company plans, develops, and operates internet services related to pets. Further, it conducts pet breeding business. The company was incorporated in 2000 and is based in Tokyo, Japan."
+ },
+ "price_date": "2026-12-07",
+ "close": 1011.0,
+ "volume": 189400.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-01",
+   "close": 1021.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 1019.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 1025.0
+  },
+  {
+   "date": "2026-12-04",
+   "close": 1009.0
+  },
+  {
+   "date": "2026-12-07",
+   "close": 1011.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 73818000000.0,
+   "Pretax Income": 3216000000.0,
+   "Net Income": 2204000000.0
+  },
+  "2025-03-31": {
+   "Total Revenue": 67420000000.0,
+   "Pretax Income": 4749000000.0,
+   "Net Income": 3246000000.0
+  },
+  "2024-03-31": {
+   "Total Revenue": 60330000000.0,
+   "Pretax Income": 4196000000.0,
+   "Net Income": 2729000000.0
+  },
+  "2023-03-31": {
+   "Total Revenue": 56408000000.0,
+   "Pretax Income": 3543000000.0,
+   "Net Income": 2284000000.0
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2016": 1.25,
+  "2017": 1.25,
+  "2018": 1.25,
+  "2019": 1.25,
+  "2020": 1.25,
+  "2021": 1.25,
+  "2022": 2.5,
+  "2023": 4.0,
+  "2024": 5.5,
+  "2025": 8.5,
+  "2026": 9.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 101100,
+  "dividend_yield_pct_from_rate": 1.34
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

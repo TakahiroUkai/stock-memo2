@@ -1,0 +1,104 @@
+{
+ "code": "6544",
+ "ticker": "6544.T",
+ "fetched_at_jst": "2026-12-07T20:06:48+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Japan Elevator Service Holdings Co.,Ltd.",
+  "shortName": "JAPAN ELEVATOR SERVICE HLDGS CO",
+  "sector": "Industrials",
+  "industry": "Specialty Business Services",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1281.5,
+  "regularMarketPrice": 1281.5,
+  "previousClose": 1266.0,
+  "trailingPE": 29.643766,
+  "forwardPE": 16.072996,
+  "priceToBook": 9.337521,
+  "trailingEps": 43.23,
+  "forwardEps": 79.73,
+  "bookValue": 137.242,
+  "dividendRate": 24.0,
+  "dividendYield": 1.9,
+  "trailingAnnualDividendRate": 21.0,
+  "payoutRatio": 0.48580003,
+  "marketCap": 229085970432,
+  "sharesOutstanding": 178763918,
+  "fiftyTwoWeekHigh": 1906.0,
+  "fiftyTwoWeekLow": 1202.0,
+  "returnOnEquity": 0.33885,
+  "longBusinessSummary": "Japan Elevator Service Holdings Co.,Ltd. provides repair, maintenance, and modernization services for elevators and escalators in Japan. The company offers maintenance plan such as full maintenance contract and parts, oil, and grease contract; one time modernization plan offers traction machine, control panel, and hydraulic unit; maintenance of mechanical parking equipment; and media business for elevators. In addition, the company provides LiftSPOT, a digital signage system equipped with security cameras; and remote inspection service, including remote diagnosis and monitoring under the name PRIME. The company was formerly known as Japan Elevator Service Co., Ltd. and changed its name to Japan Elevator Service Holdings Co.,Ltd. in April 2015. Japan Elevator Service Holdings Co.,Ltd. was incorporated in 1994 and is headquartered in Tokyo, Japan."
+ },
+ "price_date": "2026-12-07",
+ "close": 1281.5,
+ "volume": 707700.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-01",
+   "close": 1251.0
+  },
+  {
+   "date": "2026-12-02",
+   "close": 1271.5
+  },
+  {
+   "date": "2026-12-03",
+   "close": 1266.5
+  },
+  {
+   "date": "2026-12-04",
+   "close": 1266.0
+  },
+  {
+   "date": "2026-12-07",
+   "close": 1281.5
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 57601000000.0,
+   "Operating Income": 11011000000.0,
+   "Pretax Income": 10662000000.0,
+   "Net Income": 7319000000.0
+  },
+  "2025-03-31": {
+   "Total Revenue": 49375000000.0,
+   "Operating Income": 8625000000.0,
+   "Pretax Income": 8267000000.0,
+   "Net Income": 5530000000.0
+  },
+  "2024-03-31": {
+   "Total Revenue": 42216000000.0,
+   "Operating Income": 6821000000.0,
+   "Pretax Income": 6843000000.0,
+   "Net Income": 4515000000.0
+  },
+  "2023-03-31": {
+   "Total Revenue": 34907002000.0,
+   "Operating Income": 5010646000.0,
+   "Pretax Income": 5107491000.0,
+   "Net Income": 3153288000.0
+  }
+ },
+ "dividends_by_year": {
+  "2017": 0.5,
+  "2018": 1.75,
+  "2019": 3.25,
+  "2020": 4.5,
+  "2021": 6.0,
+  "2022": 7.0,
+  "2023": 8.5,
+  "2024": 12.5,
+  "2025": 15.5,
+  "2026": 21.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 128150,
+  "dividend_yield_pct_from_rate": 1.87
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
