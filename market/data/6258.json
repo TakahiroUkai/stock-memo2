@@ -1,0 +1,108 @@
+{
+ "code": "6258",
+ "ticker": "6258.T",
+ "fetched_at_jst": "2026-12-08T20:16:10+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Hirata Corporation",
+  "shortName": "HIRATA CORPORATION",
+  "sector": "Industrials",
+  "industry": "Specialty Industrial Machinery",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 3380.0,
+  "regularMarketPrice": 3380.0,
+  "previousClose": 3325.0,
+  "trailingPE": 13.658772,
+  "forwardPE": 5.5430737,
+  "priceToBook": 1.2809672,
+  "trailingEps": 247.46,
+  "forwardEps": 609.77,
+  "bookValue": 2638.631,
+  "dividendRate": 190.0,
+  "dividendYield": 5.71,
+  "trailingAnnualDividendRate": 70.0,
+  "payoutRatio": 0.2829,
+  "marketCap": 103567499264,
+  "sharesOutstanding": 30641273,
+  "fiftyTwoWeekHigh": 4680.0,
+  "fiftyTwoWeekLow": 2245.0,
+  "returnOnEquity": 0.09996,
+  "longBusinessSummary": "Hirata Corporation manufactures and sells various manufacturing line systems, industrial robots, and logistic equipment in Japan, Asia, the United States, Europe, and internationally. It operates through three segments: Automotive-Related; Semiconductor-Related; and Other Automated Labor-Saving Equipment. The company offers automotive related production equipment, such as electric vehicle related equipment, including electric drive units (EDU), gear box for EDU, rotors, stators, inverters, IGBT, battery modules, battery packs, and LIB charge discharged, as well as coating and drying; engine assembly, cylinder head assembly, and piston assembly lines; transmission related equipment comprising CVT assembly, automatic transmission assembly, and DCT assembly lines; and engine and component related equipment. It also provides semiconductor related equipment, including equipment front end modules/sorters, wafer transfer robots, aligners, load ports, and SMIF openers; and panel manufacturing systems, such as coater systems, glass cutting systems, coating and lamination systems, and auto-loader systems. In addition, the company offers industrial robot equipment comprising cartesian, SCARA-type, articulated, and substrate transfer robots, as well as 3D vision systems, robot controllers, teach pendants, and robot simulators; electronics and electrical appliance production equipment that includes home electronics related automated assembly lines, and electronic components and others; and power modules consisting of mounters, vacuum reflow ovens, and ultrasonic welders. Further, it provides sorting/stocking systems, stacker cranes, and traceability systems for production management; and medical/chemistry and physics devices, such as pathological tissue specimen preparation devices and cell destructive equipment, as well as ecoelectric series. Hirata Corporation was incorporated in 1920 and is headquartered in Kumamoto, Japan."
+ },
+ "price_date": "2026-12-08",
+ "close": 3380.0,
+ "volume": 251100.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-02",
+   "close": 3335.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 3515.0
+  },
+  {
+   "date": "2026-12-04",
+   "close": 3300.0
+  },
+  {
+   "date": "2026-12-07",
+   "close": 3325.0
+  },
+  {
+   "date": "2026-12-08",
+   "close": 3380.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Operating Income": 8315381000.0,
+   "Pretax Income": 8351674000.0,
+   "Net Income": 6077490000.0
+  },
+  "2025-03-31": {
+   "Operating Income": 6898152000.0,
+   "Pretax Income": 6904886000.0,
+   "Net Income": 4778142000.0
+  },
+  "2024-03-31": {
+   "Operating Income": 6047911000.0,
+   "Pretax Income": 6762644000.0,
+   "Net Income": 4344188000.0
+  },
+  "2023-03-31": {
+   "Operating Income": 5920209000.0,
+   "Pretax Income": 5861257000.0,
+   "Net Income": 4269969000.0
+  }
+ },
+ "dividends_by_year": {
+  "2007": 7.5,
+  "2008": 8.33,
+  "2011": 5.0,
+  "2012": 5.0,
+  "2013": 4.17,
+  "2014": 4.17,
+  "2015": 5.0,
+  "2016": 10.0,
+  "2017": 33.33,
+  "2018": 41.67,
+  "2019": 41.67,
+  "2020": 13.33,
+  "2021": 21.67,
+  "2022": 21.67,
+  "2023": 30.0,
+  "2024": 33.33,
+  "2025": 40.0,
+  "2026": 70.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 338000,
+  "dividend_yield_pct_from_rate": 5.62
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

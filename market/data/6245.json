@@ -1,0 +1,116 @@
+{
+ "code": "6245",
+ "ticker": "6245.T",
+ "fetched_at_jst": "2026-12-08T20:16:10+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "HIRANO TECSEED Co.,Ltd.",
+  "shortName": "HIRANO TECSEED CO",
+  "sector": "Industrials",
+  "industry": "Specialty Industrial Machinery",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 2039.0,
+  "regularMarketPrice": 2039.0,
+  "previousClose": 1982.0,
+  "trailingPE": 14.189283,
+  "forwardPE": 13.11254,
+  "priceToBook": 0.73967695,
+  "trailingEps": 143.7,
+  "forwardEps": 155.5,
+  "bookValue": 2756.609,
+  "dividendRate": 84.0,
+  "dividendYield": 4.24,
+  "trailingAnnualDividendRate": 84.0,
+  "payoutRatio": 0.5846,
+  "marketCap": 30887432192,
+  "sharesOutstanding": 15148324,
+  "fiftyTwoWeekHigh": 2626.0,
+  "fiftyTwoWeekLow": 1468.0,
+  "returnOnEquity": 0.0539,
+  "longBusinessSummary": "HIRANO TECSEED Co.,Ltd. engages in the manufacture and sale of coating and laminating equipment, and industrial machinery in Japan and internationally. It operates through Coating machine related equipment, Chemical machinery related equipment, and Other segments. The company offers optical function film, flexible board, dry film, electronic materials, battery electrode, adhesive, release film and paper, carbon fiber prepreg, synthetic leather, hot-melt, and other coating lines. It also provides non-woven dryers, ceramic sheet forming lines, film stretching lines, glass cloth production lines, and multicoaters. HIRANO TECSEED Co.,Ltd. was founded in 1935 and is headquartered in Nara, Japan."
+ },
+ "price_date": "2026-12-08",
+ "close": 2039.0,
+ "volume": 50300.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-02",
+   "close": 1937.0
+  },
+  {
+   "date": "2026-12-03",
+   "close": 2005.0
+  },
+  {
+   "date": "2026-12-04",
+   "close": 1984.0
+  },
+  {
+   "date": "2026-12-07",
+   "close": 1982.0
+  },
+  {
+   "date": "2026-12-08",
+   "close": 2039.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Operating Income": 1599013000.0,
+   "Pretax Income": 1706764000.0,
+   "Net Income": 1313426000.0
+  },
+  "2025-03-31": {
+   "Operating Income": 1681555000.0,
+   "Pretax Income": 1389275000.0,
+   "Net Income": 905898000.0
+  },
+  "2024-03-31": {
+   "Operating Income": 3236374000.0,
+   "Pretax Income": 3521840000.0,
+   "Net Income": 2438419000.0
+  },
+  "2023-03-31": {
+   "Operating Income": 3093743000.0,
+   "Pretax Income": 3219232000.0,
+   "Net Income": 2243129000.0
+  }
+ },
+ "dividends_by_year": {
+  "2000": 3.0,
+  "2001": 6.0,
+  "2002": 3.0,
+  "2003": 9.0,
+  "2004": 6.0,
+  "2005": 8.0,
+  "2006": 18.0,
+  "2007": 22.0,
+  "2008": 13.0,
+  "2010": 5.0,
+  "2011": 13.0,
+  "2012": 13.0,
+  "2013": 19.0,
+  "2014": 22.0,
+  "2015": 13.0,
+  "2016": 24.0,
+  "2017": 29.0,
+  "2018": 35.0,
+  "2019": 45.0,
+  "2020": 43.0,
+  "2021": 43.0,
+  "2022": 56.0,
+  "2023": 56.0,
+  "2024": 105.0,
+  "2025": 87.0,
+  "2026": 84.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 203900,
+  "dividend_yield_pct_from_rate": 4.12
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
