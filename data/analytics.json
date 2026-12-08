@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 10:47 JST",
+ "updated_at": "2026-12-08 15:41 JST",
  "sites": [
   {
    "key": "stock",
@@ -218,9 +218,9 @@
    "name": "Claudeあれこれ(あんなことこんなことClaude)",
    "path": "/anna-konna-claude/",
    "last30": {
-    "views": 78,
+    "views": 73,
     "users": 5,
-    "sessions": 8
+    "sessions": 7
    },
    "daily": [
     {
@@ -292,12 +292,6 @@
      "users": 5
     },
     {
-     "path": "/anna-konna-claude/",
-     "title": "あんなことこんなことClaude",
-     "views": 5,
-     "users": 1
-    },
-    {
      "path": "/anna-konna-claude/tips/image-generation-with-actions.html",
      "title": "Claudeに頼んで、無料のAIで画像を作り、GitHubのページに貼る | あんなことこんなことClaude",
      "views": 4,
@@ -307,6 +301,12 @@
      "path": "/anna-konna-claude/news/",
      "title": "Claude最新情報 | あんなことこんなことClaude",
      "views": 2,
+     "users": 1
+    },
+    {
+     "path": "/anna-konna-claude/",
+     "title": "あんなことこんなことClaude",
+     "views": 1,
      "users": 1
     },
     {
@@ -472,9 +472,9 @@
    "name": "稼ぎ方トリセツ(稼ぎのトリセツ)",
    "path": "/kasegi-torisetsu/",
    "last30": {
-    "views": 13,
-    "users": 2,
-    "sessions": 2
+    "views": 10,
+    "users": 1,
+    "sessions": 1
    },
    "daily": [
     {
@@ -517,12 +517,6 @@
    "top_pages": [
     {
      "path": "/kasegi-torisetsu/",
-     "title": "稼ぎのトリセツ",
-     "views": 2,
-     "users": 1
-    },
-    {
-     "path": "/kasegi-torisetsu/",
      "title": "副業のやり方としくみ・リスク・詐欺の見分け方 | 稼ぎのトリセツ",
      "views": 1,
      "users": 1
@@ -548,12 +542,6 @@
     {
      "path": "/kasegi-torisetsu/methods/pyramid-scheme.html",
      "title": "ネズミ講(無限連鎖講) | 稼ぎのトリセツ",
-     "views": 1,
-     "users": 1
-    },
-    {
-     "path": "/kasegi-torisetsu/methods/reselling.html",
-     "title": "せどり・転売 | 稼ぎのトリセツ",
      "views": 1,
      "users": 1
     },
@@ -594,9 +582,9 @@
    "name": "机タイム素材集",
    "path": "/tsukue-time/",
    "last30": {
-    "views": 76,
+    "views": 66,
     "users": 5,
-    "sessions": 12
+    "sessions": 10
    },
    "daily": [
     {
@@ -692,15 +680,9 @@
      "users": 5
     },
     {
-     "path": "/tsukue-time/",
-     "title": "机タイム素材集",
-     "views": 5,
-     "users": 1
-    },
-    {
      "path": "/tsukue-time/daily/",
      "title": "まいにち つづける | 机タイム素材集",
-     "views": 5,
+     "views": 4,
      "users": 1
     },
     {
@@ -716,8 +698,8 @@
      "users": 2
     },
     {
-     "path": "/tsukue-time/abc/",
-     "title": "アルファベット | 机タイム素材集",
+     "path": "/tsukue-time/",
+     "title": "机タイム素材集",
      "views": 2,
      "users": 1
     },
@@ -740,21 +722,9 @@
      "users": 2
     },
     {
-     "path": "/tsukue-time/seal/",
-     "title": "シールアート | 机タイム素材集",
-     "views": 2,
-     "users": 1
-    },
-    {
-     "path": "/tsukue-time/ti-sensei/",
-     "title": "てぃ先生 特設ページ|本・動画・SNSのまとめ | 机タイム素材集",
-     "views": 2,
-     "users": 2
-    },
-    {
-     "path": "/tsukue-time/trace/",
-     "title": "なぞり・点つなぎ | 机タイム素材集",
-     "views": 2,
+     "path": "/tsukue-time/abc/",
+     "title": "アルファベット | 机タイム素材集",
+     "views": 1,
      "users": 1
     },
     {
@@ -862,6 +832,24 @@
     {
      "path": "/tsukue-time/daily/cal-08.html",
      "title": "カレンダー 8月(ふたりぶん) | 机タイム素材集",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/tsukue-time/daily/cal-11.html",
+     "title": "カレンダー 11月(ふたりぶん)|幼児向けの無料・印刷用 | 机タイム素材集",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/tsukue-time/daily/cal-12.html",
+     "title": "カレンダー 12月(ふたりぶん)|幼児向けの無料・印刷用 | 机タイム素材集",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/tsukue-time/daily/hira-challenge.html",
+     "title": "ひらがな 46にち チャレンジ | 机タイム素材集",
      "views": 1,
      "users": 1
     }
