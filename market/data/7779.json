@@ -1,0 +1,89 @@
+{
+ "code": "7779",
+ "ticker": "7779.T",
+ "fetched_at_jst": "2026-12-09T20:06:44+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "CYBERDYNE Inc.",
+  "shortName": "CYBERDYNE INC",
+  "sector": "Healthcare",
+  "industry": "Medical Devices",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 160.0,
+  "regularMarketPrice": 160.0,
+  "previousClose": 162.0,
+  "trailingPE": 242.42424,
+  "forwardPE": 106.666664,
+  "priceToBook": 0.8478079,
+  "trailingEps": 0.66,
+  "forwardEps": 1.5,
+  "bookValue": 188.722,
+  "dividendRate": null,
+  "dividendYield": 0.0,
+  "trailingAnnualDividendRate": 0.0,
+  "payoutRatio": 0.0,
+  "marketCap": 33780953088,
+  "sharesOutstanding": 133430955,
+  "fiftyTwoWeekHigh": 420.0,
+  "fiftyTwoWeekLow": 158.0,
+  "returnOnEquity": 0.0033500001,
+  "longBusinessSummary": "CYBERDYNE Inc. engages in robot-related business in Japan, the United States, Europe, the Middle East, Africa, and the Asia Pacific countries. The company offers Hybrid Assistive Limb (HAL) for medical use in lower limb and single joint type; non-medical well-being HAL for lower limb type, single joint type, medicalcare pit, HALTREAD, All-in-One, HAL lumber type for labor support; cleaning robots; transportation robots for various transportation tasks in factories, offices, and other indoor environments; Acoustic X, a high speed light pulse LED array light source that enables real time photoacoustic imaging; and CYIN for living support, which is an novel interface that uses biological information that can be controlled voluntarily outside of muscle activities. It also provides Cybernics Treatment, a treatment to improve and regenerate wearer's function for spinal cord injury, stroke; and HAL based iBF Theory for human brain-nerve-musculoskeltal functions. In addition, the company provides medical care, nursing care, welfare, daily living and heavy work, and entertainment industries. CYBERDYNE Inc. was incorporated in 2004 and is headquartered in Tsukuba, Japan."
+ },
+ "price_date": "2026-12-09",
+ "close": 160.0,
+ "volume": 1275100.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-03",
+   "close": 174.0
+  },
+  {
+   "date": "2026-12-04",
+   "close": 169.0
+  },
+  {
+   "date": "2026-12-07",
+   "close": 168.0
+  },
+  {
+   "date": "2026-12-08",
+   "close": 162.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 160.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Operating Income": -601000000.0,
+   "Pretax Income": 589000000.0,
+   "Net Income": 153000000.0
+  },
+  "2025-03-31": {
+   "Operating Income": -926000000.0,
+   "Pretax Income": -879000000.0,
+   "Net Income": -577000000.0
+  },
+  "2024-03-31": {
+   "Operating Income": -2018000000.0,
+   "Pretax Income": -1141000000.0,
+   "Net Income": -1476000000.0
+  },
+  "2023-03-31": {
+   "Operating Income": -1146000000.0,
+   "Pretax Income": 53000000.0,
+   "Net Income": -298000000.0
+  }
+ },
+ "dividends_by_year": {},
+ "derived": {
+  "min_purchase_yen_100sh": 16000,
+  "dividend_yield_pct_from_rate": null
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

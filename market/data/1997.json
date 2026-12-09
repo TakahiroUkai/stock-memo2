@@ -1,0 +1,107 @@
+{
+ "code": "1997",
+ "ticker": "1997.T",
+ "fetched_at_jst": "2026-12-09T20:06:44+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Akatsuki Eazima Co., Ltd.",
+  "shortName": "AKATSUKI EAZIMA CO LTD",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 3910.0,
+  "regularMarketPrice": 3910.0,
+  "previousClose": 4060.0,
+  "trailingPE": 7.38907,
+  "forwardPE": null,
+  "priceToBook": 4.28612,
+  "trailingEps": 529.16,
+  "forwardEps": null,
+  "bookValue": 912.247,
+  "dividendRate": 280.0,
+  "dividendYield": 6.9,
+  "trailingAnnualDividendRate": 15.0,
+  "payoutRatio": 0.17950001,
+  "marketCap": 7905022976,
+  "sharesOutstanding": 2021745,
+  "fiftyTwoWeekHigh": 4555.0,
+  "fiftyTwoWeekLow": 3395.0,
+  "returnOnEquity": 0.1333,
+  "longBusinessSummary": "Akatsuki Eazima Co., Ltd. engages in the design, construction, and maintenance management of various facility construction works in Japan. The company offers construction services for building equipment, including air conditioning, sanitary water supply and drainage, constant temperature and humidity, air purification, refrigeration and freezing, soundproofing and heat insulation, fire prevention, kitchen, elevator and escalator, solar systems, and cogeneration equipment; and building care services, such as maintenance and management of building facilities, periodic inspections of various building facilities, and on-site maintenance services for building facilities. It also provides renewal services comprising survey, design, and construction of renovation projects, as well as comprehensive building diagnosis; and civil engineering services, which include water and sewerage construction, land development, landscaping, pipeline repair, golf course sprinkler system construction, various plants construction, and nuclear-related equipment construction. In addition, the company is involved in energy conservation works, such as air conditioning equipment renovation, energy management construction, energy-saving lighting equipment renovation, and structural renovation; solar power generation and sales; and buying, selling, and leasing of real estate properties. Akatsuki Eazima Co., Ltd. was founded in 1946 and is headquartered in Mito, Japan."
+ },
+ "price_date": "2026-12-09",
+ "close": 3910.0,
+ "volume": 13400.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-03",
+   "close": 4160.0
+  },
+  {
+   "date": "2026-12-04",
+   "close": 4110.0
+  },
+  {
+   "date": "2026-12-07",
+   "close": 4165.0
+  },
+  {
+   "date": "2026-12-08",
+   "close": 4060.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 3910.0
+  }
+ ],
+ "annual": {
+  "2025-08-31": {
+   "Operating Income": 1126923000.0,
+   "Pretax Income": 1160987000.0,
+   "Net Income": 796697000.0
+  },
+  "2024-08-31": {
+   "Operating Income": 751087000.0,
+   "Pretax Income": 783426000.0,
+   "Net Income": 559327000.0
+  },
+  "2023-08-31": {
+   "Operating Income": 442463000.0,
+   "Pretax Income": 471089000.0,
+   "Net Income": 313551000.0
+  },
+  "2022-08-31": {
+   "Operating Income": 710540000.0,
+   "Pretax Income": 692897000.0,
+   "Net Income": 491159000.0
+  }
+ },
+ "dividends_by_year": {
+  "2004": 10.0,
+  "2010": 15.0,
+  "2011": 15.0,
+  "2012": 15.0,
+  "2013": 20.0,
+  "2014": 20.0,
+  "2016": 35.0,
+  "2017": 45.0,
+  "2018": 30.0,
+  "2019": 45.0,
+  "2020": 55.0,
+  "2021": 40.0,
+  "2022": 55.0,
+  "2023": 55.0,
+  "2024": 75.0,
+  "2025": 110.0,
+  "2026": 60.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 391000,
+  "dividend_yield_pct_from_rate": 7.16
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

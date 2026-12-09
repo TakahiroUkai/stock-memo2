@@ -1,7 +1,7 @@
 {
  "code": "1909",
  "ticker": "1909.T",
- "fetched_at_jst": "2026-12-03T20:07:43+09:00",
+ "fetched_at_jst": "2026-12-09T20:06:44+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [
   "株価の基準日が取れませんでした"
