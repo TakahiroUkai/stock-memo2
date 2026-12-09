@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 15:41 JST",
+ "updated_at": "2026-12-09 13:36 JST",
  "sites": [
   {
    "key": "stock",
@@ -218,9 +218,9 @@
    "name": "Claudeあれこれ(あんなことこんなことClaude)",
    "path": "/anna-konna-claude/",
    "last30": {
-    "views": 73,
+    "views": 71,
     "users": 5,
-    "sessions": 7
+    "sessions": 6
    },
    "daily": [
     {
@@ -301,12 +301,6 @@
      "path": "/anna-konna-claude/news/",
      "title": "Claude最新情報 | あんなことこんなことClaude",
      "views": 2,
-     "users": 1
-    },
-    {
-     "path": "/anna-konna-claude/",
-     "title": "あんなことこんなことClaude",
-     "views": 1,
      "users": 1
     },
     {
@@ -462,6 +456,12 @@
     {
      "path": "/anna-konna-claude/tags/purpose-build.html",
      "title": "タグ: 作る | あんなことこんなことClaude",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/anna-konna-claude/tags/purpose-learn.html",
+     "title": "タグ: 学ぶ | あんなことこんなことClaude",
      "views": 1,
      "users": 1
     }
