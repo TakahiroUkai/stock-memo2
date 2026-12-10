@@ -1,0 +1,111 @@
+{
+ "code": "4031",
+ "ticker": "4031.T",
+ "fetched_at_jst": "2026-12-10T20:07:01+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Katakura & Co-op Agri Corporation",
+  "shortName": "KATAKURA & CO-OP AGRI CORPORATI",
+  "sector": "Basic Materials",
+  "industry": "Agricultural Inputs",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 955.0,
+  "regularMarketPrice": 955.0,
+  "previousClose": 959.0,
+  "trailingPE": 52.99667,
+  "forwardPE": null,
+  "priceToBook": 0.37013036,
+  "trailingEps": 18.02,
+  "forwardEps": null,
+  "bookValue": 2580.172,
+  "dividendRate": 28.0,
+  "dividendYield": 2.92,
+  "trailingAnnualDividendRate": 20.0,
+  "payoutRatio": 1.11,
+  "marketCap": 8570368512,
+  "sharesOutstanding": 8974208,
+  "fiftyTwoWeekHigh": 1858.0,
+  "fiftyTwoWeekLow": 851.0,
+  "returnOnEquity": 0.00699,
+  "longBusinessSummary": "Katakura & Co-op Agri Corporation engages in the fertilizer, cosmetic, chemical, feed, real estate, and other businesses in Japan and internationally. The company offers a range of agricultural materials, including chemical fertilizers and compound fertilizers, seedling soil, liquid, soil preparation, molded compound, pesticide, paste, single, and silica fertilizers, as well as microbial material and seedling culture soil. It also supplies ammonia, industrial phosphoric acid, phosphoric acid for food and fertilizers, liquid ammonium, adblue production contract, and sulfuric acid, as well as tank rental business. In addition, the company provides calcium carbonate for feed additives for a wide range of applications, such as poultry farming, pig farming, dairy cattle, beef cattle, and other aquaculture industries; manufactures, sells, and designs and develops synthetic clay minerals; provides physicochemical analysis, biologic analysis, crop quality analysis, plant cultivation trials, etc. Further, it develops, manufactures, and sells cosmetic raw materials for skin care, hair care, and make-up; and management, operation, and sale of real estate properties. The company was founded in 1920 and is headquartered in Tokyo, Japan."
+ },
+ "price_date": "2026-12-10",
+ "close": 955.0,
+ "volume": 8700.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-04",
+   "close": 968.0
+  },
+  {
+   "date": "2026-12-07",
+   "close": 971.0
+  },
+  {
+   "date": "2026-12-08",
+   "close": 966.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 959.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 955.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Operating Income": 505000000.0,
+   "Pretax Income": -1719000000.0,
+   "Net Income": -1227000000.0
+  },
+  "2025-03-31": {
+   "Operating Income": 651000000.0,
+   "Pretax Income": 627000000.0,
+   "Net Income": 350000000.0
+  },
+  "2024-03-31": {
+   "Operating Income": -853000000.0,
+   "Pretax Income": -836000000.0,
+   "Net Income": -630000000.0
+  },
+  "2023-03-31": {
+   "Operating Income": 3558000000.0,
+   "Pretax Income": 3158000000.0,
+   "Net Income": 2172000000.0
+  }
+ },
+ "dividends_by_year": {
+  "2001": 42.5,
+  "2002": 40.0,
+  "2003": 40.0,
+  "2004": 40.0,
+  "2007": 20.0,
+  "2010": 35.0,
+  "2012": 20.0,
+  "2013": 40.0,
+  "2014": 50.0,
+  "2015": 40.0,
+  "2016": 40.0,
+  "2017": 40.0,
+  "2018": 40.0,
+  "2019": 50.0,
+  "2020": 50.0,
+  "2021": 50.0,
+  "2022": 57.0,
+  "2023": 121.0,
+  "2024": 20.0,
+  "2025": 20.0,
+  "2026": 20.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 95500,
+  "dividend_yield_pct_from_rate": 2.93
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
