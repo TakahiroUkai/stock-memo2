@@ -346,9 +346,19 @@ def post(p, picks=()):
         label = "、".join(f"「{names[k]}」" for k in tags_of(p))
         rel = (f'<h3 id="rel">同じテーマの記事</h3><p class="note">{esc(label)}{"のいずれか" if len(tags_of(p)) > 1 else ""}に関わる、ほかの会社のメモです。</p>'
                f'<nav class="list">{"".join(row(x, "../") for x in same)}</nav>')
+    pn = ""
+    idx = next((i for i, x in enumerate(picks) if x is p), None)
+    if idx is not None:
+        newer = picks[idx - 1] if idx > 0 else None
+        older = picks[idx + 1] if idx + 1 < len(picks) else None
+        if newer or older:
+            pn = ('<nav class="pager" aria-label="前後の記事">'
+                  + (f'<a href="{older["id"]}.html">← 前の記事:{esc(older["name"])}</a>' if older else '<span></span>')
+                  + (f'<a href="{newer["id"]}.html">次の記事:{esc(newer["name"])} →</a>' if newer else '<span></span>')
+                  + '</nav>')
     body = (f'<article><div class="note">{p["date"]} ／ 証券コード {esc(p["code"])}</div><h2>{esc(p["name"])}</h2>'
             f'<div>{tag_chips(p, "../")}</div><p class="theme">{esc(p["theme"])}</p><dl class="stats">{st}</dl><p class="concl">{p["conclusion"]}</p><nav class="toc" aria-label="この記事の目次"><span class="note">この記事の目次</span><div>{"".join(toc)}<a class="chip" href="#src">参考にした資料</a></div></nav>{secs}'
-            f'{AD_SLOT}<h3 id="src">参考にした資料</h3><ul class="src">{src}</ul>{rel}{KASEGI_CARD}</article>')
+            f'{AD_SLOT}<h3 id="src">参考にした資料</h3><ul class="src">{src}</ul>{rel}{pn}{KASEGI_CARD}</article>')
     return page(f"{p['name']}({p['code']})の事業内容・PER・PBR | {SITE}", body, 1, f"{p['name']}({p['code']})の事業内容・数字・気をつける点のメモ。{p['theme']}")
 
 
