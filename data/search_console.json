@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-09 13:42 JST",
+ "updated_at": "2026-12-10 17:51 JST",
  "range": {
-  "start": "2026-11-10",
-  "end": "2026-12-07"
+  "start": "2026-11-11",
+  "end": "2026-12-08"
  },
  "sites": [
   {
@@ -16,13 +16,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-10",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-11",
      "clicks": 0,
@@ -200,6 +193,13 @@
     },
     {
      "date": "2026-12-06",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-07",
      "clicks": 0,
      "impressions": 0,
      "ctr": 0,
@@ -263,13 +263,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-10",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
-    {
      "date": "2026-11-11",
      "clicks": 0,
      "impressions": 0,
@@ -450,6 +443,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-07",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -465,7 +465,7 @@
     }
    ],
    "index": {
-    "total": 168,
+    "total": 169,
     "checked": 15,
     "indexed": 1,
     "states": {
@@ -509,13 +509,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-10",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
-    {
      "date": "2026-11-11",
      "clicks": 0,
      "impressions": 0,
@@ -696,6 +689,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-07",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -711,7 +711,7 @@
     }
    ],
    "index": {
-    "total": 46,
+    "total": 47,
     "checked": 15,
     "indexed": 1,
     "states": {
@@ -754,13 +754,6 @@
     "position": 7.4
    },
    "daily": [
-    {
-     "date": "2026-11-10",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-11",
      "clicks": 1,
@@ -942,6 +935,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-07",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [
@@ -965,7 +965,7 @@
     }
    ],
    "index": {
-    "total": 199,
+    "total": 201,
     "checked": 15,
     "indexed": 1,
     "states": {
