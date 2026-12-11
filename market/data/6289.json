@@ -1,0 +1,115 @@
+{
+ "code": "6289",
+ "ticker": "6289.T",
+ "fetched_at_jst": "2026-12-11T20:06:53+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Giken Ltd.",
+  "shortName": "GIKEN LTD",
+  "sector": "Industrials",
+  "industry": "Farm & Heavy Construction Machinery",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1896.0,
+  "regularMarketPrice": 1896.0,
+  "previousClose": 1907.0,
+  "trailingPE": 19.690517,
+  "forwardPE": 19.163128,
+  "priceToBook": 1.1823685,
+  "trailingEps": 96.29,
+  "forwardEps": 98.94,
+  "bookValue": 1603.561,
+  "dividendRate": 58.0,
+  "dividendYield": 3.04,
+  "trailingAnnualDividendRate": 55.0,
+  "payoutRatio": 0.5712,
+  "marketCap": 48094015488,
+  "sharesOutstanding": 25366042,
+  "fiftyTwoWeekHigh": 2570.0,
+  "fiftyTwoWeekLow": 1695.0,
+  "returnOnEquity": 0.0623,
+  "longBusinessSummary": "Giken Ltd. manufactures and sells construction machinery in Japan and internationally. The company develops automated underground facilities and environmentally friendly construction solutions. It also offers hydraulic pile press-in and extraction machinery; clamp cranes; pile and unit runners; and special auxiliary equipment, including piler stages, flywheel-type pile augers, jet locks and jet nozzles, hoses, jet pipes, pile lasers, pile rollers, hose rollers, auger head replacement arm, casing scrapers, leveling jacks for reaction stands, module boxes, and spreader beams, as well as PPT System and Implant NAVI. In addition, it develops automated parking facilities, such as ECO Park, EV ECO Park, ECO Cycle, and MOBILE ECO Cycle; and provides a total support system, comprising operation trainings and lectures, various software, automation support, and machine rental. Further, the company offers press-in construction solutions, which include Gyropress, Combi-Gyro, Skip Lock, Non-staging, Overhead Clearance, Zero Clearance, Tubular Sheet Pile Press-in, and Concrete Sheet Pile Press-in methods; implant structures, such as Implant Levee, Implant Lock Levee, and Implant Bell Cap Bridge; and wall and foundation type solutions. Giken Ltd. was founded in 1967 and is headquartered in Kochi, Japan."
+ },
+ "price_date": "2026-12-11",
+ "close": 1896.0,
+ "volume": 45100.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-07",
+   "close": 1915.0
+  },
+  {
+   "date": "2026-12-08",
+   "close": 1908.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 1901.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 1907.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 1896.0
+  }
+ ],
+ "annual": {
+  "2025-08-31": {
+   "Operating Income": 2566000000.0,
+   "Pretax Income": 1878000000.0,
+   "Net Income": 1487000000.0
+  },
+  "2024-08-31": {
+   "Operating Income": 3324000000.0,
+   "Pretax Income": 2771000000.0,
+   "Net Income": 2437000000.0
+  },
+  "2023-08-31": {
+   "Operating Income": 2984000000.0,
+   "Pretax Income": 1577000000.0,
+   "Net Income": 846000000.0
+  },
+  "2022-08-31": {
+   "Operating Income": 4614000000.0,
+   "Pretax Income": 4832000000.0,
+   "Net Income": 3234000000.0
+  }
+ },
+ "dividends_by_year": {
+  "2000": 6.0,
+  "2001": 12.0,
+  "2002": 12.0,
+  "2003": 12.0,
+  "2004": 12.0,
+  "2005": 6.0,
+  "2007": 10.0,
+  "2008": 6.0,
+  "2010": 8.0,
+  "2011": 14.0,
+  "2012": 14.0,
+  "2013": 14.0,
+  "2014": 24.0,
+  "2015": 31.0,
+  "2016": 34.0,
+  "2017": 70.0,
+  "2018": 60.0,
+  "2019": 68.0,
+  "2020": 70.0,
+  "2021": 70.0,
+  "2022": 70.0,
+  "2023": 40.0,
+  "2024": 42.0,
+  "2025": 54.0,
+  "2026": 55.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 189600,
+  "dividend_yield_pct_from_rate": 3.06
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

@@ -1,0 +1,117 @@
+{
+ "code": "5011",
+ "ticker": "5011.T",
+ "fetched_at_jst": "2026-12-11T20:06:53+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Nichireki Group Co., Ltd.",
+  "shortName": "NICHIREKI GROUP CO LTD",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1986.0,
+  "regularMarketPrice": 1986.0,
+  "previousClose": 2013.0,
+  "trailingPE": 12.9626,
+  "forwardPE": 11.226682,
+  "priceToBook": 0.7048674,
+  "trailingEps": 153.21,
+  "forwardEps": 176.9,
+  "bookValue": 2817.551,
+  "dividendRate": 90.0,
+  "dividendYield": 4.47,
+  "trailingAnnualDividendRate": 80.0,
+  "payoutRatio": 0.5299,
+  "marketCap": 56602963968,
+  "sharesOutstanding": 28500989,
+  "fiftyTwoWeekHigh": 2567.0,
+  "fiftyTwoWeekLow": 1920.0,
+  "returnOnEquity": 0.056479998,
+  "longBusinessSummary": "Nichireki Group Co., Ltd. engages in the manufacture and sale of applied and processed asphalt products in Japan. The company offers applied and processed asphalt products, including asphalt emulsions, modified asphalt, bridge deck waterproofing materials, road surface repairing materials, crack repairing materials, landscape paving materials, and industrial products, as well as involved in the manufacturing, processing, and sale of construction and civil engineering materials. It also provides contracting services for road paving; bridge deck waterproofing; water and sewage; and other civil engineering works, such as relevant survey and diagnosis, design, and administration process solutions. In addition, the company offers surveys and consulting services, such as road surface properties and conditions survey, nondestructive pavement structure diagnosis, and bridge deck survey system. The company was formerly known as Nichireki Co., Ltd. and changed its name to Nichireki Group Co., Ltd. in October 2024. Nichireki Group Co., Ltd. was founded in 1943 and is headquartered in Tokyo, Japan."
+ },
+ "price_date": "2026-12-11",
+ "close": 1986.0,
+ "volume": 31700.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-07",
+   "close": 1961.0
+  },
+  {
+   "date": "2026-12-08",
+   "close": 1979.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 1996.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 2013.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 1986.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Operating Income": 5921000000.0,
+   "Pretax Income": 6228000000.0,
+   "Net Income": 4293000000.0
+  },
+  "2025-03-31": {
+   "Operating Income": 6268000000.0,
+   "Pretax Income": 7079000000.0,
+   "Net Income": 4848000000.0
+  },
+  "2024-03-31": {
+   "Operating Income": 6020000000.0,
+   "Pretax Income": 6840000000.0,
+   "Net Income": 4488000000.0
+  },
+  "2023-03-31": {
+   "Operating Income": 7566000000.0,
+   "Pretax Income": 9238000000.0,
+   "Net Income": 6284000000.0
+  },
+  "2022-03-31": {
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2001": 12.0,
+  "2002": 12.0,
+  "2003": 12.0,
+  "2004": 12.0,
+  "2008": 8.0,
+  "2010": 15.0,
+  "2011": 10.0,
+  "2012": 10.0,
+  "2013": 12.0,
+  "2014": 20.0,
+  "2015": 20.0,
+  "2016": 20.0,
+  "2017": 23.0,
+  "2018": 27.0,
+  "2019": 32.0,
+  "2020": 34.0,
+  "2021": 36.0,
+  "2022": 42.0,
+  "2023": 85.0,
+  "2024": 70.0,
+  "2025": 80.0,
+  "2026": 80.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 198600,
+  "dividend_yield_pct_from_rate": 4.53
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
