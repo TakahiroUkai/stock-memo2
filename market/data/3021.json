@@ -1,0 +1,107 @@
+{
+ "code": "3021",
+ "ticker": "3021.T",
+ "fetched_at_jst": "2026-12-12T20:06:46+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Pacific Net Co.,Ltd.",
+  "shortName": "PACIFIC NET CO. LTD",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1161.0,
+  "regularMarketPrice": 1161.0,
+  "previousClose": 1171.0,
+  "trailingPE": 8.065301,
+  "forwardPE": null,
+  "priceToBook": 1.5988455,
+  "trailingEps": 143.95,
+  "forwardEps": null,
+  "bookValue": 726.149,
+  "dividendRate": 57.0,
+  "dividendYield": 4.91,
+  "trailingAnnualDividendRate": 52.0,
+  "payoutRatio": 0.36119998,
+  "marketCap": 6105993728,
+  "sharesOutstanding": 5259254,
+  "fiftyTwoWeekHigh": 2550.0,
+  "fiftyTwoWeekLow": 1054.0,
+  "returnOnEquity": 0.21178,
+  "longBusinessSummary": "Pacific Net Co.,Ltd. engages in the rental, maintenance, and operation of IT equipment in Japan. It operates through three segments: IT Subscription Business, ITAD Business, and Communication Device Business. The company is involved in the rental of PCs, tablets, and communication devices; sale of reused PCs; and manufacturing, sale, rental, and maintenance of guide receivers. It also provides collection, data erasure, reuse, and recycling of used IT equipment; and IT construction/operation agency services, including kitting work, help desk, PC-LCM full outsourcing, and cloud implementation and operation. The company was incorporated in 1988 and is headquartered in Minato, Japan."
+ },
+ "price_date": "2026-12-11",
+ "close": 1161.0,
+ "volume": 7800.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-07",
+   "close": 1129.0
+  },
+  {
+   "date": "2026-12-08",
+   "close": 1141.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 1150.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 1171.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 1161.0
+  }
+ ],
+ "annual": {
+  "2026-05-31": {
+   "Operating Income": 1391645000.0,
+   "Pretax Income": 1291367000.0,
+   "Net Income": 865650000.0
+  },
+  "2025-05-31": {
+   "Operating Income": 842253000.0,
+   "Pretax Income": 774492000.0,
+   "Net Income": 529682000.0
+  },
+  "2024-05-31": {
+   "Operating Income": 658026000.0,
+   "Pretax Income": 633295000.0,
+   "Net Income": 432117000.0
+  },
+  "2023-05-31": {
+   "Operating Income": 529883000.0,
+   "Pretax Income": 518009000.0,
+   "Net Income": 336295000.0
+  }
+ },
+ "dividends_by_year": {
+  "2010": 5.5,
+  "2011": 5.5,
+  "2012": 5.5,
+  "2013": 6.0,
+  "2014": 16.0,
+  "2015": 16.0,
+  "2016": 19.0,
+  "2017": 19.0,
+  "2018": 20.0,
+  "2019": 21.0,
+  "2020": 22.0,
+  "2021": 23.0,
+  "2022": 36.0,
+  "2023": 40.0,
+  "2024": 41.0,
+  "2025": 48.0,
+  "2026": 52.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 116100,
+  "dividend_yield_pct_from_rate": 4.91
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

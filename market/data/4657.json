@@ -1,7 +1,7 @@
 {
  "code": "4657",
  "ticker": "4657.T",
- "fetched_at_jst": "2026-11-26T20:07:42+09:00",
+ "fetched_at_jst": "2026-12-12T20:06:46+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,86 +11,71 @@
   "industry": "Waste Management",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 320.0,
-  "regularMarketPrice": 320.0,
-  "previousClose": 320.0,
-  "trailingPE": 67.653275,
+  "currentPrice": 330.0,
+  "regularMarketPrice": 330.0,
+  "previousClose": 328.0,
+  "trailingPE": 69.76744,
   "forwardPE": null,
-  "priceToBook": 0.68165016,
+  "priceToBook": 0.7029517,
   "trailingEps": 4.73,
   "forwardEps": null,
   "bookValue": 469.449,
   "dividendRate": 10.0,
-  "dividendYield": 3.13,
+  "dividendYield": 3.03,
   "trailingAnnualDividendRate": 8.0,
   "payoutRatio": 1.6913,
-  "marketCap": 1532348416,
+  "marketCap": 1580234368,
   "sharesOutstanding": 4788589,
   "fiftyTwoWeekHigh": 559.0,
   "fiftyTwoWeekLow": 305.0,
   "returnOnEquity": 0.01898,
   "longBusinessSummary": "Environmental Control Center Co.,Ltd. operates as an environmental consulting company in Japan. The company offers monitoring and consulting services for air, water, and soil in the general environment and workplaces. It also provides strange odor surveys, qualification tests on deodorizing equipment/deodorants, odor control in factories/workplaces, odor quality control of products, and odor assessment for product development. In addition, the company offers soil contamination surveys and analysis services; and consulting services for soil contamination control projects, regulatory affairs, information disclosure, and others. Further, it provides environmental impact assessment services, which include preliminary discussions with regulatory authorities, environmental surveys, preparation of environmental assessment statements, post hoc surveys, and discussions with the regulatory authorities for follow-up. The company was incorporated in 1971 and is headquartered in Hachioji, Japan."
  },
- "price_date": "2026-11-26",
- "close": 320.0,
- "volume": 10900.0,
+ "price_date": "2026-12-11",
+ "close": 330.0,
+ "volume": 29800.0,
  "recent_closes": [
   {
-   "date": "2026-11-19",
-   "close": 351.0
+   "date": "2026-12-07",
+   "close": 335.0
   },
   {
-   "date": "2026-11-20",
-   "close": 341.0
+   "date": "2026-12-08",
+   "close": 332.0
   },
   {
-   "date": "2026-11-24",
-   "close": 337.0
+   "date": "2026-12-09",
+   "close": 328.0
   },
   {
-   "date": "2026-11-25",
-   "close": 320.0
+   "date": "2026-12-10",
+   "close": 328.0
   },
   {
-   "date": "2026-11-26",
-   "close": 320.0
+   "date": "2026-12-11",
+   "close": 330.0
   }
  ],
  "annual": {
   "2026-06-30": {
-   "Total Revenue": 5587339000.0,
    "Operating Income": 267935000.0,
    "Pretax Income": 241523000.0,
-   "Net Income": 122972000.0,
-   "Basic EPS": 25.68
+   "Net Income": 122972000.0
   },
   "2025-06-30": {
-   "Total Revenue": 6099354000.0,
    "Operating Income": 109552000.0,
    "Pretax Income": 103041000.0,
-   "Net Income": 7902000.0,
-   "Basic EPS": 1.66
+   "Net Income": 7902000.0
   },
   "2024-06-30": {
-   "Total Revenue": 5594555000.0,
    "Operating Income": 329169000.0,
    "Pretax Income": 307801000.0,
-   "Net Income": 218412000.0,
-   "Basic EPS": 46.26
+   "Net Income": 218412000.0
   },
   "2023-06-30": {
-   "Total Revenue": 5343580000.0,
    "Operating Income": 52973000.0,
    "Pretax Income": 46926000.0,
-   "Net Income": -41605000.0,
-   "Basic EPS": -8.81
-  },
-  "2022-06-30": {
-   "Total Revenue": null,
-   "Operating Income": null,
-   "Pretax Income": null,
-   "Net Income": null,
-   "Basic EPS": null
+   "Net Income": -41605000.0
   }
  },
  "dividends_by_year": {
@@ -114,8 +99,8 @@
   "2026": 8.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 32000,
-  "dividend_yield_pct_from_rate": 3.12
+  "min_purchase_yen_100sh": 33000,
+  "dividend_yield_pct_from_rate": 3.03
  },
  "business_days_old": 0,
  "stale": false,

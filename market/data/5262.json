@@ -1,7 +1,7 @@
 {
  "code": "5262",
  "ticker": "5262.T",
- "fetched_at_jst": "2026-12-05T20:06:46+09:00",
+ "fetched_at_jst": "2026-12-12T20:06:46+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,72 +11,68 @@
   "industry": "Building Materials",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 896.0,
-  "regularMarketPrice": 896.0,
-  "previousClose": 913.0,
-  "trailingPE": 11.45487,
-  "forwardPE": 10.616114,
-  "priceToBook": 0.83566344,
+  "currentPrice": 875.0,
+  "regularMarketPrice": 875.0,
+  "previousClose": 884.0,
+  "trailingPE": 11.186398,
+  "forwardPE": 10.367298,
+  "priceToBook": 0.81607753,
   "trailingEps": 78.22,
   "forwardEps": 84.4,
   "bookValue": 1072.202,
   "dividendRate": 26.0,
-  "dividendYield": 2.9,
+  "dividendYield": 2.97,
   "trailingAnnualDividendRate": 11.5,
   "payoutRatio": 0.3133,
-  "marketCap": 45877088256,
+  "marketCap": 44801843200,
   "sharesOutstanding": 51202108,
   "fiftyTwoWeekHigh": 1945.0,
-  "fiftyTwoWeekLow": 881.0,
+  "fiftyTwoWeekLow": 873.0,
   "returnOnEquity": 0.07707,
   "longBusinessSummary": "Nippon Hume Corporation engages in the manufacture and sale of pipes and concrete piles in Japan. It offers pipeline products, such as hume tubes, composite steel-concrete pipes, JIP pipes, super large diameter propulsion tubes, box culverts, arch culverts, precast utility tunnels, prefabricated manholes and connection holes, wellman systems, antibacterial concrete products, and fiber-optic-compatible concrete products; concrete piles; RC segments; and PC and composite wells, and press casts and PRC hollow piers. The company also provides modular arch systems, precast guard fences, EMC wall railings, and quick wall railings; and valve boxes, infiltration box culverts, precast flood control basin, and eco concrete products. The company was incorporated in 1925 and is headquartered in Tokyo, Japan."
  },
- "price_date": "2026-12-04",
- "close": 896.0,
- "volume": 237100.0,
+ "price_date": "2026-12-11",
+ "close": 875.0,
+ "volume": 257200.0,
  "recent_closes": [
   {
-   "date": "2026-11-30",
-   "close": 888.0
+   "date": "2026-12-07",
+   "close": 882.0
   },
   {
-   "date": "2026-12-01",
-   "close": 896.0
+   "date": "2026-12-08",
+   "close": 886.0
   },
   {
-   "date": "2026-12-02",
-   "close": 890.0
+   "date": "2026-12-09",
+   "close": 892.0
   },
   {
-   "date": "2026-12-03",
-   "close": 913.0
+   "date": "2026-12-10",
+   "close": 884.0
   },
   {
-   "date": "2026-12-04",
-   "close": 896.0
+   "date": "2026-12-11",
+   "close": 875.0
   }
  ],
  "annual": {
   "2026-03-31": {
-   "Total Revenue": 40239958000.0,
    "Operating Income": 2523731000.0,
    "Pretax Income": 4546512000.0,
    "Net Income": 3382675000.0
   },
   "2025-03-31": {
-   "Total Revenue": 37064584000.0,
    "Operating Income": 2022006000.0,
    "Pretax Income": 3832588000.0,
    "Net Income": 3045562000.0
   },
   "2024-03-31": {
-   "Total Revenue": 33732086000.0,
    "Operating Income": 1381709000.0,
    "Pretax Income": 2573751000.0,
    "Net Income": 1912452000.0
   },
   "2023-03-31": {
-   "Total Revenue": 31876570000.0,
    "Operating Income": 1236211000.0,
    "Pretax Income": 2138215000.0,
    "Net Income": 1642425000.0
@@ -105,8 +101,8 @@
   "2026": 26.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 89600,
-  "dividend_yield_pct_from_rate": 2.9
+  "min_purchase_yen_100sh": 87500,
+  "dividend_yield_pct_from_rate": 2.97
  },
  "business_days_old": 0,
  "stale": false,
