@@ -1,0 +1,107 @@
+{
+ "code": "6171",
+ "ticker": "6171.T",
+ "fetched_at_jst": "2026-12-13T20:07:01+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "C.E.Management Integrated Laboratory Co.Ltd",
+  "shortName": "C.E.MANAGEMENT INTEGRATED LABOR",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 344.0,
+  "regularMarketPrice": 344.0,
+  "previousClose": 346.0,
+  "trailingPE": 8.717689,
+  "forwardPE": 10.851735,
+  "priceToBook": 0.9353418,
+  "trailingEps": 39.46,
+  "forwardEps": 31.7,
+  "bookValue": 367.78,
+  "dividendRate": 12.0,
+  "dividendYield": 3.49,
+  "trailingAnnualDividendRate": 12.0,
+  "payoutRatio": 0.3041,
+  "marketCap": 4891841536,
+  "sharesOutstanding": 14220469,
+  "fiftyTwoWeekHigh": 529.0,
+  "fiftyTwoWeekLow": 334.0,
+  "returnOnEquity": 0.1109,
+  "longBusinessSummary": "C.E.Management Integrated Laboratory Co.Ltd provides services in the areas of civil engineering and construction in Japan. The company conducts geological surveys to obtain ground information for the construction for civil engineering structures and buildings; surveys and diagnosis of various infrastructures; disaster prevention systems, including the installation of debris flow warning systems, automatic monitoring systems, and measurement equipment to ensure safety of construction sites; and soil investigation services, such as conducting of surveys and tests in various situations comprising quality control, form control, and data provision. It also conducts surveys and tests on the natural environment, which comprise soil against environmental pollution; and non-destructive testing services, including investigation and diagnosis of social infrastructures, such as roads, railways, ports, airports, water, gas, and electricity, as well as buildings and condominiums. In addition, the company offers survey and design services comprising slope stability analysis consulting, pollution diffusion analysis, and construction drawing creation services; and undertakes soil remediation and ground reinforcement works. C.E.Management Integrated Laboratory Co.Ltd was incorporated in 1985 and is headquartered in Chikuma, Japan."
+ },
+ "price_date": "2026-12-11",
+ "close": 344.0,
+ "volume": 12000.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-07",
+   "close": 349.0
+  },
+  {
+   "date": "2026-12-08",
+   "close": 348.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 348.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 346.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 344.0
+  }
+ ],
+ "annual": {
+  "2025-12-31": {
+   "Operating Income": 670179000.0,
+   "Pretax Income": 730567000.0,
+   "Net Income": 482989000.0
+  },
+  "2024-12-31": {
+   "Operating Income": 581077000.0,
+   "Pretax Income": 607258000.0,
+   "Net Income": 362559000.0
+  },
+  "2023-12-31": {
+   "Operating Income": 473975000.0,
+   "Pretax Income": 374799000.0,
+   "Net Income": 190059000.0
+  },
+  "2022-12-31": {
+   "Operating Income": 531784000.0,
+   "Pretax Income": 554096000.0,
+   "Net Income": 349821000.0
+  },
+  "2021-12-31": {
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2015": 4.5,
+  "2016": 7.5,
+  "2017": 7.5,
+  "2018": 7.5,
+  "2019": 8.5,
+  "2020": 9.0,
+  "2021": 9.5,
+  "2022": 11.0,
+  "2023": 12.0,
+  "2024": 12.0,
+  "2025": 12.0,
+  "2026": 6.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 34400,
+  "dividend_yield_pct_from_rate": 3.49
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

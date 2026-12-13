@@ -1,0 +1,111 @@
+{
+ "code": "8769",
+ "ticker": "8769.T",
+ "fetched_at_jst": "2026-12-13T20:07:01+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Advantage Risk Management Co., Ltd.",
+  "shortName": "ADVANTAGE RISK MANAGEMENT CO. L",
+  "sector": "Healthcare",
+  "industry": "Medical Care Facilities",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 622.0,
+  "regularMarketPrice": 622.0,
+  "previousClose": 605.0,
+  "trailingPE": 13.779353,
+  "forwardPE": 20.733334,
+  "priceToBook": 2.2158651,
+  "trailingEps": 45.14,
+  "forwardEps": 30.0,
+  "bookValue": 280.703,
+  "dividendRate": 19.0,
+  "dividendYield": 3.05,
+  "trailingAnnualDividendRate": 17.0,
+  "payoutRatio": 0.3766,
+  "marketCap": 9778603008,
+  "sharesOutstanding": 15721226,
+  "fiftyTwoWeekHigh": 693.0,
+  "fiftyTwoWeekLow": 450.0,
+  "returnOnEquity": 0.16665001,
+  "longBusinessSummary": "Advantage Risk Management Co., Ltd. provides mental health management and disability support services in Japan. The company offers mental health management services, a support program that enhance mental health through stress checks, pulse surveys, training programs, and counselling.; health management support services related to health checkups; disability support services that develops group life-term disability insurance compensation; and operational support services. It also provides recruitment support services through aptitude tests; education support services through training programs; work-life balance support services that manages support for employees on leave due to maternity leave, childcare leave, personal injury, and illness; and industrial health systems. In addition, the company offers risk financing services, which consists of various insurance policies. The company was incorporated in 1999 and is headquartered in Tokyo, Japan."
+ },
+ "price_date": "2026-12-11",
+ "close": 622.0,
+ "volume": 80600.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-07",
+   "close": 538.0
+  },
+  {
+   "date": "2026-12-08",
+   "close": 544.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 564.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 605.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 622.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Operating Income": 997525000.0,
+   "Pretax Income": 1008664000.0,
+   "Net Income": 686554000.0
+  },
+  "2025-03-31": {
+   "Operating Income": 1022823000.0,
+   "Pretax Income": 789176000.0,
+   "Net Income": 744364000.0
+  },
+  "2024-03-31": {
+   "Operating Income": 725833000.0,
+   "Pretax Income": 739641000.0,
+   "Net Income": 505578000.0
+  },
+  "2023-03-31": {
+   "Operating Income": 553227000.0,
+   "Pretax Income": 547153000.0,
+   "Net Income": 377605000.0
+  },
+  "2022-03-31": {
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2011": 1.0,
+  "2012": 1.0,
+  "2013": 2.0,
+  "2014": 2.0,
+  "2015": 2.0,
+  "2016": 2.5,
+  "2017": 6.75,
+  "2018": 9.0,
+  "2019": 10.0,
+  "2020": 11.0,
+  "2021": 10.0,
+  "2022": 10.0,
+  "2023": 10.0,
+  "2024": 12.0,
+  "2025": 16.0,
+  "2026": 17.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 62200,
+  "dividend_yield_pct_from_rate": 3.05
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

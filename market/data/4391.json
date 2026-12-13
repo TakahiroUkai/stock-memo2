@@ -1,0 +1,95 @@
+{
+ "code": "4391",
+ "ticker": "4391.T",
+ "fetched_at_jst": "2026-12-13T20:07:01+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Logizard Co., Ltd.",
+  "shortName": "LOGIZARD CO LTD",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1031.0,
+  "regularMarketPrice": 1031.0,
+  "previousClose": 1037.0,
+  "trailingPE": 11.048007,
+  "forwardPE": 12.172374,
+  "priceToBook": 1.3719795,
+  "trailingEps": 93.32,
+  "forwardEps": 84.7,
+  "bookValue": 751.469,
+  "dividendRate": 38.0,
+  "dividendYield": 3.69,
+  "trailingAnnualDividendRate": 14.95,
+  "payoutRatio": 0.2036,
+  "marketCap": 3361316608,
+  "sharesOutstanding": 3260249,
+  "fiftyTwoWeekHigh": 1288.0,
+  "fiftyTwoWeekLow": 1000.0,
+  "returnOnEquity": 0.16024,
+  "longBusinessSummary": "Logizard Co., Ltd. provides cloud services in Japan. The company offers Logizard ZERO, a cloud-based warehouse management system; and Logizard ZERO-STORE, a cloud-based store inventory management system. It also provides Logistics warehouse referral service under the Logizard Matchin name; LogizardZERO, Cloud-based warehouse management system for Asian countries; and e-kurakkan, a cloud-based warehouse management system for China. In addition, the company is involved in saas business; sale of equipment and supplies; development and sales of information systems; provision of logistics and retail business consulting services, as well as development and implementation services. Logizard Co.,Ltd. was incorporated in 2001 and is headquartered in Chuo, Japan."
+ },
+ "price_date": "2026-12-11",
+ "close": 1031.0,
+ "volume": 2600.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-07",
+   "close": 1054.0
+  },
+  {
+   "date": "2026-12-08",
+   "close": 1050.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 1045.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 1037.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 1031.0
+  }
+ ],
+ "annual": {
+  "2026-06-30": {
+   "Operating Income": 404681000.0,
+   "Pretax Income": 404263000.0,
+   "Net Income": 302145000.0
+  },
+  "2025-06-30": {
+   "Operating Income": 408054000.0,
+   "Pretax Income": 408763000.0,
+   "Net Income": 283173000.0
+  },
+  "2024-06-30": {
+   "Operating Income": 346453000.0,
+   "Pretax Income": 339713000.0,
+   "Net Income": 252534000.0
+  },
+  "2023-06-30": {
+   "Operating Income": 260799000.0,
+   "Pretax Income": 240194000.0,
+   "Net Income": 184715000.0
+  }
+ },
+ "dividends_by_year": {
+  "2022": 14.95,
+  "2023": 12.0,
+  "2024": 16.0,
+  "2025": 18.0,
+  "2026": 19.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 103100,
+  "dividend_yield_pct_from_rate": 3.69
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
