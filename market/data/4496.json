@@ -1,0 +1,94 @@
+{
+ "code": "4496",
+ "ticker": "4496.T",
+ "fetched_at_jst": "2026-12-13T20:20:53+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Commerce One Holdings Inc.",
+  "shortName": "COMMERCE ONE HOLDINGS INC",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 736.0,
+  "regularMarketPrice": 736.0,
+  "previousClose": 737.0,
+  "trailingPE": 18.226845,
+  "forwardPE": 9.696969,
+  "priceToBook": 1.9496483,
+  "trailingEps": 40.38,
+  "forwardEps": 75.9,
+  "bookValue": 377.504,
+  "dividendRate": 22.0,
+  "dividendYield": 2.99,
+  "trailingAnnualDividendRate": 22.0,
+  "payoutRatio": 0.5453,
+  "marketCap": 5058712576,
+  "sharesOutstanding": 6873251,
+  "fiftyTwoWeekHigh": 855.0,
+  "fiftyTwoWeekLow": 675.0,
+  "returnOnEquity": 0.10724,
+  "longBusinessSummary": "Commerce One Holdings Inc. provides solutions for e-commerce business operators to start and operate their businesses in Japan. The company provides futureshop, a SaaS e-commerce platform that includes commerce creator; and omni-channel, an SaaS service that integrates Internet and real-world sales channels. It also offers package software that allows for unified management of order and inventory for multiple e-commerce stores; and TradeSafe, provides TradeSafe trustmark certification which lets consumers determine the safety and reliability of e-commerce shops. In addition, the company provides ECnote, an E-Commerce order status notification viewer tool; Fast Connector, a middle software tool, that solves database-related issues; One Credit, a factoring service that addresses the cash-flow challenges of mid-sized and small e-commerce businesses; and development of SaaS solutions built around natural human communication. Further, it offers AI Creative One, an AI creative-generation SaaS for e-commerce businesses; and provides influencer marketing and social commerce services. Commerce One Holdings Inc. was incorporated in 2006 and is based in Chiyoda, Japan."
+ },
+ "price_date": "2026-12-11",
+ "close": 736.0,
+ "volume": 3100.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-07",
+   "close": 725.0
+  },
+  {
+   "date": "2026-12-08",
+   "close": 750.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 746.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 737.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 736.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Operating Income": 380705000.0,
+   "Pretax Income": 481308000.0,
+   "Net Income": 302311000.0
+  },
+  "2025-03-31": {
+   "Operating Income": 638412000.0,
+   "Pretax Income": 353584000.0,
+   "Net Income": 91594000.0
+  },
+  "2024-03-31": {
+   "Operating Income": 644002000.0,
+   "Pretax Income": 696045000.0,
+   "Net Income": 414864000.0
+  },
+  "2023-03-31": {
+   "Operating Income": 580351000.0,
+   "Pretax Income": 679533000.0,
+   "Net Income": 441358000.0
+  }
+ },
+ "dividends_by_year": {
+  "2023": 27.0,
+  "2024": 21.0,
+  "2025": 20.0,
+  "2026": 32.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 73600,
+  "dividend_yield_pct_from_rate": 2.99
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

@@ -1,27 +1,19 @@
 {
- "generated_at_jst": "2026-12-13T20:07:01+09:00",
+ "generated_at_jst": "2026-12-13T20:20:53+09:00",
  "items": [
   {
-   "code": "8769",
+   "code": "9326",
    "ok": true,
    "price_date": "2026-12-11",
-   "close": 622.0,
+   "close": 391.0,
    "stale": false,
    "errors": []
   },
   {
-   "code": "4391",
+   "code": "4496",
    "ok": true,
    "price_date": "2026-12-11",
-   "close": 1031.0,
-   "stale": false,
-   "errors": []
-  },
-  {
-   "code": "6171",
-   "ok": true,
-   "price_date": "2026-12-11",
-   "close": 344.0,
+   "close": 736.0,
    "stale": false,
    "errors": []
   }

@@ -1,0 +1,100 @@
+{
+ "code": "9326",
+ "ticker": "9326.T",
+ "fetched_at_jst": "2026-12-13T20:20:53+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Kantsu HD Co.,Ltd.",
+  "shortName": "KANTSU HD CO LTD",
+  "sector": "Industrials",
+  "industry": "Integrated Freight & Logistics",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 391.0,
+  "regularMarketPrice": 391.0,
+  "previousClose": 389.0,
+  "trailingPE": 766.6667,
+  "forwardPE": 9.331742,
+  "priceToBook": 2.0210166,
+  "trailingEps": 0.51,
+  "forwardEps": 41.9,
+  "bookValue": 193.467,
+  "dividendRate": 10.0,
+  "dividendYield": 2.56,
+  "trailingAnnualDividendRate": 10.0,
+  "payoutRatio": 19.6078,
+  "marketCap": 3969278464,
+  "sharesOutstanding": 10151607,
+  "fiftyTwoWeekHigh": 541.0,
+  "fiftyTwoWeekLow": 383.0,
+  "returnOnEquity": 0.0049799997,
+  "longBusinessSummary": "Kantsu HD Co.,Ltd. provides import and customs clearance, domestic logistics, order processing, and customer support services in Japan and internationally. The company offers logistics outsourcing services; in-house distribution center operation transfer services; frozen and refrigerated distribution center services; and logistics consulting services. It also provides EC automation program services; one-stop outsourcing service for order management and logistics operations; warehouse rental services; warehouse management system; checklist system; order processing automation application; and automatic packaging machines. The company was formerly known as Kantsu Co.,Ltd. and changed its name to Kantsu HD Co.,Ltd. in April 2026. Kantsu HD Co.,Ltd. was founded in 1983 and is headquartered in Amagasaki, Japan."
+ },
+ "price_date": "2026-12-11",
+ "close": 391.0,
+ "volume": 4300.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-07",
+   "close": 386.0
+  },
+  {
+   "date": "2026-12-08",
+   "close": 393.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 386.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 389.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 391.0
+  }
+ ],
+ "annual": {
+  "2026-02-28": {
+   "Operating Income": 319926000.0,
+   "Pretax Income": 318118000.0,
+   "Net Income": 206088000.0
+  },
+  "2025-02-28": {
+   "Operating Income": -47407000.0,
+   "Pretax Income": -965283000.0,
+   "Net Income": -848221000.0
+  },
+  "2024-02-29": {
+   "Operating Income": 410385000.0,
+   "Pretax Income": 103004000.0,
+   "Net Income": 49693000.0
+  },
+  "2023-02-28": {
+   "Operating Income": 392149000.0,
+   "Pretax Income": 921351000.0,
+   "Net Income": 628124000.0
+  },
+  "2022-02-28": {
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2022": 10.0,
+  "2023": 10.0,
+  "2024": 10.0,
+  "2025": 10.0,
+  "2026": 10.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 39100,
+  "dividend_yield_pct_from_rate": 2.56
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
