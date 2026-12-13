@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 19:27 JST",
+ "updated_at": "2026-12-13 17:24 JST",
  "sites": [
   {
    "key": "stock",
@@ -174,7 +174,7 @@
    "last30": {
     "views": 33,
     "users": 4,
-    "sessions": 6
+    "sessions": 7
    },
    "daily": [
     {
@@ -265,6 +265,12 @@
      "date": "2026-12-10",
      "views": 1,
      "users": 1,
+     "sessions": 1
+    },
+    {
+     "date": "2026-12-12",
+     "views": 0,
+     "users": 0,
      "sessions": 1
     }
    ],
