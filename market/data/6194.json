@@ -1,0 +1,93 @@
+{
+ "code": "6194",
+ "ticker": "6194.T",
+ "fetched_at_jst": "2026-12-14T20:20:24+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Atrae, Inc.",
+  "shortName": "ATRAE INC",
+  "sector": "Industrials",
+  "industry": "Staffing & Employment Services",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 873.0,
+  "regularMarketPrice": 873.0,
+  "previousClose": 847.0,
+  "trailingPE": 15.340011,
+  "forwardPE": null,
+  "priceToBook": 3.8322587,
+  "trailingEps": 56.91,
+  "forwardEps": null,
+  "bookValue": 227.803,
+  "dividendRate": 80.0,
+  "dividendYield": 9.45,
+  "trailingAnnualDividendRate": 39.0,
+  "payoutRatio": 0.6607,
+  "marketCap": 19384475648,
+  "sharesOutstanding": 22204441,
+  "fiftyTwoWeekHigh": 970.0,
+  "fiftyTwoWeekLow": 626.0,
+  "returnOnEquity": 0.25018,
+  "longBusinessSummary": "Atrae, Inc. plans, develops, and manages job information websites in Japan. The company offers Green, a contingency-based recruitment media that matches jobseekers who wish to change jobs with hiring companies on the internet; Wevox, an organizational capabilities platform that promotes the utilization and retention of human resources by visualizing engagement; and Yenta, a matching application that uses artificial intelligence to create encounters between businesspeople. It also establishes a professional basketball club, Altiri Chiba, in Chiba City. Atrae, Inc. was incorporated in 2003 and is headquartered in Tokyo, Japan."
+ },
+ "price_date": "2026-12-14",
+ "close": 873.0,
+ "volume": 102600.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-08",
+   "close": 815.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 835.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 844.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 847.0
+  },
+  {
+   "date": "2026-12-14",
+   "close": 873.0
+  }
+ ],
+ "annual": {
+  "2025-09-30": {
+   "Operating Income": 1853357000.0,
+   "Pretax Income": 1733613000.0,
+   "Net Income": 1171609000.0
+  },
+  "2024-09-30": {
+   "Operating Income": 1659753000.0,
+   "Pretax Income": 1146600000.0,
+   "Net Income": 704660000.0
+  },
+  "2023-09-30": {
+   "Operating Income": 952589000.0,
+   "Pretax Income": 622590000.0,
+   "Net Income": 334557000.0
+  },
+  "2022-09-30": {
+   "Operating Income": 1060545000.0,
+   "Pretax Income": 1028257000.0,
+   "Net Income": 649966000.0
+  }
+ },
+ "dividends_by_year": {
+  "2024": 21.0,
+  "2025": 31.0,
+  "2026": 39.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 87300,
+  "dividend_yield_pct_from_rate": 9.16
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

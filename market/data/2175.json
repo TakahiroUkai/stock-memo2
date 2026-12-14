@@ -1,0 +1,112 @@
+{
+ "code": "2175",
+ "ticker": "2175.T",
+ "fetched_at_jst": "2026-12-14T20:20:24+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "SMS Co., Ltd.",
+  "shortName": "SMS CO LTD",
+  "sector": "Healthcare",
+  "industry": "Health Information Services",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 2521.0,
+  "regularMarketPrice": 2521.0,
+  "previousClose": 2538.0,
+  "trailingPE": null,
+  "forwardPE": 23.451162,
+  "priceToBook": 7.1506166,
+  "trailingEps": -182.64,
+  "forwardEps": 107.5,
+  "bookValue": 352.557,
+  "dividendRate": 30.5,
+  "dividendYield": 1.2,
+  "trailingAnnualDividendRate": 29.5,
+  "payoutRatio": 0.346,
+  "marketCap": 206960312320,
+  "sharesOutstanding": 82094528,
+  "fiftyTwoWeekHigh": 2811.0,
+  "fiftyTwoWeekLow": 1317.0,
+  "returnOnEquity": -0.41411,
+  "longBusinessSummary": "SMS Co., Ltd. provides information infrastructure for the nursing care, medical care, career, healthcare, and elderly care field business areas in Japan and internationally. The company provides career services, such as Web community for nurses/nursing students and Job information for nursing students; recruiting agent service(RAG) for nurses, midwives, radiological and medical technologists, clinical engineers, public health nurses, registered dietitians, care workers, PT/OT/ST, childcare workers, therapists, care managers, social workers, and disability care workers; workplace assessment tool for nurses; school for workers in the elderly care field; information service on qualification courses for elderly care; media platform; cross-occupational direct recruiting; scholarship information for high school students/nursing students; and web community for registered dietitians. It also offers elderly/disability care services, such as management support for elderly/disability care operators, information portal for the management of home-visit nursing care operators and elderly care operators, research and information on the aging society, and business support for disability care operators; and healthcare services offers remote specific and industrial health services, remote preventive solution for lifestyle-related diseases, RAG for persons with disabilities, information portal of industrial health service, stress checks specialized for medical care and elderly care industries, and solution for balancing work with family care. In addition, the company offers senior life services such as web community for people struggling with elderly care and care managers, referral service of renovation operators, housing for the elderly, home-delivered meals, funeral companies; RAG for construction and real estate industry; and medical information for healthcare professionals. SMS Co., Ltd. was incorporated in 2003 and is based in Tokyo, Japan."
+ },
+ "price_date": "2026-12-14",
+ "close": 2521.0,
+ "volume": 268200.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-08",
+   "close": 2658.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 2656.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 2625.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 2538.0
+  },
+  {
+   "date": "2026-12-14",
+   "close": 2521.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Operating Income": 6787000000.0,
+   "Pretax Income": -14433000000.0,
+   "Net Income": -14317000000.0
+  },
+  "2025-03-31": {
+   "Operating Income": 6336000000.0,
+   "Pretax Income": 8231000000.0,
+   "Net Income": 6054000000.0
+  },
+  "2024-03-31": {
+   "Operating Income": 8270000000.0,
+   "Pretax Income": 9742000000.0,
+   "Net Income": 7227000000.0
+  },
+  "2023-03-31": {
+   "Operating Income": 7280000000.0,
+   "Pretax Income": 8795000000.0,
+   "Net Income": 6406000000.0
+  },
+  "2022-03-31": {
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2010": 0.62,
+  "2011": 1.25,
+  "2012": 1.5,
+  "2013": 2.0,
+  "2014": 2.5,
+  "2015": 3.5,
+  "2016": 3.5,
+  "2017": 5.5,
+  "2018": 6.5,
+  "2019": 7.5,
+  "2020": 8.5,
+  "2021": 9.5,
+  "2022": 10.5,
+  "2023": 15.0,
+  "2024": 20.0,
+  "2025": 28.5,
+  "2026": 29.5
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 252100,
+  "dividend_yield_pct_from_rate": 1.21
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
