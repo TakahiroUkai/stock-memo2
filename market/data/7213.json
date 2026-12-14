@@ -1,0 +1,113 @@
+{
+ "code": "7213",
+ "ticker": "7213.T",
+ "fetched_at_jst": "2026-12-14T20:07:09+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "LECIP Holdings Corporation",
+  "shortName": "LECIP HLDG CORP",
+  "sector": "Technology",
+  "industry": "Electronic Components",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 599.0,
+  "regularMarketPrice": 599.0,
+  "previousClose": 593.0,
+  "trailingPE": 4.9038067,
+  "forwardPE": 10.239316,
+  "priceToBook": 0.8229164,
+  "trailingEps": 122.15,
+  "forwardEps": 58.5,
+  "bookValue": 727.899,
+  "dividendRate": 26.0,
+  "dividendYield": 4.38,
+  "trailingAnnualDividendRate": 24.0,
+  "payoutRatio": 0.1965,
+  "marketCap": 9177159680,
+  "sharesOutstanding": 15320801,
+  "fiftyTwoWeekHigh": 693.0,
+  "fiftyTwoWeekLow": 434.0,
+  "returnOnEquity": 0.18056999,
+  "longBusinessSummary": "LECIP Holdings Corporation, together with its subsidiaries, plans, designs, develops, manufactures, sells, and maintains transportation and industrial equipment in Japan, the United States, and internationally. The company offers fare boxes, liquid crystal displays, and LED destination indicators, as well as automated fare collection system, transit management system, and automotive lighting, including fluorescent lamps for trucks and passenger cars. It also provides chargers and power supply equipment, as well as power solutions, such as forklifts, automated guided vehicles, emergency uninterruptible power supplies, and others. In addition, the company offers product introduction support, maintenance, and maintenance services; mount and assemble printed circuit boards. It serves buses, railways, consumer, automobiles, and industrial equipment industries. The company was formerly known as LECIP Corporation and changed its name to LECIP Holdings Corporation in October 2010. LECIP Holdings Corporation was founded in 1948 and is headquartered in Motosu, Japan."
+ },
+ "price_date": "2026-12-14",
+ "close": 599.0,
+ "volume": 8500.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-08",
+   "close": 591.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 596.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 596.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 593.0
+  },
+  {
+   "date": "2026-12-14",
+   "close": 599.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Operating Income": 1268737000.0,
+   "Pretax Income": 1783738000.0,
+   "Net Income": 1177940000.0
+  },
+  "2025-03-31": {
+   "Operating Income": 3531894000.0,
+   "Pretax Income": 3399880000.0,
+   "Net Income": 2255463000.0
+  },
+  "2024-03-31": {
+   "Operating Income": 3164342000.0,
+   "Pretax Income": 3918116000.0,
+   "Net Income": 2416631000.0
+  },
+  "2023-03-31": {
+   "Operating Income": -310097000.0,
+   "Pretax Income": -212329000.0,
+   "Net Income": -249473000.0
+  },
+  "2022-03-31": {
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2008": 8.5,
+  "2010": 7.5,
+  "2011": 6.25,
+  "2012": 7.5,
+  "2013": 7.5,
+  "2014": 8.5,
+  "2015": 8.5,
+  "2016": 7.5,
+  "2017": 7.5,
+  "2018": 7.5,
+  "2019": 8.5,
+  "2020": 8.5,
+  "2021": 5.0,
+  "2022": 5.0,
+  "2023": 5.0,
+  "2024": 8.5,
+  "2025": 20.0,
+  "2026": 24.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 59900,
+  "dividend_yield_pct_from_rate": 4.34
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

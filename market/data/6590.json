@@ -1,0 +1,115 @@
+{
+ "code": "6590",
+ "ticker": "6590.T",
+ "fetched_at_jst": "2026-12-14T20:07:09+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Shibaura Mechatronics Corporation",
+  "shortName": "SHIBAURA MECHATRONICS CO",
+  "sector": "Technology",
+  "industry": "Semiconductor Equipment & Materials",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 2401.0,
+  "regularMarketPrice": 2401.0,
+  "previousClose": 2322.0,
+  "trailingPE": 15.5585785,
+  "forwardPE": 3.2262833,
+  "priceToBook": 2.8135872,
+  "trailingEps": 154.32,
+  "forwardEps": 744.2,
+  "bookValue": 853.359,
+  "dividendRate": 134.0,
+  "dividendYield": 5.77,
+  "trailingAnnualDividendRate": 60.0,
+  "payoutRatio": 0.38880002,
+  "marketCap": 157752213504,
+  "sharesOutstanding": 65702714,
+  "fiftyTwoWeekHigh": 6320.0,
+  "fiftyTwoWeekLow": 2035.0,
+  "returnOnEquity": 0.19295,
+  "longBusinessSummary": "Shibaura Mechatronics Corporation, together with its subsidiaries, manufactures and sells semiconductor manufacturing, flat panel displays manufacturing, vacuum, and health-related equipment in Japan, China, Taiwan, the United States, and internationally. It operates through four segments: Fine Mechatronics, Mechatronics Systems, Distribution Equipment Systems, and Real Estate Leasing. The company offers cleaning, etching, ashing, semiconductor inspection, and bonding equipment; slice etching, developing, stripping, and panel spin cleaning equipment, as well as IC/COF bonder for flat panel display; sputtering, deposition, and precision parts manufacturing equipment; automatic ticket vending machines; and inkjet tablet printing systems. It also engages in the leasing of office buildings and lands; maintenance, overhauls, machine management, and repair services; engineering service for transfer and setup; parts cleaning, surface treatment and evaluation, and analysis services. The company was formerly known as Shibaura Engineering Works Co., Ltd. and changed its name to Shibaura Mechatronics Corporation in October 1998. Shibaura Mechatronics Corporation was incorporated in 1939 and is headquartered in Yokohama, Japan."
+ },
+ "price_date": "2026-12-14",
+ "close": 2401.0,
+ "volume": 1451300.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-08",
+   "close": 2633.0
+  },
+  {
+   "date": "2026-12-09",
+   "close": 2553.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 2501.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 2322.0
+  },
+  {
+   "date": "2026-12-14",
+   "close": 2401.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Operating Income": 15262000000.0,
+   "Pretax Income": 14900000000.0,
+   "Net Income": 11173000000.0
+  },
+  "2025-03-31": {
+   "Operating Income": 14136000000.0,
+   "Pretax Income": 13977000000.0,
+   "Net Income": 10328000000.0
+  },
+  "2024-03-31": {
+   "Operating Income": 11688000000.0,
+   "Pretax Income": 11611000000.0,
+   "Net Income": 8793000000.0
+  },
+  "2023-03-31": {
+   "Operating Income": 10907000000.0,
+   "Pretax Income": 10514000000.0,
+   "Net Income": 9198000000.0
+  },
+  "2022-03-31": {
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2001": 2.0,
+  "2004": 5.33,
+  "2005": 5.0,
+  "2006": 4.67,
+  "2007": 5.0,
+  "2008": 2.67,
+  "2011": 1.33,
+  "2014": 1.33,
+  "2015": 2.0,
+  "2016": 2.67,
+  "2017": 2.67,
+  "2018": 5.33,
+  "2019": 9.33,
+  "2020": 7.33,
+  "2021": 7.33,
+  "2022": 15.33,
+  "2023": 37.33,
+  "2024": 40.0,
+  "2025": 55.6,
+  "2026": 60.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 240100,
+  "dividend_yield_pct_from_rate": 5.58
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
