@@ -1,19 +1,31 @@
 {
- "generated_at_jst": "2026-12-14T20:20:24+09:00",
+ "generated_at_jst": "2026-12-15T20:06:48+09:00",
  "items": [
   {
-   "code": "2175",
-   "ok": true,
-   "price_date": "2026-12-14",
-   "close": 2521.0,
-   "stale": false,
-   "errors": []
+   "code": "1413",
+   "ok": false,
+   "price_date": null,
+   "close": null,
+   "stale": true,
+   "errors": [
+    "株価の基準日が取れませんでした"
+   ]
   },
   {
-   "code": "6194",
+   "code": "1909",
+   "ok": false,
+   "price_date": null,
+   "close": null,
+   "stale": true,
+   "errors": [
+    "株価の基準日が取れませんでした"
+   ]
+  },
+  {
+   "code": "8715",
    "ok": true,
-   "price_date": "2026-12-14",
-   "close": 873.0,
+   "price_date": "2026-12-15",
+   "close": 974.0,
    "stale": false,
    "errors": []
   }
