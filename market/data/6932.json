@@ -1,0 +1,114 @@
+{
+ "code": "6932",
+ "ticker": "6932.T",
+ "fetched_at_jst": "2026-12-16T20:06:59+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "ENDO Lighting Corporation",
+  "shortName": "ENDO LIGHTING CORP",
+  "sector": "Consumer Cyclical",
+  "industry": "Furnishings, Fixtures & Appliances",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 2898.0,
+  "regularMarketPrice": 2898.0,
+  "previousClose": 2843.0,
+  "trailingPE": 11.166339,
+  "forwardPE": 9.958763,
+  "priceToBook": 0.82546085,
+  "trailingEps": 259.53,
+  "forwardEps": 291.0,
+  "bookValue": 3510.766,
+  "dividendRate": 96.0,
+  "dividendYield": 3.38,
+  "trailingAnnualDividendRate": 88.0,
+  "payoutRatio": 0.3409,
+  "marketCap": 42813358080,
+  "sharesOutstanding": 14773415,
+  "fiftyTwoWeekHigh": 3100.0,
+  "fiftyTwoWeekLow": 2113.0,
+  "returnOnEquity": 0.08719,
+  "longBusinessSummary": "ENDO Lighting Corporation plans, designs, manufactures, and sells light fixtures in Japan and internationally. The company offers downlights, spotlights, linear, and indirect lights. It also sells interior furnishings and supplies. It delivers its lighting products to department stores, offices, public facilities, and other properties, as well as various specialty stores. ENDO Lighting Corporation was founded in 1967 and is headquartered in Osaka, Japan."
+ },
+ "price_date": "2026-12-16",
+ "close": 2898.0,
+ "volume": 40200.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-10",
+   "close": 2815.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 2838.0
+  },
+  {
+   "date": "2026-12-14",
+   "close": 2854.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 2843.0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 2898.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Operating Income": 5742000000.0,
+   "Pretax Income": 5885000000.0,
+   "Net Income": 4342000000.0
+  },
+  "2025-03-31": {
+   "Operating Income": 4930000000.0,
+   "Pretax Income": 5412000000.0,
+   "Net Income": 4799000000.0
+  },
+  "2024-03-31": {
+   "Operating Income": 5204000000.0,
+   "Pretax Income": 5723000000.0,
+   "Net Income": 4649000000.0
+  },
+  "2023-03-31": {
+   "Operating Income": 3093000000.0,
+   "Pretax Income": 3294000000.0,
+   "Net Income": 2962000000.0
+  }
+ },
+ "dividends_by_year": {
+  "2000": 2.5,
+  "2001": 7.5,
+  "2002": 5.0,
+  "2003": 8.0,
+  "2004": 12.0,
+  "2007": 25.0,
+  "2008": 12.5,
+  "2010": 5.0,
+  "2011": 22.5,
+  "2012": 37.5,
+  "2013": 50.0,
+  "2014": 50.0,
+  "2015": 50.0,
+  "2016": 30.0,
+  "2017": 30.0,
+  "2018": 30.0,
+  "2019": 30.0,
+  "2020": 22.5,
+  "2021": 15.0,
+  "2022": 30.0,
+  "2023": 32.5,
+  "2024": 42.5,
+  "2025": 70.0,
+  "2026": 88.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 289800,
+  "dividend_yield_pct_from_rate": 3.31
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

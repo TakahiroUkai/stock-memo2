@@ -1,0 +1,97 @@
+{
+ "code": "4398",
+ "ticker": "4398.T",
+ "fetched_at_jst": "2026-12-16T20:06:59+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "BroadBand Security, Inc.",
+  "shortName": "BROADBAND SECURITY INC",
+  "sector": "Technology",
+  "industry": "Information Technology Services",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 3080.0,
+  "regularMarketPrice": 3080.0,
+  "previousClose": 2856.0,
+  "trailingPE": 34.283173,
+  "forwardPE": 24.232887,
+  "priceToBook": 5.6067386,
+  "trailingEps": 89.84,
+  "forwardEps": 127.1,
+  "bookValue": 549.339,
+  "dividendRate": 16.0,
+  "dividendYield": 0.56,
+  "trailingAnnualDividendRate": 0.0,
+  "payoutRatio": 0.1902,
+  "marketCap": 13613211648,
+  "sharesOutstanding": 4419874,
+  "fiftyTwoWeekHigh": 3325.0,
+  "fiftyTwoWeekLow": 1202.0,
+  "returnOnEquity": 0.17583999,
+  "longBusinessSummary": "BroadBand Security, Inc. provides security services in Japan. The company offers security consulting, auditing/evaluation, industry-specific consulting, cybersecurity support and risk assessment services; web application and API, and smartphone app vulnerability assessment, as well as IoT security diagnosis, penetration test, and clou security configuration diagnostics, source code diagnostic, attack surface survey, and SQAT with swift delivery; and vulnerability assessment and maintenance, such as daily automated vulnerability assessment, website content tampering detection, and daily automated vulnerability assessment. It also provides managed security services, managed security service for AWS, managed security service for SASE, WAF operation, G- MDR, SIEM operation/analysis, endpoint security endpoint detection and response, security-first aid service, secure mail, AAMS malware protection, AAMS attachment detachment service, security log analysis and utilization support, and cyber protection; and training courses for engineers, security engineer training course, CISSP CBK training, security training for business, vulnerability information, and information security training. In addition, the company offers digital forensics, emergency response, credit card data breach, forensic investigation, and cyber threat intelligence survey. BroadBand Security, Inc. was incorporated in 2000 and is headquartered in Shinjuku, Japan."
+ },
+ "price_date": "2026-12-16",
+ "close": 3080.0,
+ "volume": 133800.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-10",
+   "close": 2847.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 2620.0
+  },
+  {
+   "date": "2026-12-14",
+   "close": 2652.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 2856.0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 3080.0
+  }
+ ],
+ "annual": {
+  "2026-06-30": {
+   "Operating Income": 511650000.0,
+   "Pretax Income": 542236000.0,
+   "Net Income": 371059000.0
+  },
+  "2025-06-30": {
+   "Operating Income": 257906000.0,
+   "Pretax Income": 251244000.0,
+   "Net Income": 142725000.0
+  },
+  "2024-06-30": {
+   "Operating Income": 689207000.0,
+   "Pretax Income": 692011000.0,
+   "Net Income": 455530000.0
+  },
+  "2023-06-30": {
+   "Operating Income": 531911000.0,
+   "Pretax Income": 528294000.0,
+   "Net Income": 416498000.0
+  }
+ },
+ "dividends_by_year": {
+  "2020": 15.0,
+  "2021": 10.0,
+  "2022": 10.0,
+  "2023": 10.0,
+  "2024": 10.0,
+  "2025": 18.0,
+  "2026": 8.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 308000,
+  "dividend_yield_pct_from_rate": 0.52
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
