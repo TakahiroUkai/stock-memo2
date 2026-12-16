@@ -1,0 +1,114 @@
+{
+ "code": "2492",
+ "ticker": "2492.T",
+ "fetched_at_jst": "2026-12-16T20:08:29+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Infomart Corporation",
+  "shortName": "INFOMART CORPORATION",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 717.0,
+  "regularMarketPrice": 717.0,
+  "previousClose": 722.0,
+  "trailingPE": 75.315125,
+  "forwardPE": 92.27799,
+  "priceToBook": 6.3619666,
+  "trailingEps": 9.52,
+  "forwardEps": 7.77,
+  "bookValue": 112.701,
+  "dividendRate": 6.58,
+  "dividendYield": 0.91,
+  "trailingAnnualDividendRate": 6.5,
+  "payoutRatio": 0.683,
+  "marketCap": 191142248448,
+  "sharesOutstanding": 266586105,
+  "fiftyTwoWeekHigh": 845.0,
+  "fiftyTwoWeekLow": 346.0,
+  "returnOnEquity": 0.11481,
+  "longBusinessSummary": "Infomart Corporation operates a business-to-business (BtoB) electronic commerce platform in Japan. The company operates in BtoB-PF FOOD business and BtoB-PFES business segments. The company offers BtoB Platform Invoices that digitalize both invoice receipt and issuance.; BtoB Platform Ordering for digitize everything from order placement to invoicing; BtoB platform TRADE to manage quotation, ordering, receiving, delivery, inspection, and invoicing operations digitally; BtoB Platform Ordering Lite for managing Order information from faxes, telephone calls, emails, and on the cloud; BtoB Platform Contract, a secure electronic contract service; TANOMU, a wholesale ordering system; and BP Storage for digitizing everything from invoice receipt and issuance, expense reimbursement, document storage, and carbon dioxide emission measurement. It also provides BtoB Platform Negotiations for Matching sellers, food wholesalers, restaurants, and other businesses with buyers; V-Manage to digitally manage store operations and management task; AI-OCR (invox), an AI OCR processes and digitizes faxes, emails, and PDF purchase orders; BP Workflow to digitizing internal approval and application procedures; electronic bill early payment that convert pending invoices into cash; BtoB Platform Quotation which centralized and digitized receipt and quotation; BtoB platform industry channel, an industry information portal site that streamlines sales and planning operations; Menu Plus, digitize your restaurant's menu management; Kauri Kessai, streamline processes, such as credit checks for business partners, payment collection, and payment reconciliation; BtoB platform order placement; and BtoB eSmart, a commercial food ingredients, supplies, and materials site. Infomart Corporation was incorporated in 1998 and is headquartered in Minato, Japan."
+ },
+ "price_date": "2026-12-16",
+ "close": 717.0,
+ "volume": 711900.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-10",
+   "close": 769.0
+  },
+  {
+   "date": "2026-12-11",
+   "close": 695.0
+  },
+  {
+   "date": "2026-12-14",
+   "close": 704.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 722.0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 717.0
+  }
+ ],
+ "annual": {
+  "2025-12-31": {
+   "Operating Income": 2863785000.0,
+   "Pretax Income": 2836248000.0,
+   "Net Income": 1922566000.0
+  },
+  "2024-12-31": {
+   "Operating Income": 1200437000.0,
+   "Pretax Income": 932277000.0,
+   "Net Income": 655426000.0
+  },
+  "2023-12-31": {
+   "Operating Income": 830354000.0,
+   "Pretax Income": 407756000.0,
+   "Net Income": 298425000.0
+  },
+  "2022-12-31": {
+   "Operating Income": 526165000.0,
+   "Pretax Income": 397466000.0,
+   "Net Income": 286327000.0
+  },
+  "2021-12-31": {
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2006": 0.08,
+  "2007": 0.86,
+  "2010": 1.03,
+  "2011": 1.13,
+  "2012": 0.91,
+  "2013": 1.32,
+  "2014": 2.42,
+  "2015": 2.94,
+  "2016": 2.95,
+  "2017": 3.27,
+  "2018": 3.67,
+  "2019": 3.68,
+  "2020": 3.71,
+  "2021": 1.43,
+  "2022": 0.72,
+  "2023": 0.97,
+  "2024": 1.74,
+  "2025": 5.44,
+  "2026": 3.29
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 71700,
+  "dividend_yield_pct_from_rate": 0.92
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

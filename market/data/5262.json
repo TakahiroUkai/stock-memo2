@@ -1,7 +1,7 @@
 {
  "code": "5262",
  "ticker": "5262.T",
- "fetched_at_jst": "2026-12-12T20:06:46+09:00",
+ "fetched_at_jst": "2026-12-16T20:08:29+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,42 +11,30 @@
   "industry": "Building Materials",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 875.0,
-  "regularMarketPrice": 875.0,
-  "previousClose": 884.0,
-  "trailingPE": 11.186398,
-  "forwardPE": 10.367298,
-  "priceToBook": 0.81607753,
+  "currentPrice": 876.0,
+  "regularMarketPrice": 876.0,
+  "previousClose": 887.0,
+  "trailingPE": 11.199182,
+  "forwardPE": 10.379147,
+  "priceToBook": 0.8170102,
   "trailingEps": 78.22,
   "forwardEps": 84.4,
   "bookValue": 1072.202,
   "dividendRate": 26.0,
-  "dividendYield": 2.97,
-  "trailingAnnualDividendRate": 11.5,
+  "dividendYield": 2.93,
+  "trailingAnnualDividendRate": 24.5,
   "payoutRatio": 0.3133,
-  "marketCap": 44801843200,
+  "marketCap": 44853047296,
   "sharesOutstanding": 51202108,
   "fiftyTwoWeekHigh": 1945.0,
-  "fiftyTwoWeekLow": 873.0,
+  "fiftyTwoWeekLow": 861.0,
   "returnOnEquity": 0.07707,
   "longBusinessSummary": "Nippon Hume Corporation engages in the manufacture and sale of pipes and concrete piles in Japan. It offers pipeline products, such as hume tubes, composite steel-concrete pipes, JIP pipes, super large diameter propulsion tubes, box culverts, arch culverts, precast utility tunnels, prefabricated manholes and connection holes, wellman systems, antibacterial concrete products, and fiber-optic-compatible concrete products; concrete piles; RC segments; and PC and composite wells, and press casts and PRC hollow piers. The company also provides modular arch systems, precast guard fences, EMC wall railings, and quick wall railings; and valve boxes, infiltration box culverts, precast flood control basin, and eco concrete products. The company was incorporated in 1925 and is headquartered in Tokyo, Japan."
  },
- "price_date": "2026-12-11",
- "close": 875.0,
- "volume": 257200.0,
+ "price_date": "2026-12-16",
+ "close": 876.0,
+ "volume": 311400.0,
  "recent_closes": [
-  {
-   "date": "2026-12-07",
-   "close": 882.0
-  },
-  {
-   "date": "2026-12-08",
-   "close": 886.0
-  },
-  {
-   "date": "2026-12-09",
-   "close": 892.0
-  },
   {
    "date": "2026-12-10",
    "close": 884.0
@@ -54,6 +42,18 @@
   {
    "date": "2026-12-11",
    "close": 875.0
+  },
+  {
+   "date": "2026-12-14",
+   "close": 881.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 887.0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 876.0
   }
  ],
  "annual": {
@@ -101,7 +101,7 @@
   "2026": 26.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 87500,
+  "min_purchase_yen_100sh": 87600,
   "dividend_yield_pct_from_rate": 2.97
  },
  "business_days_old": 0,
