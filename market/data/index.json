@@ -1,14 +1,6 @@
 {
- "generated_at_jst": "2026-12-16T20:08:29+09:00",
+ "generated_at_jst": "2026-12-16T20:21:46+09:00",
  "items": [
-  {
-   "code": "2492",
-   "ok": true,
-   "price_date": "2026-12-16",
-   "close": 717.0,
-   "stale": false,
-   "errors": []
-  },
   {
    "code": "3031",
    "ok": true,
@@ -18,10 +10,10 @@
    "errors": []
   },
   {
-   "code": "5262",
+   "code": "8771",
    "ok": true,
    "price_date": "2026-12-16",
-   "close": 876.0,
+   "close": 1640.0,
    "stale": false,
    "errors": []
   }
