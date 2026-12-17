@@ -1,7 +1,7 @@
 {
  "code": "9037",
  "ticker": "9037.T",
- "fetched_at_jst": "2026-12-04T20:20:34+09:00",
+ "fetched_at_jst": "2026-12-17T20:06:55+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,78 +11,73 @@
   "industry": "Integrated Freight & Logistics",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 1634.0,
-  "regularMarketPrice": 1634.0,
+  "currentPrice": 1616.0,
+  "regularMarketPrice": 1616.0,
   "previousClose": 1637.0,
-  "trailingPE": 11.024153,
-  "forwardPE": 13.17317,
-  "priceToBook": 1.1905975,
+  "trailingPE": 10.902712,
+  "forwardPE": 13.028055,
+  "priceToBook": 1.1774821,
   "trailingEps": 148.22,
   "forwardEps": 124.04,
   "bookValue": 1372.42,
   "dividendRate": 46.0,
   "dividendYield": 2.81,
-  "trailingAnnualDividendRate": 23.0,
+  "trailingAnnualDividendRate": 46.0,
   "payoutRatio": 0.3103,
-  "marketCap": 120998068224,
+  "marketCap": 119665164288,
   "sharesOutstanding": 74050222,
   "fiftyTwoWeekHigh": 1965.0,
   "fiftyTwoWeekLow": 1562.0,
   "returnOnEquity": 0.10944,
   "longBusinessSummary": "Hamakyorex Co., Ltd. provides 3PL logistics and truck transportation services in Japan and internationally. The company operates through two segments: Logistics center business and Truck transportation business. It is involved in center operation and delivery and general freight transportation and special consolidated freight transportation. The company was incorporated in 1971 and is headquartered in Hamamatsu, Japan."
  },
- "price_date": "2026-12-04",
- "close": 1634.0,
- "volume": 149400.0,
+ "price_date": "2026-12-17",
+ "close": 1616.0,
+ "volume": 88800.0,
  "recent_closes": [
   {
-   "date": "2026-11-30",
-   "close": 1592.0
+   "date": "2026-12-11",
+   "close": 1624.0
   },
   {
-   "date": "2026-12-01",
-   "close": 1606.0
+   "date": "2026-12-14",
+   "close": 1651.0
   },
   {
-   "date": "2026-12-02",
-   "close": 1617.0
+   "date": "2026-12-15",
+   "close": 1659.0
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-16",
    "close": 1637.0
   },
   {
-   "date": "2026-12-04",
-   "close": 1634.0
+   "date": "2026-12-17",
+   "close": 1616.0
   }
  ],
  "annual": {
   "2026-03-31": {
-   "Total Revenue": 155500000000.0,
    "Operating Income": 14764000000.0,
    "Pretax Income": 17083000000.0,
    "Net Income": 10720000000.0
   },
   "2025-03-31": {
-   "Total Revenue": 146668000000.0,
    "Operating Income": 13216000000.0,
    "Pretax Income": 14374000000.0,
    "Net Income": 8931000000.0
   },
   "2024-03-31": {
-   "Total Revenue": 140572000000.0,
    "Operating Income": 12574000000.0,
    "Pretax Income": 13447000000.0,
    "Net Income": 8305000000.0
   },
   "2023-03-31": {
-   "Total Revenue": 131912000000.0,
    "Operating Income": 11553000000.0,
    "Pretax Income": 12238000000.0,
    "Net Income": 7400000000.0
   },
   "2022-03-31": {
-   "Total Revenue": null,
    "Operating Income": null,
    "Pretax Income": null,
    "Net Income": null
@@ -116,8 +111,8 @@
   "2026": 46.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 163400,
-  "dividend_yield_pct_from_rate": 2.82
+  "min_purchase_yen_100sh": 161600,
+  "dividend_yield_pct_from_rate": 2.85
  },
  "business_days_old": 0,
  "stale": false,
