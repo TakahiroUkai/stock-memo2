@@ -1,0 +1,112 @@
+{
+ "code": "2325",
+ "ticker": "2325.T",
+ "fetched_at_jst": "2026-12-17T20:19:19+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "NJS Co., Ltd.",
+  "shortName": "NJS CO. LTD",
+  "sector": "Industrials",
+  "industry": "Waste Management",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 4280.0,
+  "regularMarketPrice": 4280.0,
+  "previousClose": 4320.0,
+  "trailingPE": 11.7260275,
+  "forwardPE": 20.419847,
+  "priceToBook": 1.360626,
+  "trailingEps": 365.0,
+  "forwardEps": 209.6,
+  "bookValue": 3145.611,
+  "dividendRate": 110.0,
+  "dividendYield": 2.55,
+  "trailingAnnualDividendRate": 110.0,
+  "payoutRatio": 0.3014,
+  "marketCap": 40758919168,
+  "sharesOutstanding": 9523112,
+  "fiftyTwoWeekHigh": 5640.0,
+  "fiftyTwoWeekLow": 3810.0,
+  "returnOnEquity": 0.118389994,
+  "longBusinessSummary": "NJS Co., Ltd., together with its subsidiaries, primarily engages in water and environmental consulting, digital transformation, and customer services business in Japan and internationally. The company provides community and environmental solutions, including global environmental, water environment, urban development, and disaster prevention and mitigation solutions; infrastructure solutions comprising survey and planning of water supply and sewerage system, pipeline, treatment plant, infrastructure management, and management consulting; and survey and planning, infrastructure development, and operational capacity building support services. It also offers software, system construction and operation services, infrastructure management services, disaster prevention and mitigation, business operations, and AI utilization system; develops drones, robotics, sensors, and data analysis used for inspection; and customer service, such as information dissemination, customer relations, and communication services. The company was formerly known as Nippon Jogesuido Sekkei Co., Ltd. and changed its name to NJS Co., Ltd. in April 2015. The company was incorporated in 1951 and is headquartered in Tokyo, Japan."
+ },
+ "price_date": "2026-12-17",
+ "close": 4280.0,
+ "volume": 20600.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-11",
+   "close": 4130.0
+  },
+  {
+   "date": "2026-12-14",
+   "close": 4280.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 4205.0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 4320.0
+  },
+  {
+   "date": "2026-12-17",
+   "close": 4280.0
+  }
+ ],
+ "annual": {
+  "2025-12-31": {
+   "Operating Income": 3268223000.0,
+   "Pretax Income": 3224940000.0,
+   "Net Income": 2182473000.0
+  },
+  "2024-12-31": {
+   "Operating Income": 2993320000.0,
+   "Pretax Income": 3147543000.0,
+   "Net Income": 2115656000.0
+  },
+  "2023-12-31": {
+   "Operating Income": 1618653000.0,
+   "Pretax Income": 2867602000.0,
+   "Net Income": 1997227000.0
+  },
+  "2022-12-31": {
+   "Operating Income": 1934707000.0,
+   "Pretax Income": 2550592000.0,
+   "Net Income": 1726789000.0
+  }
+ },
+ "dividends_by_year": {
+  "2002": 15.0,
+  "2003": 25.0,
+  "2004": 15.12,
+  "2006": 7.0,
+  "2007": 40.0,
+  "2010": 40.0,
+  "2011": 44.0,
+  "2012": 44.0,
+  "2013": 40.0,
+  "2014": 40.0,
+  "2015": 44.0,
+  "2016": 44.0,
+  "2017": 40.0,
+  "2018": 45.0,
+  "2019": 50.0,
+  "2020": 50.0,
+  "2021": 65.0,
+  "2022": 75.0,
+  "2023": 85.0,
+  "2024": 95.0,
+  "2025": 105.0,
+  "2026": 55.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 428000,
+  "dividend_yield_pct_from_rate": 2.57
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

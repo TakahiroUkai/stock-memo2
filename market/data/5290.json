@@ -1,0 +1,103 @@
+{
+ "code": "5290",
+ "ticker": "5290.T",
+ "fetched_at_jst": "2026-12-17T20:19:19+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Vertex Corporation",
+  "shortName": "VERTEX CORPORATION",
+  "sector": "Basic Materials",
+  "industry": "Building Materials",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1113.0,
+  "regularMarketPrice": 1113.0,
+  "previousClose": 1114.0,
+  "trailingPE": 5.5159082,
+  "forwardPE": 6.204014,
+  "priceToBook": 1.246901,
+  "trailingEps": 201.78,
+  "forwardEps": 179.4,
+  "bookValue": 892.613,
+  "dividendRate": 40.0,
+  "dividendYield": 3.59,
+  "trailingAnnualDividendRate": 35.0,
+  "payoutRatio": 0.1735,
+  "marketCap": 54485803008,
+  "sharesOutstanding": 48954000,
+  "fiftyTwoWeekHigh": 2144.0,
+  "fiftyTwoWeekLow": 1105.0,
+  "returnOnEquity": 0.25592,
+  "longBusinessSummary": "Vertex Corporation manufactures and sells concrete secondary products in Japan. The company operates through the Concrete Business, Pile Business, Slope Disaster Prevention Project, and Others segments. Its Concrete Business segment engages in flood countermeasure and sewerage projects that offer disaster prevention and mitigation solutions, including water disaster countermeasures and seismic retrofitting of sewer facilities; road construction; railway business that offer hard concrete and special mortar; maintenance business; and housing and development business. This segment is also involved in the manufacture and sale of precast concrete products, such as manholes, concrete pipes, box culvert, and related products, as well as provision of installation work. The Pile Business segment engages in the manufacture and sale of centrifugal caprestressed concrete piles, as well as carrying out of pile driving work. Its Slope Disaster Prevention Project segment is involved in the manufacture and sale of disaster prevention products, such as rockfall and landslide protection fences, as well as sale and installation of related products. The Others segment engages in the manufacture and sale of ceramic and tunnel segment products, sale of hydraulic hoses, real estate rental, system development and sales, equipment rental and material sales, and RFID business. In addition, the company is involved in the concrete survey and testing business. Vertex Corporation was incorporated in 2018 and is headquartered in Chiyoda, Japan."
+ },
+ "price_date": "2026-12-17",
+ "close": 1113.0,
+ "volume": 23300.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-11",
+   "close": 1133.0
+  },
+  {
+   "date": "2026-12-14",
+   "close": 1143.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 1144.0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 1114.0
+  },
+  {
+   "date": "2026-12-17",
+   "close": 1113.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Operating Income": 7058094000.0,
+   "Pretax Income": 13079322000.0,
+   "Net Income": 10315114000.0
+  },
+  "2025-03-31": {
+   "Operating Income": 6285650000.0,
+   "Pretax Income": 6348518000.0,
+   "Net Income": 4826177000.0
+  },
+  "2024-03-31": {
+   "Operating Income": 5727100000.0,
+   "Pretax Income": 5875649000.0,
+   "Net Income": 3728693000.0
+  },
+  "2023-03-31": {
+   "Operating Income": 5560619000.0,
+   "Pretax Income": 5901998000.0,
+   "Net Income": 3742026000.0
+  },
+  "2022-03-31": {
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null
+  }
+ },
+ "dividends_by_year": {
+  "2019": 11.67,
+  "2020": 8.33,
+  "2021": 13.33,
+  "2022": 13.33,
+  "2023": 15.0,
+  "2024": 20.0,
+  "2025": 30.0,
+  "2026": 35.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 111300,
+  "dividend_yield_pct_from_rate": 3.59
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

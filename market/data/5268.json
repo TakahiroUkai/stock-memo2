@@ -1,0 +1,111 @@
+{
+ "code": "5268",
+ "ticker": "5268.T",
+ "fetched_at_jst": "2026-12-17T20:19:19+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Asahi Concrete Works Co., Ltd.",
+  "shortName": "ASAHI CONCRETE WORKS CO",
+  "sector": "Industrials",
+  "industry": "Building Products & Equipment",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 724.0,
+  "regularMarketPrice": 724.0,
+  "previousClose": 728.0,
+  "trailingPE": 12.8118925,
+  "forwardPE": null,
+  "priceToBook": 0.72329843,
+  "trailingEps": 56.51,
+  "forwardEps": null,
+  "bookValue": 1000.97,
+  "dividendRate": 14.0,
+  "dividendYield": 1.92,
+  "trailingAnnualDividendRate": 0.0,
+  "payoutRatio": 0.2484,
+  "marketCap": 9546915840,
+  "sharesOutstanding": 13186348,
+  "fiftyTwoWeekHigh": 1170.0,
+  "fiftyTwoWeekLow": 691.0,
+  "returnOnEquity": 0.05455,
+  "longBusinessSummary": "Asahi Concrete Works Co., Ltd. manufactures and sells concrete products in Japan. The company offers PC box, HTC Box, PRC box, large multi-section box, and PPCa box culvert, as well as box culvert for jacking construction; PC rainwater storage tank agua, new box-type agua, box culvert type rainwater storage tank, and PCa open regulating pond. It also provides emergency toilets; connecting halls, infiltration hall, and floating suppressing connect holes; waterways; fire prevention water tank; underground garage; railway and road related products; and hume pipes, PODs, underwater observation facilities, and amphibious vehicle access ramps. Asahi Concrete Works Co., Ltd. was incorporated in 1923 and is headquartered in Chuo, Japan."
+ },
+ "price_date": "2026-12-17",
+ "close": 724.0,
+ "volume": 2400.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-11",
+   "close": 730.0
+  },
+  {
+   "date": "2026-12-14",
+   "close": 739.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 741.0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 728.0
+  },
+  {
+   "date": "2026-12-17",
+   "close": 724.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Operating Income": 609926000.0,
+   "Pretax Income": 659525000.0,
+   "Net Income": 455217000.0
+  },
+  "2025-03-31": {
+   "Operating Income": 555479000.0,
+   "Pretax Income": 601714000.0,
+   "Net Income": 411747000.0
+  },
+  "2024-03-31": {
+   "Operating Income": 412458000.0,
+   "Pretax Income": 500067000.0,
+   "Net Income": 337608000.0
+  },
+  "2023-03-31": {
+   "Operating Income": 345610000.0,
+   "Pretax Income": 456048000.0,
+   "Net Income": 311581000.0
+  }
+ },
+ "dividends_by_year": {
+  "2001": 10.0,
+  "2002": 7.5,
+  "2003": 7.5,
+  "2004": 7.5,
+  "2008": 7.5,
+  "2011": 7.5,
+  "2012": 7.5,
+  "2013": 7.5,
+  "2014": 10.0,
+  "2015": 12.0,
+  "2016": 12.0,
+  "2017": 12.0,
+  "2018": 12.0,
+  "2019": 12.0,
+  "2020": 13.0,
+  "2021": 13.0,
+  "2022": 13.0,
+  "2023": 13.0,
+  "2024": 18.0,
+  "2025": 17.0,
+  "2026": 17.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 72400,
+  "dividend_yield_pct_from_rate": 1.93
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
