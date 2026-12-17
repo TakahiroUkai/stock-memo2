@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-16 18:15 JST",
+ "updated_at": "2026-12-17 10:26 JST",
  "range": {
-  "start": "2026-11-17",
-  "end": "2026-12-14"
+  "start": "2026-11-18",
+  "end": "2026-12-15"
  },
  "sites": [
   {
@@ -16,13 +16,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-17",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-18",
      "clicks": 0,
@@ -226,12 +219,12 @@
     }
    ],
    "index": {
-    "total": 76,
-    "checked": 14,
+    "total": 77,
+    "checked": 15,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 13
+     "URL が Google に認識されていません": 14
     },
     "not_indexed_sample": [
      {
@@ -269,13 +262,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-17",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-18",
      "clicks": 0,
@@ -479,12 +465,12 @@
     }
    ],
    "index": {
-    "total": 187,
-    "checked": 14,
+    "total": 190,
+    "checked": 15,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 13
+     "URL が Google に認識されていません": 14
     },
     "not_indexed_sample": [
      {
@@ -522,13 +508,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-17",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-18",
      "clicks": 0,
@@ -733,11 +712,11 @@
    ],
    "index": {
     "total": 52,
-    "checked": 14,
+    "checked": 15,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 13
+     "URL が Google に認識されていません": 14
     },
     "not_indexed_sample": [
      {
@@ -770,18 +749,11 @@
    "site_url": "https://takahiroukai.github.io/tsukue-time/",
    "last28": {
     "clicks": 1,
-    "impressions": 9,
-    "ctr": 0.1111,
-    "position": 12.7
+    "impressions": 6,
+    "ctr": 0.1667,
+    "position": 14.2
    },
    "daily": [
-    {
-     "date": "2026-11-17",
-     "clicks": 0,
-     "impressions": 3,
-     "ctr": 0,
-     "position": 9.7
-    },
     {
      "date": "2026-11-18",
      "clicks": 0,
@@ -976,9 +948,9 @@
     {
      "page": "https://takahiroukai.github.io/tsukue-time/",
      "clicks": 1,
-     "impressions": 9,
-     "ctr": 0.1111,
-     "position": 12.7
+     "impressions": 6,
+     "ctr": 0.1667,
+     "position": 14.2
     }
    ],
    "top_queries": [
@@ -1001,12 +973,12 @@
     }
    ],
    "index": {
-    "total": 213,
-    "checked": 14,
+    "total": 215,
+    "checked": 15,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 13
+     "URL が Google に認識されていません": 14
     },
     "not_indexed_sample": [
      {
