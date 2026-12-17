@@ -1,0 +1,89 @@
+{
+ "code": "290A",
+ "ticker": "290A.T",
+ "fetched_at_jst": "2026-12-17T20:17:02+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Synspective Inc.",
+  "shortName": "SYNSPECTIVE INC",
+  "sector": "Industrials",
+  "industry": "Aerospace & Defense",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 765.0,
+  "regularMarketPrice": 765.0,
+  "previousClose": 746.0,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": 2.8732285,
+  "trailingEps": -1.61,
+  "forwardEps": null,
+  "bookValue": 266.251,
+  "dividendRate": null,
+  "dividendYield": 0.0,
+  "trailingAnnualDividendRate": 0.0,
+  "payoutRatio": null,
+  "marketCap": 101695963136,
+  "sharesOutstanding": 132935900,
+  "fiftyTwoWeekHigh": 2140.0,
+  "fiftyTwoWeekLow": 696.0,
+  "returnOnEquity": -0.02585,
+  "longBusinessSummary": "Synspective Inc. designs, builds, and operates a fleet of synthetic aperture radar satellites (SAR) to detect and understand changes. It offers land displacement monitoring, flood damage assessment, disaster damage assessment, offshore wind and wave, and forest inventory management solutions. The company's product includes StriX satellite to observe and analyze the Earth's surface down to sub-meter resolutions. It also provides Synspective Data Platform that offers access to SAR data for searching, ordering, and downloading data to find solutions in social infrastructure management, disaster response, environmental monitoring, security, and intelligence fields. Synspective Inc. was founded in 2018 and is based in Chuo, Japan."
+ },
+ "price_date": "2026-12-17",
+ "close": 765.0,
+ "volume": 1212600.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-11",
+   "close": 749.0
+  },
+  {
+   "date": "2026-12-14",
+   "close": 760.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 745.0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 746.0
+  },
+  {
+   "date": "2026-12-17",
+   "close": 765.0
+  }
+ ],
+ "annual": {
+  "2025-12-31": {
+   "Operating Income": -4137639000.0,
+   "Pretax Income": -1064529000.0,
+   "Net Income": -371162000.0
+  },
+  "2024-12-31": {
+   "Operating Income": -3070206000.0,
+   "Pretax Income": -3586493000.0,
+   "Net Income": -3592954000.0
+  },
+  "2023-12-31": {
+   "Operating Income": -1795928000.0,
+   "Pretax Income": -1505008000.0,
+   "Net Income": -1520458000.0
+  },
+  "2022-12-31": {
+   "Operating Income": -4290931000.0,
+   "Pretax Income": -6268147000.0,
+   "Net Income": -6272235000.0
+  }
+ },
+ "dividends_by_year": {},
+ "derived": {
+  "min_purchase_yen_100sh": 76500,
+  "dividend_yield_pct_from_rate": null
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

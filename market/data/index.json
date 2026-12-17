@@ -1,5 +1,5 @@
 {
- "generated_at_jst": "2026-12-17T20:06:55+09:00",
+ "generated_at_jst": "2026-12-17T20:17:02+09:00",
  "items": [
   {
    "code": "5262",
@@ -10,7 +10,7 @@
    "errors": []
   },
   {
-   "code": "6489",
+   "code": "5289",
    "ok": false,
    "price_date": null,
    "close": null,
@@ -20,10 +20,10 @@
    ]
   },
   {
-   "code": "9037",
+   "code": "290A",
    "ok": true,
    "price_date": "2026-12-17",
-   "close": 1616.0,
+   "close": 765.0,
    "stale": false,
    "errors": []
   }
