@@ -16,6 +16,7 @@ DISC = ("本ページは個人の調査メモであり、特定の銘柄の売�
 KASEGI_URL = "https://takahiroukai.github.io/kasegi-torisetsu/methods/index-investing.html"
 KASEGI_CARD = ('<aside class="teaser2"><b>個別の銘柄を調べる前に</b><br>'
                f'積立で分散して持つ「インデックス投資」の考え方と、向き不向きは、<a href="{KASEGI_URL}" rel="noopener">稼ぎのトリセツのインデックス投資(積立)のページ</a>にまとめています。</aside>')
+FIRST_TERMS = ("PER", "PBR", "配当利回り", "最低購入代金")
 QUIZ_DISC = "クイズは投資用語を学ぶための教育目的のもので、特定の銘柄や売買を勧めるものではありません。"
 CSS_LEARN = """
 .bk{border-top:1px solid var(--ln);padding:12px 0}.bk:first-child{border-top:0}
@@ -135,14 +136,14 @@ GA_TAG = (NOGA + '<script async src="https://www.googletagmanager.com/gtag/js?id
           "gtag('js',new Date());gtag('config','G-MS9416YMMM');</script>")
 
 
-def page(title, body, depth=0, desc=""):
+def page(title, body, depth=0, desc="", head=""):
     pre = "../" * depth
     return ('<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>{esc(title)}</title><meta name="description" content="{esc(desc or TAGLINE)}">'
             f'<meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}">'
             f'<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc or TAGLINE)}">'
             f'<meta name="twitter:card" content="summary">{FONT_LINK}{GA_TAG}'
-            f'<link rel="stylesheet" href="{pre}style.css"></head><body><div class="wrap">'
+            f'<link rel="stylesheet" href="{pre}style.css">{head}</head><body><div class="wrap">'
             f'<header><h1><a href="{pre}index.html">{SITE}</a></h1><p class="tag">{TAGLINE}</p>'
             f'<nav class="links"><a href="{pre}index.html">新着一覧</a><a href="{pre}learn/index.html">先人から知る投資</a><a href="{pre}quiz/index.html">投資用語クイズ</a>'
             f'<a href="{pre}about.html">このサイトについて・免責</a></nav></header>{body}'
@@ -327,7 +328,28 @@ article h3[id]{scroll-margin-top:12px}
 """
 
 
-def post(p, picks=()):
+def article_ld(p, title, desc):
+    """検索エンジン向けの記事情報(構造化データ)。記事に書いてある内容だけを入れる。"""
+    org = {"@type": "Organization", "name": SITE, "url": BASE_URL}
+    data = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+            "datePublished": p["date"], "inLanguage": "ja", "mainEntityOfPage": f"{BASE_URL}posts/{p['id']}.html",
+            "author": org, "publisher": org}
+    return ('<script type="application/ld+json">'
+            + json.dumps(data, ensure_ascii=False).replace("<", "\\u003c") + '</script>')
+
+
+def terms_card(quizzes):
+    """記事の末尾に置く、数字の用語のクイズへの案内。"""
+    first = [q for q in quizzes if q["term"] in FIRST_TERMS]
+    if not first:
+        return ""
+    chips = "".join(f'<a class="chip" href="../quiz/{q["id"]}.html">{esc(q["term"])}</a>' for q in first)
+    return ('<aside class="fbox"><b>数字の用語でつまずいたら</b><br>'
+            '<span class="note">1問ずつの選択式クイズです。答えると解説が出ます。</span>'
+            f'<div>{chips}</div></aside>')
+
+
+def post(p, picks=(), quizzes=()):
     st = "".join(f"<div><dt>{k}</dt><dd>{esc(v)}</dd></div>" for k, v in
                  [("株価", f"{p['price']}({p['asOf']})"), ("最低購入代金", p["minBuy"]), ("PER", p["per"]), ("PBR", p["pbr"]), ("配当利回り", p["yield"])])
     secs = ""
@@ -358,8 +380,10 @@ def post(p, picks=()):
                   + '</nav>')
     body = (f'<article><div class="note">{p["date"]} ／ 証券コード {esc(p["code"])}</div><h2>{esc(p["name"])}</h2>'
             f'<div>{tag_chips(p, "../")}</div><p class="theme">{esc(p["theme"])}</p><dl class="stats">{st}</dl><p class="concl">{p["conclusion"]}</p><nav class="toc" aria-label="この記事の目次"><span class="note">この記事の目次</span><div>{"".join(toc)}<a class="chip" href="#src">参考にした資料</a></div></nav>{secs}'
-            f'{AD_SLOT}<h3 id="src">参考にした資料</h3><ul class="src">{src}</ul>{rel}{pn}{KASEGI_CARD}</article>')
-    return page(f"{p['name']}({p['code']})の事業内容・PER・PBR | {SITE}", body, 1, f"{p['name']}({p['code']})の事業内容・数字・気をつける点のメモ。{p['theme']}")
+            f'{AD_SLOT}<h3 id="src">参考にした資料</h3><ul class="src">{src}</ul>{terms_card(quizzes)}{rel}{pn}{KASEGI_CARD}</article>')
+    title = f"{p['name']}({p['code']})の事業内容・PER・PBR"
+    desc = f"{p['name']}({p['code']})の事業内容・数字・気をつける点のメモ。{p['theme']}"
+    return page(f"{title} | {SITE}", body, 1, desc, article_ld(p, title, desc))
 
 
 QUIZ_JS = """<script>(function(){
@@ -501,7 +525,7 @@ def main():
         for f in os.listdir(os.path.join(OUT, d)):
             os.remove(os.path.join(OUT, d, f))
     for p in picks:
-        open(os.path.join(OUT, "posts", p["id"] + ".html"), "w", encoding="utf8").write(post(p, picks))
+        open(os.path.join(OUT, "posts", p["id"] + ".html"), "w", encoding="utf8").write(post(p, picks, quizzes))
     rows = "".join(row(p) for p in picks)
     latest = "".join(row(p) for p in picks[:5])
     teaser = (f'<a class="teaser" href="quiz/index.html"><b>投資用語クイズ(全{len(quizzes)}問)</b><br>'
@@ -532,7 +556,7 @@ def main():
     open(os.path.join(OUT, "index.html"), "w", encoding="utf8").write(page(f"{SITE} | 日本株の事業内容・PER・PBRを、1社ずつまとめた個人メモ", idx, 0, "日本株の注目銘柄を1日1社ずつ、事業内容・PER・PBR・配当利回り・気をつける点でまとめた個人の調査メモ。スマホで3分ほどで読めます。10万円前後で買える銘柄の一覧、テーマ別の一覧つき。"))
     qrows = "".join(f'<a href="{q["id"]}.html"><span class="d">第{int(q["id"][1:])}問</span><span><b>{esc(q["term"])}</b></span>'
                     f'<span class="t">{esc(q["question"])}</span></a>' for q in quizzes)
-    first = [q for q in quizzes if q["term"] in ("PER", "PBR", "配当利回り", "最低購入代金")]
+    first = [q for q in quizzes if q["term"] in FIRST_TERMS]
     qfirst = ('<div class="fbox"><b>記事を読む前に、まずこの%d問</b><br><span class="note">記事の一覧に並ぶ数字(最低購入代金・PER・PBR・利回り)の用語です。</span><div>%s</div></div>'
               % (len(first), "".join(f'<a class="chip" href="{q["id"]}.html">{esc(q["term"])}</a>' for q in first))) if first else ""
     qbody = (f'<article><h2>投資用語クイズ</h2><p>投資指標の用語を、選択式のクイズで学べます。1問ごとに1ページで、回答すると初心者向けの解説が出ます。</p>{qfirst}'
