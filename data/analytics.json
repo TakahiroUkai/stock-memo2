@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 08:25 JST",
+ "updated_at": "2026-12-19 08:25 JST",
  "sites": [
   {
    "key": "stock",
@@ -172,9 +172,9 @@
    "name": "机タイム素材集",
    "path": "/tsukue-time/",
    "last30": {
-    "views": 31,
+    "views": 42,
     "users": 3,
-    "sessions": 5
+    "sessions": 6
    },
    "daily": [
     {
@@ -272,19 +272,25 @@
      "views": 0,
      "users": 0,
      "sessions": 1
+    },
+    {
+     "date": "2026-12-19",
+     "views": 11,
+     "users": 1,
+     "sessions": 1
     }
    ],
    "top_pages": [
     {
      "path": "/tsukue-time/",
      "title": "机タイム素材集|幼児向けの無料ぬりえ・なぞり書きプリント",
-     "views": 9,
+     "views": 11,
      "users": 3
     },
     {
      "path": "/tsukue-time/research/",
      "title": "子育て研究 | 机タイム素材集",
-     "views": 3,
+     "views": 7,
      "users": 1
     },
     {
@@ -374,6 +380,36 @@
     {
      "path": "/tsukue-time/research/2026-11-08-caregiver-talk.html",
      "title": "おうちの人の話しかけと、子どものことばの発達は、どれくらい関係している? | 机タイム素材集",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/tsukue-time/research/2026-12-07-praise-effort.html",
+     "title": "1〜3歳のころの「がんばったね」は、5年後の挑戦する気持ちと関係している? 53組の家庭を追った研究 | 机タイム素材集",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/tsukue-time/research/2026-12-10-fewer-toys.html",
+     "title": "おもちゃを4つだけ出すと、16個出すときより、遊びは長く続く? 18〜30か月の36人の実験 | 机タイム素材集",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/tsukue-time/research/2026-12-15-number-talk-at-home.html",
+     "title": "目の前の物を「4つあるね」と数える声かけは、数の理解と関係がある? 44組の親子の研究 | 机タイム素材集",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/tsukue-time/research/2026-12-17-video-chat-words.html",
+     "title": "ビデオ通話なら、幼児は新しいことばを覚えられる? 録画映像とくらべた36人の実験 | 机タイム素材集",
+     "views": 1,
+     "users": 1
+    },
+    {
+     "path": "/tsukue-time/research/2026-12-18-puzzle-play-spatial.html",
+     "title": "パズルで遊ぶ子は、あとで形を頭の中で動かすのが得意? 53組の家庭を追った研究 | 机タイム素材集",
      "views": 1,
      "users": 1
     },

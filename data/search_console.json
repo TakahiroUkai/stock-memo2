@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-18 08:31 JST",
+ "updated_at": "2026-12-19 08:31 JST",
  "range": {
-  "start": "2026-11-19",
-  "end": "2026-12-16"
+  "start": "2026-11-20",
+  "end": "2026-12-17"
  },
  "sites": [
   {
@@ -16,13 +16,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-19",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-20",
      "clicks": 0,
@@ -204,6 +197,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-16",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -219,12 +219,12 @@
     }
    ],
    "index": {
-    "total": 78,
-    "checked": 15,
+    "total": 79,
+    "checked": 14,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 14
+     "URL が Google に認識されていません": 13
     },
     "not_indexed_sample": [
      {
@@ -263,13 +263,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-19",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
-    {
      "date": "2026-11-20",
      "clicks": 0,
      "impressions": 0,
@@ -450,6 +443,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-16",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -457,7 +457,7 @@
    "sitemaps": [
     {
      "path": "https://takahiroukai.github.io/anna-konna-claude/sitemap.xml",
-     "lastSubmitted": "2026-11-06T21:04:08.719Z",
+     "lastSubmitted": "2026-12-18T08:41:08.697Z",
      "lastDownloaded": null,
      "errors": 0,
      "warnings": 0,
@@ -465,7 +465,7 @@
     }
    ],
    "index": {
-    "total": 190,
+    "total": 193,
     "checked": 15,
     "indexed": 1,
     "states": {
@@ -509,13 +509,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-19",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
-    {
      "date": "2026-11-20",
      "clicks": 0,
      "impressions": 0,
@@ -696,6 +689,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-16",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -712,11 +712,11 @@
    ],
    "index": {
     "total": 52,
-    "checked": 15,
+    "checked": 14,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 14
+     "URL が Google に認識されていません": 13
     },
     "not_indexed_sample": [
      {
@@ -749,18 +749,11 @@
    "site_url": "https://takahiroukai.github.io/tsukue-time/",
    "last28": {
     "clicks": 1,
-    "impressions": 5,
-    "ctr": 0.2,
-    "position": 14.6
+    "impressions": 6,
+    "ctr": 0.1667,
+    "position": 13.5
    },
    "daily": [
-    {
-     "date": "2026-11-19",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-20",
      "clicks": 0,
@@ -942,15 +935,22 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-16",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 8
     }
    ],
    "top_pages": [
     {
      "page": "https://takahiroukai.github.io/tsukue-time/",
      "clicks": 1,
-     "impressions": 5,
-     "ctr": 0.2,
-     "position": 14.6
+     "impressions": 6,
+     "ctr": 0.1667,
+     "position": 13.5
     }
    ],
    "top_queries": [
@@ -973,12 +973,12 @@
     }
    ],
    "index": {
-    "total": 217,
-    "checked": 15,
+    "total": 219,
+    "checked": 14,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 14
+     "URL が Google に認識されていません": 13
     },
     "not_indexed_sample": [
      {
