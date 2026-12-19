@@ -1,0 +1,113 @@
+{
+ "code": "2471",
+ "ticker": "2471.T",
+ "fetched_at_jst": "2026-12-19T20:06:49+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "S-Pool, Inc.",
+  "shortName": "S-POOL INC",
+  "sector": "Industrials",
+  "industry": "Specialty Business Services",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 209.0,
+  "regularMarketPrice": 209.0,
+  "previousClose": 204.0,
+  "trailingPE": 13.269841,
+  "forwardPE": 8.506309,
+  "priceToBook": 1.6354702,
+  "trailingEps": 15.75,
+  "forwardEps": 24.57,
+  "bookValue": 127.792,
+  "dividendRate": 10.0,
+  "dividendYield": 4.78,
+  "trailingAnnualDividendRate": 10.0,
+  "payoutRatio": 0.6347,
+  "marketCap": 16323662848,
+  "sharesOutstanding": 78103645,
+  "fiftyTwoWeekHigh": 306.0,
+  "fiftyTwoWeekLow": 197.0,
+  "returnOnEquity": 0.12722999,
+  "longBusinessSummary": "S-Pool, Inc. provides business and human resources solutions in Japan. The company offers part-time and temporary employment recruitment; face-to-face member acquisition; and consulting services for calculating greenhouse gas emissions, disclosing environmental information, and carbon offset intermediation. It also provides temporary staffing; office support staffing for call centers; in-store sales support staffing for smartphones and home appliances; human resources services for the hotel industry; and field consulting services. In addition, the company offers special needs employment services, human resource outsourcing services, professional human resources utilization services, sales promotion support services, cybersecurity services, environmental management support services, decarbonization support services for local authorities, logistics outsourcing services, employment support services, wide-area administrative BPO services, business succession support services, cross-border e-commerce and marketing support services, and sales support services for municipal governments. Further, it leases farms suitable for employment for people with disabilities; and operates shared warehouses. S-Pool, Inc. was incorporated in 1999 and is headquartered in Chiyoda, Japan."
+ },
+ "price_date": "2026-12-18",
+ "close": 209.0,
+ "volume": 402800.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-14",
+   "close": 203.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 203.0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 202.0
+  },
+  {
+   "date": "2026-12-17",
+   "close": 204.0
+  },
+  {
+   "date": "2026-12-18",
+   "close": 209.0
+  }
+ ],
+ "annual": {
+  "2025-11-30": {
+   "Total Revenue": 26029000000.0,
+   "Operating Income": 2419000000.0,
+   "Pretax Income": 2123000000.0,
+   "Net Income": 1444000000.0,
+   "Basic EPS": 18.44
+  },
+  "2024-11-30": {
+   "Total Revenue": 25554000000.0,
+   "Operating Income": 2783000000.0,
+   "Pretax Income": 2569000000.0,
+   "Net Income": 2099000000.0,
+   "Basic EPS": 26.58
+  },
+  "2023-11-30": {
+   "Total Revenue": 25784000000.0,
+   "Operating Income": 2777000000.0,
+   "Pretax Income": 2649000000.0,
+   "Net Income": 1730000000.0,
+   "Basic EPS": 21.9
+  },
+  "2022-11-30": {
+   "Total Revenue": 1843000000.0,
+   "Operating Income": -87000000.0,
+   "Pretax Income": 392000000.0,
+   "Net Income": 378000000.0,
+   "Basic EPS": 4.79
+  }
+ },
+ "dividends_by_year": {
+  "2006": 0.12,
+  "2007": 0.44,
+  "2014": 0.4,
+  "2015": 0.4,
+  "2016": 0.4,
+  "2017": 0.72,
+  "2018": 1.0,
+  "2019": 2.0,
+  "2020": 3.3,
+  "2021": 6.0,
+  "2022": 8.0,
+  "2023": 10.0,
+  "2024": 10.0,
+  "2025": 10.0,
+  "2026": 10.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 20900,
+  "dividend_yield_pct_from_rate": 4.78
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

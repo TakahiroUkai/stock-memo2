@@ -1,0 +1,113 @@
+{
+ "code": "7320",
+ "ticker": "7320.T",
+ "fetched_at_jst": "2026-12-19T20:06:49+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Solvvy Inc.",
+  "shortName": "SOLVVY INC",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1548.0,
+  "regularMarketPrice": 1548.0,
+  "previousClose": 1535.0,
+  "trailingPE": 9.724229,
+  "forwardPE": 5.950413,
+  "priceToBook": 3.1285684,
+  "trailingEps": 159.19,
+  "forwardEps": 260.15,
+  "bookValue": 494.795,
+  "dividendRate": 30.0,
+  "dividendYield": 1.94,
+  "trailingAnnualDividendRate": 20.0,
+  "payoutRatio": 0.12560001,
+  "marketCap": 17729513472,
+  "sharesOutstanding": 11453174,
+  "fiftyTwoWeekHigh": 1886.0,
+  "fiftyTwoWeekLow": 1171.0,
+  "returnOnEquity": 0.35865003,
+  "longBusinessSummary": "Solvvy Inc. provides warranty services and software as a service (SaaS) products. The company offers warranty, inspection, and maintenance services, comprising home appliance warranty, long-term building guarantee, earthquake guarantee, ground compensation, warranty for used homes, maintenance fund accumulation service, home manager and bot, repair, and contact center services; system development consulting services; and SaaS products, such as home manager, home BOT, Genba assist, KROX, my class, and other products. It also develops products and services in the renewable energy and education ICT fields. In addition, it offers factoring services and escrow services. The company was formerly known as Japan Living Warranty Inc and changed its name to Solvvy Inc. in November 2024. The company was incorporated in 2009 and is headquartered in Tokyo, Japan."
+ },
+ "price_date": "2026-12-18",
+ "close": 1548.0,
+ "volume": 29400.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-14",
+   "close": 1505.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 1524.0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 1492.0
+  },
+  {
+   "date": "2026-12-17",
+   "close": 1535.0
+  },
+  {
+   "date": "2026-12-18",
+   "close": 1548.0
+  }
+ ],
+ "annual": {
+  "2026-06-30": {
+   "Total Revenue": 7679206000.0,
+   "Operating Income": 1860407000.0,
+   "Pretax Income": 2475929000.0,
+   "Net Income": 1743708000.0,
+   "Basic EPS": 153.7
+  },
+  "2025-06-30": {
+   "Total Revenue": 6705733000.0,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null,
+   "Basic EPS": -56.95
+  },
+  "2024-06-30": {
+   "Total Revenue": 5359054000.0,
+   "Operating Income": 1240315000.0,
+   "Pretax Income": 1305227000.0,
+   "Net Income": 973305000.0,
+   "Basic EPS": 96.93
+  },
+  "2023-06-30": {
+   "Total Revenue": 3919991000.0,
+   "Operating Income": 741606000.0,
+   "Pretax Income": 1021299000.0,
+   "Net Income": 751284000.0,
+   "Basic EPS": 74.875
+  },
+  "2022-06-30": {
+   "Total Revenue": null,
+   "Operating Income": 650292000.0,
+   "Pretax Income": 756321000.0,
+   "Net Income": 546443000.0,
+   "Basic EPS": null
+  }
+ },
+ "dividends_by_year": {
+  "2019": 2.5,
+  "2020": 2.5,
+  "2021": 2.5,
+  "2022": 5.0,
+  "2023": 5.0,
+  "2024": 7.5,
+  "2025": 24.0,
+  "2026": 10.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 154800,
+  "dividend_yield_pct_from_rate": 1.94
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
