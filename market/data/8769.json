@@ -1,7 +1,7 @@
 {
  "code": "8769",
  "ticker": "8769.T",
- "fetched_at_jst": "2026-12-14T20:07:09+09:00",
+ "fetched_at_jst": "2026-12-19T20:11:22+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,76 +11,86 @@
   "industry": "Medical Care Facilities",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 657.0,
-  "regularMarketPrice": 657.0,
-  "previousClose": 622.0,
-  "trailingPE": 14.554719,
-  "forwardPE": 21.9,
-  "priceToBook": 2.340552,
+  "currentPrice": 640.0,
+  "regularMarketPrice": 640.0,
+  "previousClose": 635.0,
+  "trailingPE": 14.178113,
+  "forwardPE": 21.333334,
+  "priceToBook": 2.27999,
   "trailingEps": 45.14,
   "forwardEps": 30.0,
   "bookValue": 280.703,
   "dividendRate": 19.0,
-  "dividendYield": 3.05,
+  "dividendYield": 2.97,
   "trailingAnnualDividendRate": 17.0,
   "payoutRatio": 0.3766,
-  "marketCap": 10328845312,
+  "marketCap": 10061584384,
   "sharesOutstanding": 15721226,
   "fiftyTwoWeekHigh": 693.0,
   "fiftyTwoWeekLow": 450.0,
   "returnOnEquity": 0.16665001,
   "longBusinessSummary": "Advantage Risk Management Co., Ltd. provides mental health management and disability support services in Japan. The company offers mental health management services, a support program that enhance mental health through stress checks, pulse surveys, training programs, and counselling.; health management support services related to health checkups; disability support services that develops group life-term disability insurance compensation; and operational support services. It also provides recruitment support services through aptitude tests; education support services through training programs; work-life balance support services that manages support for employees on leave due to maternity leave, childcare leave, personal injury, and illness; and industrial health systems. In addition, the company offers risk financing services, which consists of various insurance policies. The company was incorporated in 1999 and is headquartered in Tokyo, Japan."
  },
- "price_date": "2026-12-14",
- "close": 657.0,
- "volume": 176600.0,
+ "price_date": "2026-12-18",
+ "close": 640.0,
+ "volume": 37200.0,
  "recent_closes": [
-  {
-   "date": "2026-12-08",
-   "close": 544.0
-  },
-  {
-   "date": "2026-12-09",
-   "close": 564.0
-  },
-  {
-   "date": "2026-12-10",
-   "close": 605.0
-  },
-  {
-   "date": "2026-12-11",
-   "close": 622.0
-  },
   {
    "date": "2026-12-14",
    "close": 657.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 641.0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 615.0
+  },
+  {
+   "date": "2026-12-17",
+   "close": 635.0
+  },
+  {
+   "date": "2026-12-18",
+   "close": 640.0
   }
  ],
  "annual": {
   "2026-03-31": {
+   "Total Revenue": 9923752000.0,
    "Operating Income": 997525000.0,
    "Pretax Income": 1008664000.0,
-   "Net Income": 686554000.0
+   "Net Income": 686554000.0,
+   "Basic EPS": 43.73
   },
   "2025-03-31": {
+   "Total Revenue": 8554077000.0,
    "Operating Income": 1022823000.0,
    "Pretax Income": 789176000.0,
-   "Net Income": 744364000.0
+   "Net Income": 744364000.0,
+   "Basic EPS": 46.13
   },
   "2024-03-31": {
+   "Total Revenue": 6998601000.0,
    "Operating Income": 725833000.0,
    "Pretax Income": 739641000.0,
-   "Net Income": 505578000.0
+   "Net Income": 505578000.0,
+   "Basic EPS": 30.3
   },
   "2023-03-31": {
+   "Total Revenue": 6405706000.0,
    "Operating Income": 553227000.0,
    "Pretax Income": 547153000.0,
-   "Net Income": 377605000.0
+   "Net Income": 377605000.0,
+   "Basic EPS": 22.64
   },
   "2022-03-31": {
+   "Total Revenue": null,
    "Operating Income": null,
    "Pretax Income": null,
-   "Net Income": null
+   "Net Income": null,
+   "Basic EPS": null
   }
  },
  "dividends_by_year": {
@@ -102,8 +112,8 @@
   "2026": 17.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 65700,
-  "dividend_yield_pct_from_rate": 2.89
+  "min_purchase_yen_100sh": 64000,
+  "dividend_yield_pct_from_rate": 2.97
  },
  "business_days_old": 0,
  "stale": false,
