@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-20 07:57 JST",
+ "updated_at": "2026-12-21 08:15 JST",
  "range": {
-  "start": "2026-11-21",
-  "end": "2026-12-18"
+  "start": "2026-11-22",
+  "end": "2026-12-19"
  },
  "sites": [
   {
@@ -16,13 +16,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-21",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-22",
      "clicks": 0,
@@ -200,6 +193,13 @@
     },
     {
      "date": "2026-12-17",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-18",
      "clicks": 0,
      "impressions": 0,
      "ctr": 0,
@@ -219,12 +219,12 @@
     }
    ],
    "index": {
-    "total": 80,
-    "checked": 14,
+    "total": 81,
+    "checked": 4,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 13
+     "URL が Google に認識されていません": 3
     },
     "not_indexed_sample": [
      {
@@ -238,17 +238,9 @@
      {
       "url": "https://takahiroukai.github.io/stock-memo2/posts/20261026.html",
       "state": "URL が Google に認識されていません"
-     },
-     {
-      "url": "https://takahiroukai.github.io/stock-memo2/posts/20261027-2.html",
-      "state": "URL が Google に認識されていません"
-     },
-     {
-      "url": "https://takahiroukai.github.io/stock-memo2/posts/20261027.html",
-      "state": "URL が Google に認識されていません"
      }
     ],
-    "stopped": "時間切れ(90秒)"
+    "stopped": "HttpError: <HttpError 500 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?alt=json returned \"Internal error encountered.\". Details: \"In"
    }
   },
   {
@@ -262,13 +254,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-21",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-22",
      "clicks": 0,
@@ -446,6 +431,13 @@
     },
     {
      "date": "2026-12-17",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-18",
      "clicks": 0,
      "impressions": 0,
      "ctr": 0,
@@ -466,11 +458,11 @@
    ],
    "index": {
     "total": 196,
-    "checked": 15,
+    "checked": 14,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 14
+     "URL が Google に認識されていません": 13
     },
     "not_indexed_sample": [
      {
@@ -509,13 +501,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-21",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
-    {
      "date": "2026-11-22",
      "clicks": 0,
      "impressions": 0,
@@ -696,6 +681,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-18",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -712,11 +704,11 @@
    ],
    "index": {
     "total": 52,
-    "checked": 15,
+    "checked": 14,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 14
+     "URL が Google に認識されていません": 13
     },
     "not_indexed_sample": [
      {
@@ -754,13 +746,6 @@
     "position": 14.4
    },
    "daily": [
-    {
-     "date": "2026-11-21",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-22",
      "clicks": 0,
@@ -942,6 +927,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-18",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [
@@ -973,12 +965,12 @@
     }
    ],
    "index": {
-    "total": 220,
-    "checked": 14,
+    "total": 222,
+    "checked": 15,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 13
+     "URL が Google に認識されていません": 14
     },
     "not_indexed_sample": [
      {
