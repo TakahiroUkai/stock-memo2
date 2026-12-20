@@ -1,0 +1,108 @@
+{
+ "code": "9229",
+ "ticker": "9229.T",
+ "fetched_at_jst": "2026-12-20T20:06:47+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Sunwels Co.,Ltd.",
+  "shortName": "SUNWELS CO LTD",
+  "sector": "Healthcare",
+  "industry": "Medical Care Facilities",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 113.0,
+  "regularMarketPrice": 113.0,
+  "previousClose": 113.0,
+  "trailingPE": null,
+  "forwardPE": 0.86822903,
+  "priceToBook": 0.6356886,
+  "trailingEps": -41.63,
+  "forwardEps": 130.15,
+  "bookValue": 177.76,
+  "dividendRate": null,
+  "dividendYield": 0.0,
+  "trailingAnnualDividendRate": 0.0,
+  "payoutRatio": 0.3459,
+  "marketCap": 3666025984,
+  "sharesOutstanding": 32442708,
+  "fiftyTwoWeekHigh": 442.0,
+  "fiftyTwoWeekLow": 100.0,
+  "returnOnEquity": -0.20976,
+  "longBusinessSummary": "Sunwels Co.,Ltd. operates nursing care business centered on PD house in Japan. The company engages in the operation of medically specialized housing, dementia-friendly group homes, day care services, home care support, welfare equipment, and pressure training business. Sunwels Co.,Ltd. was incorporated in 2006 and is headquartered in Minato, Japan."
+ },
+ "price_date": "2026-12-18",
+ "close": 113.0,
+ "volume": 209700.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-14",
+   "close": 114.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 113.0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 113.0
+  },
+  {
+   "date": "2026-12-17",
+   "close": 113.0
+  },
+  {
+   "date": "2026-12-18",
+   "close": 113.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 28136000000.0,
+   "Operating Income": -1224000000.0,
+   "Pretax Income": -1175000000.0,
+   "Net Income": -1656000000.0,
+   "Basic EPS": -51.07
+  },
+  "2025-03-31": {
+   "Total Revenue": 26496000000.0,
+   "Operating Income": 1114000000.0,
+   "Pretax Income": -316000000.0,
+   "Net Income": -925000000.0,
+   "Basic EPS": -29.12
+  },
+  "2024-03-31": {
+   "Total Revenue": 20107000000.0,
+   "Operating Income": 2273000000.0,
+   "Pretax Income": 1703000000.0,
+   "Net Income": 802000000.0,
+   "Basic EPS": 26.61
+  },
+  "2023-03-31": {
+   "Total Revenue": 13716000000.0,
+   "Operating Income": 1434000000.0,
+   "Pretax Income": 1134000000.0,
+   "Net Income": 784000000.0,
+   "Basic EPS": 27.85
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null,
+   "Basic EPS": null
+  }
+ },
+ "dividends_by_year": {
+  "2022": 4.33,
+  "2023": 19.0,
+  "2024": 8.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 11300,
+  "dividend_yield_pct_from_rate": null
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

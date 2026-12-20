@@ -1,0 +1,101 @@
+{
+ "code": "4880",
+ "ticker": "4880.T",
+ "fetched_at_jst": "2026-12-20T20:06:47+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "CellSource Co., Ltd.",
+  "shortName": "CELLSOURCE CO LTD",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 220.0,
+  "regularMarketPrice": 220.0,
+  "previousClose": 224.0,
+  "trailingPE": null,
+  "forwardPE": 12.188366,
+  "priceToBook": 0.7287012,
+  "trailingEps": -6.6,
+  "forwardEps": 18.05,
+  "bookValue": 301.907,
+  "dividendRate": 5.0,
+  "dividendYield": 0.0,
+  "trailingAnnualDividendRate": 5.0,
+  "payoutRatio": 1.006,
+  "marketCap": 4367176192,
+  "sharesOutstanding": 19850799,
+  "fiftyTwoWeekHigh": 442.0,
+  "fiftyTwoWeekLow": 213.0,
+  "returnOnEquity": null,
+  "longBusinessSummary": "CellSource Co., Ltd. engages in the regenerative medicine-related businesses in Japan. The company provides processing services to extract adipose-derived stem cells from patients' adipose tissues, and to prepare platelet-rich plasma from patients' blood; and offers support services for medical facilities providing regenerative medicine therapy. It is also involved in the sale of human stem cell-derived cosmetic ingredients; and Signalift series of anti-aging products, including a serum. The company was incorporated in 2015 and is headquartered in Shibuya, Japan."
+ },
+ "price_date": "2026-12-18",
+ "close": 220.0,
+ "volume": 245600.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-14",
+   "close": 259.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 265.0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 225.0
+  },
+  {
+   "date": "2026-12-17",
+   "close": 224.0
+  },
+  {
+   "date": "2026-12-18",
+   "close": 220.0
+  }
+ ],
+ "annual": {
+  "2025-10-31": {
+   "Total Revenue": 3711455000.0,
+   "Operating Income": 166708000.0,
+   "Pretax Income": 109846000.0,
+   "Net Income": 10659000.0,
+   "Basic EPS": 0.54
+  },
+  "2024-10-31": {
+   "Total Revenue": 4355063000.0,
+   "Operating Income": 129162000.0,
+   "Pretax Income": 294941000.0,
+   "Net Income": 237940000.0,
+   "Basic EPS": 12.02
+  },
+  "2023-10-31": {
+   "Total Revenue": 4510544000.0,
+   "Operating Income": 1221503000.0,
+   "Pretax Income": 1239682000.0,
+   "Net Income": 923142000.0,
+   "Basic EPS": 48.88
+  },
+  "2022-10-31": {
+   "Total Revenue": 4273829000.0,
+   "Operating Income": 1571057000.0,
+   "Pretax Income": 1583639000.0,
+   "Net Income": 1017842000.0,
+   "Basic EPS": 54.54
+  }
+ },
+ "dividends_by_year": {
+  "2023": 20.0,
+  "2024": 5.0,
+  "2025": 5.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 22000,
+  "dividend_yield_pct_from_rate": 2.27
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
