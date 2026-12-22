@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-21 08:15 JST",
+ "updated_at": "2026-12-22 11:05 JST",
  "range": {
-  "start": "2026-11-22",
-  "end": "2026-12-19"
+  "start": "2026-11-23",
+  "end": "2026-12-20"
  },
  "sites": [
   {
@@ -16,13 +16,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-22",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-23",
      "clicks": 0,
@@ -200,6 +193,20 @@
     },
     {
      "date": "2026-12-18",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-19",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-20",
      "clicks": 0,
      "impressions": 0,
      "ctr": 0,
@@ -219,12 +226,12 @@
     }
    ],
    "index": {
-    "total": 81,
-    "checked": 4,
+    "total": 82,
+    "checked": 14,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 3
+     "URL が Google に認識されていません": 13
     },
     "not_indexed_sample": [
      {
@@ -238,9 +245,17 @@
      {
       "url": "https://takahiroukai.github.io/stock-memo2/posts/20261026.html",
       "state": "URL が Google に認識されていません"
+     },
+     {
+      "url": "https://takahiroukai.github.io/stock-memo2/posts/20261027-2.html",
+      "state": "URL が Google に認識されていません"
+     },
+     {
+      "url": "https://takahiroukai.github.io/stock-memo2/posts/20261027.html",
+      "state": "URL が Google に認識されていません"
      }
     ],
-    "stopped": "HttpError: <HttpError 500 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?alt=json returned \"Internal error encountered.\". Details: \"In"
+    "stopped": "時間切れ(90秒)"
    }
   },
   {
@@ -254,13 +269,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-22",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-23",
      "clicks": 0,
@@ -438,6 +446,20 @@
     },
     {
      "date": "2026-12-18",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-19",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-20",
      "clicks": 0,
      "impressions": 0,
      "ctr": 0,
@@ -501,13 +523,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-22",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
-    {
      "date": "2026-11-23",
      "clicks": 0,
      "impressions": 0,
@@ -688,6 +703,20 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-19",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-20",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -741,18 +770,11 @@
    "site_url": "https://takahiroukai.github.io/tsukue-time/",
    "last28": {
     "clicks": 1,
-    "impressions": 5,
-    "ctr": 0.2,
-    "position": 14.4
+    "impressions": 6,
+    "ctr": 0.1667,
+    "position": 12.7
    },
    "daily": [
-    {
-     "date": "2026-11-22",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-23",
      "clicks": 0,
@@ -934,15 +956,29 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-19",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 4
+    },
+    {
+     "date": "2026-12-20",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [
     {
      "page": "https://takahiroukai.github.io/tsukue-time/",
      "clicks": 1,
-     "impressions": 5,
-     "ctr": 0.2,
-     "position": 14.4
+     "impressions": 6,
+     "ctr": 0.1667,
+     "position": 12.7
     }
    ],
    "top_queries": [
@@ -965,12 +1001,12 @@
     }
    ],
    "index": {
-    "total": 222,
-    "checked": 15,
+    "total": 224,
+    "checked": 14,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 14
+     "URL が Google に認識されていません": 13
     },
     "not_indexed_sample": [
      {
