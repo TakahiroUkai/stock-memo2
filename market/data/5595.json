@@ -1,7 +1,7 @@
 {
  "code": "5595",
  "ticker": "5595.T",
- "fetched_at_jst": "2026-11-18T20:08:55+09:00",
+ "fetched_at_jst": "2026-12-22T20:07:07+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [
   "株価の基準日が取れませんでした"

@@ -1,0 +1,111 @@
+{
+ "code": "3687",
+ "ticker": "3687.T",
+ "fetched_at_jst": "2026-12-22T20:07:07+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Fixstars Corporation",
+  "shortName": "FIXSTARS CORPORATION",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 1710.0,
+  "regularMarketPrice": 1710.0,
+  "previousClose": 1717.0,
+  "trailingPE": 28.23646,
+  "forwardPE": 22.411533,
+  "priceToBook": 5.5909576,
+  "trailingEps": 60.56,
+  "forwardEps": 76.3,
+  "bookValue": 305.851,
+  "dividendRate": 44.0,
+  "dividendYield": 2.79,
+  "trailingAnnualDividendRate": 19.0,
+  "payoutRatio": 0.3557,
+  "marketCap": 55238569984,
+  "sharesOutstanding": 32303258,
+  "fiftyTwoWeekHigh": 3690.0,
+  "fiftyTwoWeekLow": 1186.0,
+  "returnOnEquity": 0.21749,
+  "longBusinessSummary": "Fixstars Corporation operates as a software company in Japan and internationally. It operates through Solution Business and Saas Business segments. The company provides embedded acceleration, image processing algorithm development, distributed parallel system development, GPU acceleration, FPGA systems development, quantum computing, AI and deep learning, automotive software development, and firmware development for flash memory solutions. It also offers Fixstars Amplify, a cloud platform for application development of various Ising machines; Smart Opinion, a telemedical platform for AI-based breast cancer analysis, aiding early detection and promoting women's health; CloneTracker, a tool for managing duplicate code; and Fixstars AIBooster, a GPU cloud service for the development and operations of generative AI and large language models. In addition, the company is involved in the multicore processor related business. Fixstars Corporation was incorporated in 2002 and is headquartered in Tokyo, Japan."
+ },
+ "price_date": "2026-12-22",
+ "close": 1710.0,
+ "volume": 614500.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-16",
+   "close": 1529.0
+  },
+  {
+   "date": "2026-12-17",
+   "close": 1577.0
+  },
+  {
+   "date": "2026-12-18",
+   "close": 1575.0
+  },
+  {
+   "date": "2026-12-21",
+   "close": 1717.0
+  },
+  {
+   "date": "2026-12-22",
+   "close": 1710.0
+  }
+ ],
+ "annual": {
+  "2025-09-30": {
+   "Total Revenue": 9617686000.0,
+   "Operating Income": 2578203000.0,
+   "Pretax Income": 2586004000.0,
+   "Net Income": 1945356000.0,
+   "Basic EPS": 60.34
+  },
+  "2024-09-30": {
+   "Total Revenue": 7995406000.0,
+   "Operating Income": 2304096000.0,
+   "Pretax Income": 2289873000.0,
+   "Net Income": 1494133000.0,
+   "Basic EPS": 46.39
+  },
+  "2023-09-30": {
+   "Total Revenue": 7038276000.0,
+   "Operating Income": 2086357000.0,
+   "Pretax Income": 2094678000.0,
+   "Net Income": 1447878000.0,
+   "Basic EPS": 45.01
+  },
+  "2022-09-30": {
+   "Total Revenue": 6310732000.0,
+   "Operating Income": 1624069000.0,
+   "Pretax Income": 1680752000.0,
+   "Net Income": 1082575000.0,
+   "Basic EPS": 33.53
+  }
+ },
+ "dividends_by_year": {
+  "2014": 2.4,
+  "2015": 4.0,
+  "2016": 4.6,
+  "2017": 5.0,
+  "2018": 7.0,
+  "2019": 7.5,
+  "2020": 5.0,
+  "2021": 5.0,
+  "2022": 10.0,
+  "2023": 13.0,
+  "2024": 19.0,
+  "2025": 18.0,
+  "2026": 19.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 171000,
+  "dividend_yield_pct_from_rate": 2.57
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
