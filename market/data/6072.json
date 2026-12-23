@@ -1,0 +1,113 @@
+{
+ "code": "6072",
+ "ticker": "6072.T",
+ "fetched_at_jst": "2026-12-23T20:07:00+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "ERTH Group Co.,Ltd.",
+  "shortName": "ERTH GROUP CO LTD",
+  "sector": "Industrials",
+  "industry": "Specialty Business Services",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 808.0,
+  "regularMarketPrice": 808.0,
+  "previousClose": 892.0,
+  "trailingPE": 142.00351,
+  "forwardPE": null,
+  "priceToBook": 13.43152,
+  "trailingEps": 5.69,
+  "forwardEps": null,
+  "bookValue": 60.157,
+  "dividendRate": null,
+  "dividendYield": 0.0,
+  "trailingAnnualDividendRate": 0.0,
+  "payoutRatio": 0.0,
+  "marketCap": 18118991872,
+  "sharesOutstanding": 22424494,
+  "fiftyTwoWeekHigh": 1958.0,
+  "fiftyTwoWeekLow": 179.0,
+  "returnOnEquity": 0.09798,
+  "longBusinessSummary": "ERTH Group Co.,Ltd. in, together with its subsidiaries, operates in residential ground compensation industry in Japan and Vietnam. The company involves in ground investigation and analysis; horizontal restoration work and ground improvement work; BPO, BIM solutions, CG solutions, domestic architectural design services, and technician training services; renewable energy infrastructure construction; and ground guarantee system. The company was formerly known as Jibannet Holdings Co., Ltd. and changed its name to ERTH Group Co.,Ltd. in October 2026. ERTH Group Co.,Ltd. in was incorporated in 2008 and is headquartered in Tokyo, Japan."
+ },
+ "price_date": "2026-12-23",
+ "close": 808.0,
+ "volume": 1856500.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-17",
+   "close": 1000.0
+  },
+  {
+   "date": "2026-12-18",
+   "close": 929.0
+  },
+  {
+   "date": "2026-12-21",
+   "close": 914.0
+  },
+  {
+   "date": "2026-12-22",
+   "close": 892.0
+  },
+  {
+   "date": "2026-12-23",
+   "close": 808.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 3193573000.0,
+   "Operating Income": 35480000.0,
+   "Pretax Income": 207832000.0,
+   "Net Income": 197013000.0,
+   "Basic EPS": 8.82
+  },
+  "2025-03-31": {
+   "Total Revenue": 1877959000.0,
+   "Operating Income": 109443000.0,
+   "Pretax Income": 88682000.0,
+   "Net Income": 74227000.0,
+   "Basic EPS": 3.25
+  },
+  "2024-03-31": {
+   "Total Revenue": 1877353000.0,
+   "Operating Income": -48738000.0,
+   "Pretax Income": -66522000.0,
+   "Net Income": -95308000.0,
+   "Basic EPS": -4.15
+  },
+  "2023-03-31": {
+   "Total Revenue": 2308364000.0,
+   "Operating Income": 108578000.0,
+   "Pretax Income": 98817000.0,
+   "Net Income": 73284000.0,
+   "Basic EPS": 3.21
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null,
+   "Basic EPS": null
+  }
+ },
+ "dividends_by_year": {
+  "2013": 2.0,
+  "2014": 4.0,
+  "2015": 4.0,
+  "2016": 4.0,
+  "2017": 4.0,
+  "2018": 4.0,
+  "2019": 2.0,
+  "2020": 2.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 80800,
+  "dividend_yield_pct_from_rate": null
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
