@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-22 11:05 JST",
+ "updated_at": "2026-12-23 09:19 JST",
  "range": {
-  "start": "2026-11-23",
-  "end": "2026-12-20"
+  "start": "2026-11-24",
+  "end": "2026-12-21"
  },
  "sites": [
   {
@@ -16,13 +16,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-24",
      "clicks": 0,
@@ -218,7 +211,7 @@
    "sitemaps": [
     {
      "path": "https://takahiroukai.github.io/stock-memo2/sitemap.xml",
-     "lastSubmitted": "2026-11-06T21:03:56.231Z",
+     "lastSubmitted": "2026-12-22T22:07:46.535Z",
      "lastDownloaded": null,
      "errors": 0,
      "warnings": 0,
@@ -226,7 +219,7 @@
     }
    ],
    "index": {
-    "total": 82,
+    "total": 83,
     "checked": 14,
     "indexed": 1,
     "states": {
@@ -269,13 +262,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-24",
      "clicks": 0,
@@ -471,7 +457,7 @@
    "sitemaps": [
     {
      "path": "https://takahiroukai.github.io/anna-konna-claude/sitemap.xml",
-     "lastSubmitted": "2026-12-18T08:41:08.697Z",
+     "lastSubmitted": "2026-12-22T21:57:06.163Z",
      "lastDownloaded": null,
      "errors": 0,
      "warnings": 0,
@@ -479,12 +465,12 @@
     }
    ],
    "index": {
-    "total": 196,
+    "total": 199,
     "checked": 14,
-    "indexed": 1,
+    "indexed": 5,
     "states": {
-     "送信して登録されました": 1,
-     "URL が Google に認識されていません": 13
+     "送信して登録されました": 5,
+     "URL が Google に認識されていません": 9
     },
     "not_indexed_sample": [
      {
@@ -492,19 +478,19 @@
       "state": "URL が Google に認識されていません"
      },
      {
-      "url": "https://takahiroukai.github.io/anna-konna-claude/news/",
+      "url": "https://takahiroukai.github.io/anna-konna-claude/guides/claude-code-vs-cowork.html",
       "state": "URL が Google に認識されていません"
      },
      {
-      "url": "https://takahiroukai.github.io/anna-konna-claude/tags/",
+      "url": "https://takahiroukai.github.io/anna-konna-claude/guides/cloud-environments.html",
       "state": "URL が Google に認識されていません"
      },
      {
-      "url": "https://takahiroukai.github.io/anna-konna-claude/glossary/",
+      "url": "https://takahiroukai.github.io/anna-konna-claude/tips/3d-build-test-plan.html",
       "state": "URL が Google に認識されていません"
      },
      {
-      "url": "https://takahiroukai.github.io/anna-konna-claude/cheatsheet.html",
+      "url": "https://takahiroukai.github.io/anna-konna-claude/tips/anonymize-before-share.html",
       "state": "URL が Google に認識されていません"
      }
     ],
@@ -522,13 +508,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-24",
      "clicks": 0,
@@ -724,7 +703,7 @@
    "sitemaps": [
     {
      "path": "https://takahiroukai.github.io/kasegi-torisetsu/sitemap.xml",
-     "lastSubmitted": "2026-11-06T21:02:38.412Z",
+     "lastSubmitted": "2026-12-22T22:05:47.192Z",
      "lastDownloaded": null,
      "errors": 0,
      "warnings": 0,
@@ -734,16 +713,12 @@
    "index": {
     "total": 52,
     "checked": 14,
-    "indexed": 1,
+    "indexed": 2,
     "states": {
-     "送信して登録されました": 1,
-     "URL が Google に認識されていません": 13
+     "送信して登録されました": 2,
+     "URL が Google に認識されていません": 12
     },
     "not_indexed_sample": [
-     {
-      "url": "https://takahiroukai.github.io/kasegi-torisetsu/help/",
-      "state": "URL が Google に認識されていません"
-     },
      {
       "url": "https://takahiroukai.github.io/kasegi-torisetsu/methods/account-trading.html",
       "state": "URL が Google に認識されていません"
@@ -758,6 +733,10 @@
      },
      {
       "url": "https://takahiroukai.github.io/kasegi-torisetsu/methods/auto-trading-tools.html",
+      "state": "URL が Google に認識されていません"
+     },
+     {
+      "url": "https://takahiroukai.github.io/kasegi-torisetsu/methods/binary-options.html",
       "state": "URL が Google に認識されていません"
      }
     ],
@@ -775,13 +754,6 @@
     "position": 12.7
    },
    "daily": [
-    {
-     "date": "2026-11-23",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-24",
      "clicks": 0,
@@ -993,7 +965,7 @@
    "sitemaps": [
     {
      "path": "https://takahiroukai.github.io/tsukue-time/sitemap.xml",
-     "lastSubmitted": "2026-11-06T21:02:57.511Z",
+     "lastSubmitted": "2026-12-22T22:09:42.186Z",
      "lastDownloaded": null,
      "errors": 0,
      "warnings": 0,
@@ -1001,7 +973,7 @@
     }
    ],
    "index": {
-    "total": 224,
+    "total": 226,
     "checked": 14,
     "indexed": 1,
     "states": {
