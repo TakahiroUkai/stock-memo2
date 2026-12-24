@@ -1,7 +1,7 @@
 {
  "code": "9262",
  "ticker": "9262.T",
- "fetched_at_jst": "2026-11-27T20:07:18+09:00",
+ "fetched_at_jst": "2026-12-24T20:07:35+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,49 +11,49 @@
   "industry": "Packaged Foods",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 630.0,
-  "regularMarketPrice": 630.0,
-  "previousClose": 631.0,
-  "trailingPE": 8.348794,
-  "forwardPE": 7.617896,
-  "priceToBook": 0.90269,
-  "trailingEps": 75.46,
+  "currentPrice": 698.0,
+  "regularMarketPrice": 698.0,
+  "previousClose": 678.0,
+  "trailingPE": 8.426898,
+  "forwardPE": 8.4401455,
+  "priceToBook": 0.9972953,
+  "trailingEps": 82.83,
   "forwardEps": 82.7,
-  "bookValue": 697.914,
+  "bookValue": 699.893,
   "dividendRate": 20.0,
-  "dividendYield": 3.17,
+  "dividendYield": 2.95,
   "trailingAnnualDividendRate": 0.0,
-  "payoutRatio": 0.2385,
-  "marketCap": 6888153088,
-  "sharesOutstanding": 10933576,
+  "payoutRatio": 0.2173,
+  "marketCap": 7634427904,
+  "sharesOutstanding": 10937576,
   "fiftyTwoWeekHigh": 927.0,
   "fiftyTwoWeekLow": 596.0,
-  "returnOnEquity": 0.11302,
+  "returnOnEquity": 0.12402,
   "longBusinessSummary": "Silver Life Co., Ltd., a franchise management company, provides food delivery services for elderly in Japan. It offers prepared food products to various network of franchisees; food items to senior-care facilities. The company also engages in the original equipment manufacturing and wholesale of frozen bento meals for other food preparation companies. In addition, it sells frozen bento meals through its website. Silver Life Co., Ltd. was incorporated in 2007 and is headquartered in Tokyo, Japan."
  },
- "price_date": "2026-11-27",
- "close": 630.0,
- "volume": 14600.0,
+ "price_date": "2026-12-24",
+ "close": 698.0,
+ "volume": 45200.0,
  "recent_closes": [
   {
-   "date": "2026-11-20",
-   "close": 611.0
+   "date": "2026-12-18",
+   "close": 674.0
   },
   {
-   "date": "2026-11-24",
-   "close": 623.0
+   "date": "2026-12-21",
+   "close": 667.0
   },
   {
-   "date": "2026-11-25",
-   "close": 624.0
+   "date": "2026-12-22",
+   "close": 669.0
   },
   {
-   "date": "2026-11-26",
-   "close": 631.0
+   "date": "2026-12-23",
+   "close": 678.0
   },
   {
-   "date": "2026-11-27",
-   "close": 630.0
+   "date": "2026-12-24",
+   "close": 698.0
   }
  ],
  "annual": {
@@ -65,7 +65,7 @@
    "Basic EPS": 75.63
   },
   "2025-07-31": {
-   "Total Revenue": null,
+   "Total Revenue": 14918337000.0,
    "Operating Income": null,
    "Pretax Income": null,
    "Net Income": null,
@@ -86,7 +86,7 @@
    "Basic EPS": 55.74
   },
   "2022-07-31": {
-   "Total Revenue": 11215914000.0,
+   "Total Revenue": null,
    "Operating Income": 561565000.0,
    "Pretax Income": 617595000.0,
    "Net Income": 401891000.0,
@@ -100,8 +100,8 @@
   "2026": 18.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 63000,
-  "dividend_yield_pct_from_rate": 3.17
+  "min_purchase_yen_100sh": 69800,
+  "dividend_yield_pct_from_rate": 2.87
  },
  "business_days_old": 0,
  "stale": false,

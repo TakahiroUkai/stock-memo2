@@ -1,7 +1,7 @@
 {
  "code": "9233",
  "ticker": "9233.T",
- "fetched_at_jst": "2026-12-18T20:07:10+09:00",
+ "fetched_at_jst": "2026-12-24T20:07:35+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,49 +11,49 @@
   "industry": "Engineering & Construction",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 1066.0,
-  "regularMarketPrice": 1066.0,
-  "previousClose": 1068.0,
-  "trailingPE": 11.472235,
+  "currentPrice": 1092.0,
+  "regularMarketPrice": 1092.0,
+  "previousClose": 1082.0,
+  "trailingPE": 11.752045,
   "forwardPE": null,
-  "priceToBook": 0.8381775,
+  "priceToBook": 0.8586208,
   "trailingEps": 92.92,
   "forwardEps": null,
   "bookValue": 1271.807,
   "dividendRate": 44.0,
-  "dividendYield": 4.12,
+  "dividendYield": 4.07,
   "trailingAnnualDividendRate": 0.0,
   "payoutRatio": 0.47349998,
-  "marketCap": 19399628800,
+  "marketCap": 19872790528,
   "sharesOutstanding": 18198526,
   "fiftyTwoWeekHigh": 1333.0,
   "fiftyTwoWeekLow": 1010.0,
   "returnOnEquity": 0.075440004,
   "longBusinessSummary": "Asia Air Survey Co., Ltd. provides aerial surveying services and products in Japan and internationally. It offers geospatial survey services, including space-borne remote sensing, aerial photography, airborne and mobile LiDAR surveying, UAV aerial surveying services, etc. The company also engages in the map-making, GIS data preparation, 3D models creation and visualization, LiDAR data analysis and visualization, administration-support GIS, and mapping system and 3DViewer system development activities, as well as the provision of red relief image maps. In addition, it provides disaster management services, including erosion control, volcanic disaster prevention, and river disaster prevention consulting, as well as regional planning for disaster prevention; and environmental management services, such as biodiversity conservation, environmental assessment, forest resources management, soil contamination investigation, support for environmental rehabilitation, and renewable energy development. Further, the company offers infrastructure asset management services, including urban and regional planning; planning and designing of public facilities, such as roads, ports, bridges, rivers, and lifeline facilities; maintenance engineering services comprising investigation, diagnosis, analysis, monitoring, and reinforcement; and system and database for facility management. Asia Air Survey Co., Ltd. was formerly known as Asia Airlines Measurement Ltd and changed its name to Asia Air Survey Co., Ltd. in 1963. The company was incorporated in 1949 and is headquartered in Tokyo, Japan."
  },
- "price_date": "2026-12-18",
- "close": 1066.0,
- "volume": 7000.0,
+ "price_date": "2026-12-24",
+ "close": 1092.0,
+ "volume": 20300.0,
  "recent_closes": [
-  {
-   "date": "2026-12-14",
-   "close": 1017.0
-  },
-  {
-   "date": "2026-12-15",
-   "close": 1044.0
-  },
-  {
-   "date": "2026-12-16",
-   "close": 1062.0
-  },
-  {
-   "date": "2026-12-17",
-   "close": 1068.0
-  },
   {
    "date": "2026-12-18",
    "close": 1066.0
+  },
+  {
+   "date": "2026-12-21",
+   "close": 1068.0
+  },
+  {
+   "date": "2026-12-22",
+   "close": 1073.0
+  },
+  {
+   "date": "2026-12-23",
+   "close": 1082.0
+  },
+  {
+   "date": "2026-12-24",
+   "close": 1092.0
   }
  ],
  "annual": {
@@ -118,8 +118,8 @@
   "2026": 44.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 106600,
-  "dividend_yield_pct_from_rate": 4.13
+  "min_purchase_yen_100sh": 109200,
+  "dividend_yield_pct_from_rate": 4.03
  },
  "business_days_old": 0,
  "stale": false,

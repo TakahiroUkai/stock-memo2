@@ -1,7 +1,7 @@
 {
  "code": "9628",
  "ticker": "9628.T",
- "fetched_at_jst": "2026-12-06T20:07:00+09:00",
+ "fetched_at_jst": "2026-12-24T20:07:35+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,49 +11,49 @@
   "industry": "Personal Services",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 1056.0,
-  "regularMarketPrice": 1056.0,
-  "previousClose": 1059.0,
-  "trailingPE": 4.9491496,
+  "currentPrice": 1077.0,
+  "regularMarketPrice": 1077.0,
+  "previousClose": 1060.0,
+  "trailingPE": 5.04757,
   "forwardPE": null,
-  "priceToBook": 0.55616534,
+  "priceToBook": 0.56722546,
   "trailingEps": 213.37,
   "forwardEps": null,
   "bookValue": 1898.716,
   "dividendRate": 41.0,
-  "dividendYield": 3.88,
+  "dividendYield": 3.87,
   "trailingAnnualDividendRate": 40.235,
   "payoutRatio": 0.23629999,
-  "marketCap": 24837910528,
+  "marketCap": 25331845120,
   "sharesOutstanding": 23520749,
   "fiftyTwoWeekHigh": 1545.0,
-  "fiftyTwoWeekLow": 1035.0,
+  "fiftyTwoWeekLow": 1026.0,
   "returnOnEquity": null,
   "longBusinessSummary": "SAN Holdings, Inc. provides funeral services in Japan. The company offers security and cleaning services, food sales, and nursing care services. It also provides real estate management services. The company was founded in 1932 and is headquartered in Minato, Japan."
  },
- "price_date": "2026-12-04",
- "close": 1056.0,
- "volume": 31100.0,
+ "price_date": "2026-12-24",
+ "close": 1077.0,
+ "volume": 26900.0,
  "recent_closes": [
   {
-   "date": "2026-11-30",
-   "close": 1042.0
+   "date": "2026-12-18",
+   "close": 1038.0
   },
   {
-   "date": "2026-12-01",
-   "close": 1048.0
+   "date": "2026-12-21",
+   "close": 1038.0
   },
   {
-   "date": "2026-12-02",
-   "close": 1052.0
+   "date": "2026-12-22",
+   "close": 1049.0
   },
   {
-   "date": "2026-12-03",
-   "close": 1059.0
+   "date": "2026-12-23",
+   "close": 1060.0
   },
   {
-   "date": "2026-12-04",
-   "close": 1056.0
+   "date": "2026-12-24",
+   "close": 1077.0
   }
  ],
  "annual": {
@@ -61,25 +61,29 @@
    "Total Revenue": 31984000000.0,
    "Operating Income": 4525000000.0,
    "Pretax Income": 7435000000.0,
-   "Net Income": 4721000000.0
+   "Net Income": 4721000000.0,
+   "Basic EPS": 230.96
   },
   "2024-03-31": {
    "Total Revenue": 22437000000.0,
    "Operating Income": 3795000000.0,
    "Pretax Income": 3629000000.0,
-   "Net Income": 2363000000.0
+   "Net Income": 2363000000.0,
+   "Basic EPS": 114.38
   },
   "2023-03-31": {
    "Total Revenue": 21663000000.0,
    "Operating Income": 3874000000.0,
    "Pretax Income": 4127000000.0,
-   "Net Income": 2783000000.0
+   "Net Income": 2783000000.0,
+   "Basic EPS": 131.92
   },
   "2022-03-31": {
    "Total Revenue": 20001000000.0,
    "Operating Income": 3381000000.0,
    "Pretax Income": 3173000000.0,
-   "Net Income": 2040000000.0
+   "Net Income": 2040000000.0,
+   "Basic EPS": 93.8
   }
  },
  "dividends_by_year": {
@@ -110,8 +114,8 @@
   "2026": 28.5
  },
  "derived": {
-  "min_purchase_yen_100sh": 105600,
-  "dividend_yield_pct_from_rate": 3.88
+  "min_purchase_yen_100sh": 107700,
+  "dividend_yield_pct_from_rate": 3.81
  },
  "business_days_old": 0,
  "stale": false,
