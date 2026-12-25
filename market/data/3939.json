@@ -1,0 +1,116 @@
+{
+ "code": "3939",
+ "ticker": "3939.T",
+ "fetched_at_jst": "2026-12-25T20:07:20+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Kanamic Network Co.,LTD",
+  "shortName": "KANAMIC NETWORK CO LTD",
+  "sector": "Healthcare",
+  "industry": "Health Information Services",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 496.0,
+  "regularMarketPrice": 496.0,
+  "previousClose": 491.0,
+  "trailingPE": 16.251638,
+  "forwardPE": 17.841726,
+  "priceToBook": 4.065274,
+  "trailingEps": 30.52,
+  "forwardEps": 27.8,
+  "bookValue": 122.009,
+  "dividendRate": 21.0,
+  "dividendYield": 4.28,
+  "trailingAnnualDividendRate": 9.5,
+  "payoutRatio": 0.31129998,
+  "marketCap": 23538819072,
+  "sharesOutstanding": 47457294,
+  "fiftyTwoWeekHigh": 583.0,
+  "fiftyTwoWeekLow": 465.0,
+  "returnOnEquity": 0.2775,
+  "longBusinessSummary": "Kanamic Network Co.,LTD operates as an application and communication service provider in the elderly care and medical care fields in Japan. It offers an elderly care system, including in-home elderly care support, home-visit services, outpatient day care, residential services, in-facility services, community-based services, welfare equipment, and disabilities support services; elderly care software; and a system for community support centers. The company also provides a childcare support system, which offers cloud service support for raising children, comprising information distribution, consultation, and child growth tracking functions, as well as a medical care system for in-home care. In addition, it provides systems integration and solutions, website creation and operational services, management and systems consulting services, paid job placement services, and education and training services. Further, the company is involved in the planning, production, and sale of web content, videos, and various sales promotion tools, as well as the planning and conducting of lectures, seminars, academic meetings, etc. Kanamic Network Co.,LTD was incorporated in 2000 and is headquartered in Shibuya, Japan."
+ },
+ "price_date": "2026-12-25",
+ "close": 496.0,
+ "volume": 78100.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-21",
+   "close": 487.0
+  },
+  {
+   "date": "2026-12-22",
+   "close": 485.0
+  },
+  {
+   "date": "2026-12-23",
+   "close": 488.0
+  },
+  {
+   "date": "2026-12-24",
+   "close": 491.0
+  },
+  {
+   "date": "2026-12-25",
+   "close": 496.0
+  }
+ ],
+ "annual": {
+  "2026-09-30": {
+   "Total Revenue": 6164539000.0,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null,
+   "Basic EPS": 30.52
+  },
+  "2025-09-30": {
+   "Total Revenue": 5500786000.0,
+   "Operating Income": 1606662000.0,
+   "Pretax Income": 1612858000.0,
+   "Net Income": 1111528000.0,
+   "Basic EPS": 23.42
+  },
+  "2024-09-30": {
+   "Total Revenue": 5007468000.0,
+   "Operating Income": 1439156000.0,
+   "Pretax Income": 1352452000.0,
+   "Net Income": 919989000.0,
+   "Basic EPS": 19.38
+  },
+  "2023-09-30": {
+   "Total Revenue": 3746460000.0,
+   "Operating Income": 1096080000.0,
+   "Pretax Income": 1104234000.0,
+   "Net Income": 763100000.0,
+   "Basic EPS": 16.08
+  },
+  "2022-09-30": {
+   "Total Revenue": null,
+   "Operating Income": 962767000.0,
+   "Pretax Income": 982826000.0,
+   "Net Income": 685516000.0,
+   "Basic EPS": null
+  }
+ },
+ "dividends_by_year": {
+  "2016": 0.83,
+  "2017": 0.83,
+  "2018": 0.83,
+  "2019": 1.0,
+  "2020": 2.0,
+  "2021": 2.5,
+  "2022": 3.0,
+  "2023": 5.5,
+  "2024": 6.5,
+  "2025": 7.5,
+  "2026": 9.5
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 49600,
+  "dividend_yield_pct_from_rate": 4.23
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

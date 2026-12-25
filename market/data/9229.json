@@ -1,7 +1,7 @@
 {
  "code": "9229",
  "ticker": "9229.T",
- "fetched_at_jst": "2026-12-20T20:06:47+09:00",
+ "fetched_at_jst": "2026-12-25T20:07:20+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,12 +11,12 @@
   "industry": "Medical Care Facilities",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 113.0,
-  "regularMarketPrice": 113.0,
-  "previousClose": 113.0,
+  "currentPrice": 112.0,
+  "regularMarketPrice": 112.0,
+  "previousClose": 110.0,
   "trailingPE": null,
-  "forwardPE": 0.86822903,
-  "priceToBook": 0.6356886,
+  "forwardPE": 0.8605456,
+  "priceToBook": 0.630063,
   "trailingEps": -41.63,
   "forwardEps": 130.15,
   "bookValue": 177.76,
@@ -24,36 +24,36 @@
   "dividendYield": 0.0,
   "trailingAnnualDividendRate": 0.0,
   "payoutRatio": 0.3459,
-  "marketCap": 3666025984,
+  "marketCap": 3633583360,
   "sharesOutstanding": 32442708,
   "fiftyTwoWeekHigh": 442.0,
   "fiftyTwoWeekLow": 100.0,
   "returnOnEquity": -0.20976,
   "longBusinessSummary": "Sunwels Co.,Ltd. operates nursing care business centered on PD house in Japan. The company engages in the operation of medically specialized housing, dementia-friendly group homes, day care services, home care support, welfare equipment, and pressure training business. Sunwels Co.,Ltd. was incorporated in 2006 and is headquartered in Minato, Japan."
  },
- "price_date": "2026-12-18",
- "close": 113.0,
- "volume": 209700.0,
+ "price_date": "2026-12-25",
+ "close": 112.0,
+ "volume": 338200.0,
  "recent_closes": [
   {
-   "date": "2026-12-14",
-   "close": 114.0
-  },
-  {
-   "date": "2026-12-15",
+   "date": "2026-12-21",
    "close": 113.0
   },
   {
-   "date": "2026-12-16",
-   "close": 113.0
+   "date": "2026-12-22",
+   "close": 112.0
   },
   {
-   "date": "2026-12-17",
-   "close": 113.0
+   "date": "2026-12-23",
+   "close": 112.0
   },
   {
-   "date": "2026-12-18",
-   "close": 113.0
+   "date": "2026-12-24",
+   "close": 110.0
+  },
+  {
+   "date": "2026-12-25",
+   "close": 112.0
   }
  ],
  "annual": {
@@ -99,7 +99,7 @@
   "2024": 8.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 11300,
+  "min_purchase_yen_100sh": 11200,
   "dividend_yield_pct_from_rate": null
  },
  "business_days_old": 0,
