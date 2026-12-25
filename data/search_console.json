@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-25 09:04 JST",
+ "updated_at": "2026-12-26 08:52 JST",
  "range": {
-  "start": "2026-11-26",
-  "end": "2026-12-23"
+  "start": "2026-11-27",
+  "end": "2026-12-24"
  },
  "sites": [
   {
@@ -16,13 +16,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-26",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-27",
      "clicks": 0,
@@ -204,6 +197,20 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-23",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-24",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -219,12 +226,12 @@
     }
    ],
    "index": {
-    "total": 85,
-    "checked": 14,
+    "total": 86,
+    "checked": 15,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 13
+     "URL が Google に認識されていません": 14
     },
     "not_indexed_sample": [
      {
@@ -263,13 +270,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-26",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
-    {
      "date": "2026-11-27",
      "clicks": 0,
      "impressions": 0,
@@ -450,6 +450,20 @@
      "impressions": 1,
      "ctr": 0,
      "position": 8
+    },
+    {
+     "date": "2026-12-23",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-24",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [
@@ -481,12 +495,12 @@
     }
    ],
    "index": {
-    "total": 200,
-    "checked": 14,
+    "total": 203,
+    "checked": 15,
     "indexed": 5,
     "states": {
      "送信して登録されました": 5,
-     "URL が Google に認識されていません": 9
+     "URL が Google に認識されていません": 10
     },
     "not_indexed_sample": [
      {
@@ -525,13 +539,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-26",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
-    {
      "date": "2026-11-27",
      "clicks": 0,
      "impressions": 0,
@@ -708,6 +715,20 @@
     },
     {
      "date": "2026-12-22",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-23",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-24",
      "clicks": 0,
      "impressions": 0,
      "ctr": 0,
@@ -770,13 +791,6 @@
     "position": 12.7
    },
    "daily": [
-    {
-     "date": "2026-11-26",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-27",
      "clicks": 0,
@@ -958,6 +972,20 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-23",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-24",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [
@@ -989,12 +1017,12 @@
     }
    ],
    "index": {
-    "total": 230,
-    "checked": 14,
+    "total": 232,
+    "checked": 15,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 13
+     "URL が Google に認識されていません": 14
     },
     "not_indexed_sample": [
      {
