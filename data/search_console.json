@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-24 09:06 JST",
+ "updated_at": "2026-12-25 09:04 JST",
  "range": {
-  "start": "2026-11-25",
-  "end": "2026-12-22"
+  "start": "2026-11-26",
+  "end": "2026-12-23"
  },
  "sites": [
   {
@@ -16,13 +16,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-25",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-26",
      "clicks": 0,
@@ -204,6 +197,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-22",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -219,7 +219,7 @@
     }
    ],
    "index": {
-    "total": 84,
+    "total": 85,
     "checked": 14,
     "indexed": 1,
     "states": {
@@ -257,18 +257,11 @@
    "site_url": "https://takahiroukai.github.io/anna-konna-claude/",
    "last28": {
     "clicks": 0,
-    "impressions": 0,
+    "impressions": 1,
     "ctr": 0,
-    "position": 0
+    "position": 8
    },
    "daily": [
-    {
-     "date": "2026-11-25",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-26",
      "clicks": 0,
@@ -450,10 +443,33 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-22",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 8
     }
    ],
-   "top_pages": [],
-   "top_queries": [],
+   "top_pages": [
+    {
+     "page": "https://takahiroukai.github.io/anna-konna-claude/cheatsheet.html",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 8
+    }
+   ],
+   "top_queries": [
+    {
+     "query": "amazon site:github.io",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 8
+    }
+   ],
    "sitemaps": [
     {
      "path": "https://takahiroukai.github.io/anna-konna-claude/sitemap.xml",
@@ -465,7 +481,7 @@
     }
    ],
    "index": {
-    "total": 199,
+    "total": 200,
     "checked": 14,
     "indexed": 5,
     "states": {
@@ -509,13 +525,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-25",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
-    {
      "date": "2026-11-26",
      "clicks": 0,
      "impressions": 0,
@@ -696,6 +705,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-22",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -712,11 +728,11 @@
    ],
    "index": {
     "total": 52,
-    "checked": 14,
+    "checked": 15,
     "indexed": 2,
     "states": {
      "送信して登録されました": 2,
-     "URL が Google に認識されていません": 12
+     "URL が Google に認識されていません": 13
     },
     "not_indexed_sample": [
      {
@@ -754,13 +770,6 @@
     "position": 12.7
    },
    "daily": [
-    {
-     "date": "2026-11-25",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-26",
      "clicks": 0,
@@ -942,6 +951,13 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-22",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [
@@ -973,7 +989,7 @@
     }
    ],
    "index": {
-    "total": 228,
+    "total": 230,
     "checked": 14,
     "indexed": 1,
     "states": {
