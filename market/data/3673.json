@@ -1,0 +1,112 @@
+{
+ "code": "3673",
+ "ticker": "3673.T",
+ "fetched_at_jst": "2026-12-26T20:07:09+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Broadleaf Co., Ltd.",
+  "shortName": "BROADLEAF CO LTD",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 365.0,
+  "regularMarketPrice": 365.0,
+  "previousClose": 357.0,
+  "trailingPE": 36.13861,
+  "forwardPE": 34.761906,
+  "priceToBook": 2.6366546,
+  "trailingEps": 10.1,
+  "forwardEps": 10.5,
+  "bookValue": 138.433,
+  "dividendRate": 8.0,
+  "dividendYield": 2.19,
+  "trailingAnnualDividendRate": 9.25,
+  "payoutRatio": 0.5489,
+  "marketCap": 66132914176,
+  "sharesOutstanding": 181186058,
+  "fiftyTwoWeekHigh": 540.0,
+  "fiftyTwoWeekLow": 286.0,
+  "returnOnEquity": 0.07411,
+  "longBusinessSummary": "Broadleaf Co., Ltd. engages in the development and provision of cloud services and packaged systems for the mobility industry in Japan. The company offers Broadleaf Cloud Platform, a cloud-based digital business platform; IT solutions, such as customer management, sales management, and inventory management systems; and operations analysis software. It also provides Dencho.DX, a subscription software; and CarpodTab, tablet-type business terminal. In addition, the company is involved in the research and development of cutting-edge technologies; development and sales of systems; and provision of operation analysis software (OTRS) network service support MaaS business. Broadleaf Co., Ltd. was founded in 2005 and is headquartered in Shinagawa, Japan."
+ },
+ "price_date": "2026-12-25",
+ "close": 365.0,
+ "volume": 667500.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-21",
+   "close": 351.0
+  },
+  {
+   "date": "2026-12-22",
+   "close": 357.0
+  },
+  {
+   "date": "2026-12-23",
+   "close": 354.0
+  },
+  {
+   "date": "2026-12-24",
+   "close": 357.0
+  },
+  {
+   "date": "2026-12-25",
+   "close": 365.0
+  }
+ ],
+ "annual": {
+  "2025-12-31": {
+   "Total Revenue": 20815301000.0,
+   "Operating Income": 2062671000.0,
+   "Pretax Income": 1854282000.0,
+   "Net Income": 1240265000.0,
+   "Basic EPS": 6.895
+  },
+  "2024-12-31": {
+   "Total Revenue": 18045315000.0,
+   "Operating Income": 674088000.0,
+   "Pretax Income": 544870000.0,
+   "Net Income": 343298000.0,
+   "Basic EPS": 1.925
+  },
+  "2023-12-31": {
+   "Total Revenue": 15384879000.0,
+   "Operating Income": -1901902000.0,
+   "Pretax Income": -1920892000.0,
+   "Net Income": -1487036000.0,
+   "Basic EPS": -8.38
+  },
+  "2022-12-31": {
+   "Total Revenue": 13832547000.0,
+   "Operating Income": -2896903000.0,
+   "Pretax Income": -3005245000.0,
+   "Net Income": -2431390000.0,
+   "Basic EPS": -13.77
+  }
+ },
+ "dividends_by_year": {
+  "2013": 2.19,
+  "2014": 2.5,
+  "2015": 3.12,
+  "2016": 5.31,
+  "2017": 5.5,
+  "2018": 6.0,
+  "2019": 6.5,
+  "2020": 6.6,
+  "2021": 4.35,
+  "2022": 0.5,
+  "2023": 0.5,
+  "2024": 1.0,
+  "2025": 3.0,
+  "2026": 3.75
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 36500,
+  "dividend_yield_pct_from_rate": 2.19
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

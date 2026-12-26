@@ -1,7 +1,7 @@
 {
  "code": "6016",
  "ticker": "6016.T",
- "fetched_at_jst": "2026-12-22T20:07:07+09:00",
+ "fetched_at_jst": "2026-12-26T20:07:09+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,42 +11,30 @@
   "industry": "Specialty Industrial Machinery",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 10500.0,
-  "regularMarketPrice": 10500.0,
-  "previousClose": 10760.0,
-  "trailingPE": 17.042135,
+  "currentPrice": 10200.0,
+  "regularMarketPrice": 10200.0,
+  "previousClose": 10230.0,
+  "trailingPE": 16.555216,
   "forwardPE": null,
-  "priceToBook": 13.209591,
+  "priceToBook": 12.832173,
   "trailingEps": 616.12,
   "forwardEps": null,
   "bookValue": 794.877,
   "dividendRate": 98.0,
-  "dividendYield": 0.95,
+  "dividendYield": 0.96,
   "trailingAnnualDividendRate": 7.333,
   "payoutRatio": 0.1591,
-  "marketCap": 88027201536,
+  "marketCap": 85512134656,
   "sharesOutstanding": 8383543,
   "fiftyTwoWeekHigh": 17090.0,
   "fiftyTwoWeekLow": 6910.0,
   "returnOnEquity": 0.08513,
   "longBusinessSummary": "Japan Engine Corporation designs, develops, manufactures, maintains, repairs, sells, and licenses marine internal combustion engines and related components in Japan, China, rest of Asia, and internationally. It offers UE engines used in bulk carriers, tankers, car carrier ships, container ships, and other vessels. The company also engages in the manufacture and sale of shield machine components for subway construction and tunnel boring; and machining and assembly of large sized products, including injection molding machines and testing devices. In addition, it provides pressure-relief control valve blocks, cylinder covers, piston crowns, piston heads and metallic sliding bearings, bedplates and shield machines, and resin granulators. The company was formerly known as Kobe Diesel Co., Ltd. and changed its name to Japan Engine Corporation in April 2017. Japan Engine Corporation was founded in 1910 and is headquartered in Akashi, Japan."
  },
- "price_date": "2026-12-22",
- "close": 10500.0,
- "volume": 81500.0,
+ "price_date": "2026-12-25",
+ "close": 10200.0,
+ "volume": 59300.0,
  "recent_closes": [
-  {
-   "date": "2026-12-16",
-   "close": 10100.0
-  },
-  {
-   "date": "2026-12-17",
-   "close": 10340.0
-  },
-  {
-   "date": "2026-12-18",
-   "close": 10270.0
-  },
   {
    "date": "2026-12-21",
    "close": 10760.0
@@ -54,6 +42,18 @@
   {
    "date": "2026-12-22",
    "close": 10500.0
+  },
+  {
+   "date": "2026-12-23",
+   "close": 10230.0
+  },
+  {
+   "date": "2026-12-24",
+   "close": 10230.0
+  },
+  {
+   "date": "2026-12-25",
+   "close": 10200.0
   }
  ],
  "annual": {
@@ -110,8 +110,8 @@
   "2026": 98.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 1050000,
-  "dividend_yield_pct_from_rate": 0.93
+  "min_purchase_yen_100sh": 1020000,
+  "dividend_yield_pct_from_rate": 0.96
  },
  "business_days_old": 0,
  "stale": false,
