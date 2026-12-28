@@ -1,0 +1,131 @@
+{
+ "code": "3891",
+ "ticker": "3891.T",
+ "fetched_at_jst": "2026-12-28T20:07:31+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Nippon Kodoshi Corporation",
+  "shortName": "NIPPON KODOSHI",
+  "sector": "Technology",
+  "industry": "Electronic Components",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 5690.0,
+  "regularMarketPrice": 5690.0,
+  "previousClose": 5680.0,
+  "trailingPE": 14.959905,
+  "forwardPE": 25.647959,
+  "priceToBook": 2.107231,
+  "trailingEps": 380.35,
+  "forwardEps": 221.85,
+  "bookValue": 2700.226,
+  "dividendRate": 160.0,
+  "dividendYield": 2.82,
+  "trailingAnnualDividendRate": 130.0,
+  "payoutRatio": 0.3418,
+  "marketCap": 60022366208,
+  "sharesOutstanding": 10548746,
+  "fiftyTwoWeekHigh": 11110.0,
+  "fiftyTwoWeekLow": 2972.0,
+  "returnOnEquity": 0.15055001,
+  "longBusinessSummary": "Nippon Kodoshi Corporation manufactures and sells separators in Japan and internationally. The company offers separators for low, medium, and high voltage aluminum electrolytic capacitors; conductive polymer solid capacitors; hybrid capacitors; cellulion separators for lithium-ion batteries; and electric double-layer capacitors and lithium-ion capacitors. It also provides post-lithium-ion batteries. The company was incorporated in 1941 and is headquartered in Kochi, Japan."
+ },
+ "price_date": "2026-12-28",
+ "close": 5690.0,
+ "volume": 71200.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-22",
+   "close": 5610.0
+  },
+  {
+   "date": "2026-12-23",
+   "close": 5660.0
+  },
+  {
+   "date": "2026-12-24",
+   "close": 5800.0
+  },
+  {
+   "date": "2026-12-25",
+   "close": 5680.0
+  },
+  {
+   "date": "2026-12-28",
+   "close": 5690.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 18624523000.0,
+   "Operating Income": 3533413000.0,
+   "Pretax Income": 3600372000.0,
+   "Net Income": 2642981000.0,
+   "Basic EPS": 250.67
+  },
+  "2025-03-31": {
+   "Total Revenue": 16033765000.0,
+   "Operating Income": 2460651000.0,
+   "Pretax Income": 2437364000.0,
+   "Net Income": 1781054000.0,
+   "Basic EPS": 167.55
+  },
+  "2024-03-31": {
+   "Total Revenue": 14828225000.0,
+   "Operating Income": 1719229000.0,
+   "Pretax Income": 2021304000.0,
+   "Net Income": 1479248000.0,
+   "Basic EPS": 138.96
+  },
+  "2023-03-31": {
+   "Total Revenue": 17586806000.0,
+   "Operating Income": 3327251000.0,
+   "Pretax Income": 3532860000.0,
+   "Net Income": 2468380000.0,
+   "Basic EPS": 229.2
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null,
+   "Basic EPS": null
+  }
+ },
+ "dividends_by_year": {
+  "2000": 19.0,
+  "2001": 17.0,
+  "2002": 16.0,
+  "2003": 16.0,
+  "2004": 16.0,
+  "2005": 16.0,
+  "2006": 16.0,
+  "2007": 19.0,
+  "2008": 9.0,
+  "2010": 17.0,
+  "2011": 18.0,
+  "2012": 18.0,
+  "2013": 18.0,
+  "2014": 18.0,
+  "2015": 18.0,
+  "2016": 18.0,
+  "2017": 18.0,
+  "2018": 19.0,
+  "2019": 20.0,
+  "2020": 20.0,
+  "2021": 24.0,
+  "2022": 30.0,
+  "2023": 60.0,
+  "2024": 50.0,
+  "2025": 75.0,
+  "2026": 130.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 569000,
+  "dividend_yield_pct_from_rate": 2.81
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

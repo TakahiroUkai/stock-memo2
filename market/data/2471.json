@@ -1,7 +1,7 @@
 {
  "code": "2471",
  "ticker": "2471.T",
- "fetched_at_jst": "2026-12-19T20:06:49+09:00",
+ "fetched_at_jst": "2026-12-28T20:07:31+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,49 +11,49 @@
   "industry": "Specialty Business Services",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 209.0,
-  "regularMarketPrice": 209.0,
-  "previousClose": 204.0,
-  "trailingPE": 13.269841,
-  "forwardPE": 8.506309,
-  "priceToBook": 1.6354702,
+  "currentPrice": 214.0,
+  "regularMarketPrice": 214.0,
+  "previousClose": 213.0,
+  "trailingPE": 13.587301,
+  "forwardPE": 8.709808,
+  "priceToBook": 1.6745962,
   "trailingEps": 15.75,
   "forwardEps": 24.57,
   "bookValue": 127.792,
   "dividendRate": 10.0,
-  "dividendYield": 4.78,
+  "dividendYield": 4.69,
   "trailingAnnualDividendRate": 10.0,
   "payoutRatio": 0.6347,
-  "marketCap": 16323662848,
+  "marketCap": 16714180608,
   "sharesOutstanding": 78103645,
   "fiftyTwoWeekHigh": 306.0,
   "fiftyTwoWeekLow": 197.0,
   "returnOnEquity": 0.12722999,
   "longBusinessSummary": "S-Pool, Inc. provides business and human resources solutions in Japan. The company offers part-time and temporary employment recruitment; face-to-face member acquisition; and consulting services for calculating greenhouse gas emissions, disclosing environmental information, and carbon offset intermediation. It also provides temporary staffing; office support staffing for call centers; in-store sales support staffing for smartphones and home appliances; human resources services for the hotel industry; and field consulting services. In addition, the company offers special needs employment services, human resource outsourcing services, professional human resources utilization services, sales promotion support services, cybersecurity services, environmental management support services, decarbonization support services for local authorities, logistics outsourcing services, employment support services, wide-area administrative BPO services, business succession support services, cross-border e-commerce and marketing support services, and sales support services for municipal governments. Further, it leases farms suitable for employment for people with disabilities; and operates shared warehouses. S-Pool, Inc. was incorporated in 1999 and is headquartered in Chiyoda, Japan."
  },
- "price_date": "2026-12-18",
- "close": 209.0,
- "volume": 402800.0,
+ "price_date": "2026-12-28",
+ "close": 214.0,
+ "volume": 411200.0,
  "recent_closes": [
   {
-   "date": "2026-12-14",
-   "close": 203.0
+   "date": "2026-12-22",
+   "close": 210.0
   },
   {
-   "date": "2026-12-15",
-   "close": 203.0
+   "date": "2026-12-23",
+   "close": 212.0
   },
   {
-   "date": "2026-12-16",
-   "close": 202.0
+   "date": "2026-12-24",
+   "close": 211.0
   },
   {
-   "date": "2026-12-17",
-   "close": 204.0
+   "date": "2026-12-25",
+   "close": 213.0
   },
   {
-   "date": "2026-12-18",
-   "close": 209.0
+   "date": "2026-12-28",
+   "close": 214.0
   }
  ],
  "annual": {
@@ -104,8 +104,8 @@
   "2026": 10.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 20900,
-  "dividend_yield_pct_from_rate": 4.78
+  "min_purchase_yen_100sh": 21400,
+  "dividend_yield_pct_from_rate": 4.67
  },
  "business_days_old": 0,
  "stale": false,

@@ -1,7 +1,7 @@
 {
  "code": "9229",
  "ticker": "9229.T",
- "fetched_at_jst": "2026-12-25T20:07:20+09:00",
+ "fetched_at_jst": "2026-12-28T20:07:31+09:00",
  "source": "yfinance(Yahoo Finance、非公式)",
  "errors": [],
  "info": {
@@ -11,12 +11,12 @@
   "industry": "Medical Care Facilities",
   "exchange": "JPX",
   "currency": "JPY",
-  "currentPrice": 112.0,
-  "regularMarketPrice": 112.0,
-  "previousClose": 110.0,
+  "currentPrice": 111.0,
+  "regularMarketPrice": 111.0,
+  "previousClose": 112.0,
   "trailingPE": null,
-  "forwardPE": 0.8605456,
-  "priceToBook": 0.630063,
+  "forwardPE": 0.8528621,
+  "priceToBook": 0.62443745,
   "trailingEps": -41.63,
   "forwardEps": 130.15,
   "bookValue": 177.76,
@@ -24,21 +24,17 @@
   "dividendYield": 0.0,
   "trailingAnnualDividendRate": 0.0,
   "payoutRatio": 0.3459,
-  "marketCap": 3633583360,
+  "marketCap": 3601140480,
   "sharesOutstanding": 32442708,
   "fiftyTwoWeekHigh": 442.0,
   "fiftyTwoWeekLow": 100.0,
   "returnOnEquity": -0.20976,
   "longBusinessSummary": "Sunwels Co.,Ltd. operates nursing care business centered on PD house in Japan. The company engages in the operation of medically specialized housing, dementia-friendly group homes, day care services, home care support, welfare equipment, and pressure training business. Sunwels Co.,Ltd. was incorporated in 2006 and is headquartered in Minato, Japan."
  },
- "price_date": "2026-12-25",
- "close": 112.0,
- "volume": 338200.0,
+ "price_date": "2026-12-28",
+ "close": 111.0,
+ "volume": 152100.0,
  "recent_closes": [
-  {
-   "date": "2026-12-21",
-   "close": 113.0
-  },
   {
    "date": "2026-12-22",
    "close": 112.0
@@ -54,6 +50,10 @@
   {
    "date": "2026-12-25",
    "close": 112.0
+  },
+  {
+   "date": "2026-12-28",
+   "close": 111.0
   }
  ],
  "annual": {
@@ -99,7 +99,7 @@
   "2024": 8.0
  },
  "derived": {
-  "min_purchase_yen_100sh": 11200,
+  "min_purchase_yen_100sh": 11100,
   "dividend_yield_pct_from_rate": null
  },
  "business_days_old": 0,
