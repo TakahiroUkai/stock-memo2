@@ -1,0 +1,108 @@
+{
+ "code": "3692",
+ "ticker": "3692.T",
+ "fetched_at_jst": "2026-12-29T20:07:17+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "FFRI Security, Inc.",
+  "shortName": "FFRI SECURITY INC",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 9390.0,
+  "regularMarketPrice": 9390.0,
+  "previousClose": 8650.0,
+  "trailingPE": 76.8161,
+  "forwardPE": 180.57692,
+  "priceToBook": 18.83598,
+  "trailingEps": 122.24,
+  "forwardEps": 52.0,
+  "bookValue": 498.514,
+  "dividendRate": 18.0,
+  "dividendYield": 0.21,
+  "trailingAnnualDividendRate": 18.0,
+  "payoutRatio": 0.1472,
+  "marketCap": 74270253056,
+  "sharesOutstanding": 7909505,
+  "fiftyTwoWeekHigh": 10780.0,
+  "fiftyTwoWeekLow": 4395.0,
+  "returnOnEquity": 0.27357998,
+  "longBusinessSummary": "FFRI Security, Inc. engages in research and consulting related to computer security products in Japan. The company is also involved in the information provision and education of computer security and network systems. It engages in the planning, development, sale, leasing, maintenance, management, and operation of computer software and programs; and the acquisition, transfer, lending, and management of related property right, such as copyrights, patent rights, utility model rights, trademark rights, and design rights. In addition, the company is involved in the planning, development, manufacture, inspection, sale, leasing, maintenance, management, and operation of computer hardware; and labor dispatch business. FFRI Security, Inc. was incorporated in 2007 and is based in Tokyo, Japan."
+ },
+ "price_date": "2026-12-29",
+ "close": 9390.0,
+ "volume": 567400.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-23",
+   "close": 8700.0
+  },
+  {
+   "date": "2026-12-24",
+   "close": 8590.0
+  },
+  {
+   "date": "2026-12-25",
+   "close": 8610.0
+  },
+  {
+   "date": "2026-12-28",
+   "close": 8650.0
+  },
+  {
+   "date": "2026-12-29",
+   "close": 9390.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 4348797000.0,
+   "Operating Income": 1364234000.0,
+   "Pretax Income": 1458655000.0,
+   "Net Income": 1099928000.0,
+   "Basic EPS": 139.06
+  },
+  "2025-03-31": {
+   "Total Revenue": 3039446000.0,
+   "Operating Income": 817003000.0,
+   "Pretax Income": 880538000.0,
+   "Net Income": 687022000.0,
+   "Basic EPS": 86.86
+  },
+  "2024-03-31": {
+   "Total Revenue": 2446904000.0,
+   "Operating Income": 497897000.0,
+   "Pretax Income": 540929000.0,
+   "Net Income": 432173000.0,
+   "Basic EPS": 54.64
+  },
+  "2023-03-31": {
+   "Total Revenue": 1952752000.0,
+   "Operating Income": 202956000.0,
+   "Pretax Income": 247404000.0,
+   "Net Income": 187279000.0,
+   "Basic EPS": 23.6
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null,
+   "Basic EPS": null
+  }
+ },
+ "dividends_by_year": {
+  "2024": 10.0,
+  "2025": 14.0,
+  "2026": 18.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 939000,
+  "dividend_yield_pct_from_rate": 0.19
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}

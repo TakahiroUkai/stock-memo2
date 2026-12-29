@@ -1,0 +1,122 @@
+{
+ "code": "3741",
+ "ticker": "3741.T",
+ "fetched_at_jst": "2026-12-29T20:07:17+09:00",
+ "source": "yfinance(Yahoo Finance、非公式)",
+ "errors": [],
+ "info": {
+  "longName": "Systems Engineering Consultants Co.,LTD.",
+  "shortName": "SYSTEMS ENGINEERING CONSULTANTS",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "JPX",
+  "currency": "JPY",
+  "currentPrice": 2917.0,
+  "regularMarketPrice": 2917.0,
+  "previousClose": 2832.0,
+  "trailingPE": 18.154097,
+  "forwardPE": 25.643955,
+  "priceToBook": 2.837093,
+  "trailingEps": 160.68,
+  "forwardEps": 113.75,
+  "bookValue": 1028.165,
+  "dividendRate": 62.0,
+  "dividendYield": 2.19,
+  "trailingAnnualDividendRate": 0.0,
+  "payoutRatio": 0.3734,
+  "marketCap": 29795405824,
+  "sharesOutstanding": 10214400,
+  "fiftyTwoWeekHigh": 4360.0,
+  "fiftyTwoWeekLow": 2370.0,
+  "returnOnEquity": 0.16448,
+  "longBusinessSummary": "Systems Engineering Consultants Co.,LTD., a software development company, provides real-time software solutions in mobile networking, internet technology, public infrastructure, space, robotics, and advanced technology fields in Japan. Its mobile networking business develops embedded software for various mobile devices, including smartphones and tablet PCs, mobile terminals, and in-vehicle information terminals; and internet technology business develops embedded software for contactless IC cards and other application technologies, such as IoT-related technologies; and real-time technologies, including augmented and virtual reality, mixed reality, XML technologies, and cloud systems. The company also develops public infrastructure comprising application technologies for public infrastructure fields, including advanced transportation systems, defense-related systems, location information management systems, and systems for use in medical, environmental energy, and government offices. In addition, its space, robotics, and advanced technologies business offers embedded systems for scientific satellites, planetary probes, astronomical telescopes, and data analysis systems, as well as researches and develops robots; and development and consulting services on various uses of robotic systems. Further, the company provides RTMSafety, a robot middleware; Rtino, an indoor autonomous mobile robot software; and Rtrilo, a computer vision software for robots and other machines. Systems Engineering Consultants Co.,LTD. was incorporated in 1970 and is headquartered in Tokyo, Japan."
+ },
+ "price_date": "2026-12-29",
+ "close": 2917.0,
+ "volume": 76300.0,
+ "recent_closes": [
+  {
+   "date": "2026-12-23",
+   "close": 2743.0
+  },
+  {
+   "date": "2026-12-24",
+   "close": 2744.0
+  },
+  {
+   "date": "2026-12-25",
+   "close": 2746.0
+  },
+  {
+   "date": "2026-12-28",
+   "close": 2832.0
+  },
+  {
+   "date": "2026-12-29",
+   "close": 2917.0
+  }
+ ],
+ "annual": {
+  "2026-03-31": {
+   "Total Revenue": 11220208000.0,
+   "Operating Income": 1879769000.0,
+   "Pretax Income": 2062700000.0,
+   "Net Income": 1509473000.0,
+   "Basic EPS": 147.89
+  },
+  "2025-03-31": {
+   "Total Revenue": 10295370000.0,
+   "Operating Income": 1793257000.0,
+   "Pretax Income": 1893682000.0,
+   "Net Income": 1344002000.0,
+   "Basic EPS": 131.79
+  },
+  "2024-03-31": {
+   "Total Revenue": 8534531000.0,
+   "Operating Income": 1467298000.0,
+   "Pretax Income": 1547922000.0,
+   "Net Income": 1105316000.0,
+   "Basic EPS": 108.45
+  },
+  "2023-03-31": {
+   "Total Revenue": 7488985000.0,
+   "Operating Income": 1215623000.0,
+   "Pretax Income": 1278655000.0,
+   "Net Income": 878831000.0,
+   "Basic EPS": 86.245
+  },
+  "2022-03-31": {
+   "Total Revenue": null,
+   "Operating Income": null,
+   "Pretax Income": null,
+   "Net Income": null,
+   "Basic EPS": null
+  }
+ },
+ "dividends_by_year": {
+  "2010": 7.5,
+  "2011": 10.0,
+  "2012": 7.5,
+  "2013": 12.0,
+  "2014": 12.75,
+  "2015": 13.0,
+  "2016": 13.0,
+  "2017": 18.0,
+  "2018": 23.0,
+  "2019": 24.0,
+  "2020": 36.5,
+  "2021": 26.5,
+  "2022": 30.5,
+  "2023": 34.5,
+  "2024": 43.5,
+  "2025": 55.0,
+  "2026": 60.0
+ },
+ "derived": {
+  "min_purchase_yen_100sh": 291700,
+  "dividend_yield_pct_from_rate": 2.13
+ },
+ "business_days_old": 0,
+ "stale": false,
+ "ok": true
+}
