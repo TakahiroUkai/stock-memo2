@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-28 08:39 JST",
+ "updated_at": "2026-12-29 11:56 JST",
  "range": {
-  "start": "2026-11-29",
-  "end": "2026-12-26"
+  "start": "2026-11-30",
+  "end": "2026-12-27"
  },
  "sites": [
   {
@@ -16,13 +16,6 @@
     "position": 0
    },
    "daily": [
-    {
-     "date": "2026-11-29",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-30",
      "clicks": 0,
@@ -204,6 +197,20 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-26",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-27",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -219,7 +226,7 @@
     }
    ],
    "index": {
-    "total": 87,
+    "total": 88,
     "checked": 15,
     "indexed": 1,
     "states": {
@@ -262,13 +269,6 @@
     "position": 8
    },
    "daily": [
-    {
-     "date": "2026-11-29",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-30",
      "clicks": 0,
@@ -446,6 +446,20 @@
     },
     {
      "date": "2026-12-25",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-26",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-27",
      "clicks": 0,
      "impressions": 0,
      "ctr": 0,
@@ -525,13 +539,6 @@
    },
    "daily": [
     {
-     "date": "2026-11-29",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
-    {
      "date": "2026-11-30",
      "clicks": 0,
      "impressions": 0,
@@ -712,6 +719,20 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-26",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-27",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
     }
    ],
    "top_pages": [],
@@ -765,18 +786,11 @@
    "site_url": "https://takahiroukai.github.io/tsukue-time/",
    "last28": {
     "clicks": 1,
-    "impressions": 6,
-    "ctr": 0.1667,
-    "position": 12.7
+    "impressions": 7,
+    "ctr": 0.1429,
+    "position": 11.1
    },
    "daily": [
-    {
-     "date": "2026-11-29",
-     "clicks": 0,
-     "impressions": 0,
-     "ctr": 0,
-     "position": 0
-    },
     {
      "date": "2026-11-30",
      "clicks": 0,
@@ -958,15 +972,29 @@
      "impressions": 0,
      "ctr": 0,
      "position": 0
+    },
+    {
+     "date": "2026-12-26",
+     "clicks": 0,
+     "impressions": 0,
+     "ctr": 0,
+     "position": 0
+    },
+    {
+     "date": "2026-12-27",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 2
     }
    ],
    "top_pages": [
     {
      "page": "https://takahiroukai.github.io/tsukue-time/",
      "clicks": 1,
-     "impressions": 6,
-     "ctr": 0.1667,
-     "position": 12.7
+     "impressions": 7,
+     "ctr": 0.1429,
+     "position": 11.1
     }
    ],
    "top_queries": [
@@ -989,12 +1017,12 @@
     }
    ],
    "index": {
-    "total": 233,
-    "checked": 15,
+    "total": 234,
+    "checked": 14,
     "indexed": 1,
     "states": {
      "送信して登録されました": 1,
-     "URL が Google に認識されていません": 14
+     "URL が Google に認識されていません": 13
     },
     "not_indexed_sample": [
      {
