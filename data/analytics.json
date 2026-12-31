@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30 10:14 JST",
+ "updated_at": "2026-12-31 09:54 JST",
  "sites": [
   {
    "key": "stock",
@@ -166,9 +166,9 @@
    "name": "机タイム素材集",
    "path": "/tsukue-time/",
    "last30": {
-    "views": 15,
+    "views": 12,
     "users": 2,
-    "sessions": 4
+    "sessions": 3
    },
    "daily": [
     {
@@ -276,28 +276,16 @@
    ],
    "top_pages": [
     {
-     "path": "/tsukue-time/",
-     "title": "机タイム素材集|幼児向けの無料ぬりえ・なぞり書きプリント",
-     "views": 4,
-     "users": 2
-    },
-    {
      "path": "/tsukue-time/research/",
      "title": "子育て研究 | 机タイム素材集",
      "views": 4,
      "users": 1
     },
     {
-     "path": "/tsukue-time/daily/cal-11.html",
-     "title": "カレンダー 11月(ふたりぶん)|幼児向けの無料・印刷用 | 机タイム素材集",
-     "views": 1,
-     "users": 1
-    },
-    {
-     "path": "/tsukue-time/daily/cal-12.html",
-     "title": "カレンダー 12月(ふたりぶん)|幼児向けの無料・印刷用 | 机タイム素材集",
-     "views": 1,
-     "users": 1
+     "path": "/tsukue-time/",
+     "title": "机タイム素材集|幼児向けの無料ぬりえ・なぞり書きプリント",
+     "views": 3,
+     "users": 2
     },
     {
      "path": "/tsukue-time/research/2026-12-07-praise-effort.html",
