@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 09:54 JST",
+ "updated_at": "2027-01-01 10:15 JST",
  "sites": [
   {
    "key": "stock",
@@ -37,9 +37,9 @@
    "name": "Claudeあれこれ(あんなことこんなことClaude)",
    "path": "/anna-konna-claude/",
    "last30": {
-    "views": 2,
-    "users": 2,
-    "sessions": 2
+    "views": 3,
+    "users": 3,
+    "sessions": 3
    },
    "daily": [
     {
@@ -101,14 +101,20 @@
      "views": 2,
      "users": 2,
      "sessions": 2
+    },
+    {
+     "date": "2026-12-31",
+     "views": 1,
+     "users": 1,
+     "sessions": 1
     }
    ],
    "top_pages": [
     {
      "path": "/anna-konna-claude/",
      "title": "あんなことこんなことClaude|Claudeの使い方を、コピーして試せるプロンプトつきで紹介",
-     "views": 2,
-     "users": 2
+     "views": 3,
+     "users": 3
     }
    ]
   },
